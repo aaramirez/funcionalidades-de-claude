@@ -9,3 +9,56 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 ## Tabla de contenido
 
 - [Tabla de contenido](https://aaramirez.github.io/funcionalidades-de-claude/temario.md)
+
+## Parte 1 · El mapa de Claude
+
+- [01. El mapa](https://aaramirez.github.io/funcionalidades-de-claude/01-el-mapa.md)
+- [02. Planes y límites](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.md)
+- [03. Los modelos](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.md)
+
+## Parte 2 · Conversar, recordar y crear
+
+- [04. La conversación](https://aaramirez.github.io/funcionalidades-de-claude/04-la-conversacion.md)
+- [05. Buscar e investigar](https://aaramirez.github.io/funcionalidades-de-claude/05-buscar-e-investigar.md)
+- [06. Memoria e historial](https://aaramirez.github.io/funcionalidades-de-claude/06-memoria-e-historial.md)
+- [07. Proyectos](https://aaramirez.github.io/funcionalidades-de-claude/07-proyectos.md)
+- [08. Archivos y datos](https://aaramirez.github.io/funcionalidades-de-claude/08-archivos-y-datos.md)
+- [09. Artefactos](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.md)
+- [10. Docs, Sheets, Slides y pizarras](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.md)
+- [11. Design, Motion y Data](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.md)
+- [12. Voz, móvil y escritorio](https://aaramirez.github.io/funcionalidades-de-claude/12-voz-movil-y-escritorio.md)
+
+## Parte 3 · Conectar Claude con tu trabajo
+
+- [13. Conectores](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.md)
+- [14. Skills y plugins](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.md)
+- [15. Claude en tus aplicaciones](https://aaramirez.github.io/funcionalidades-de-claude/15-claude-en-tus-aplicaciones.md)
+- [16. Meetings y Claude Tag](https://aaramirez.github.io/funcionalidades-de-claude/16-meetings-y-tag.md)
+
+## Parte 4 · Delegar: Claude que trabaja solo
+
+- [17. Cowork](https://aaramirez.github.io/funcionalidades-de-claude/17-cowork.md)
+- [18. Navegador y computadora](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.md)
+- [19. Duet](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.md)
+
+## Parte 5 · Claude Code: construir software con agentes
+
+- [20. Claude Code y sus superficies](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.md)
+- [21. Contexto y permisos](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.md)
+- [22. Extender Claude Code](https://aaramirez.github.io/funcionalidades-de-claude/22-extender-claude-code.md)
+- [23. Paralelo y automatización](https://aaramirez.github.io/funcionalidades-de-claude/23-paralelo-y-automatizacion.md)
+- [24. Revisión y entrega](https://aaramirez.github.io/funcionalidades-de-claude/24-revision-y-entrega.md)
+
+## Parte 6 · La plataforma para desarrolladores
+
+- [25. La API](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.md)
+- [26. Herramientas en la API](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.md)
+- [27. Agent SDK y Managed Agents](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.md)
+- [28. Nubes, SDKs y MCP](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.md)
+
+## Parte 7 · Administrar, gobernar y decidir
+
+- [29. Administrar la organización](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.md)
+- [30. Datos, privacidad y seguridad](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.md)
+- [31. Aprender y seguir los cambios](https://aaramirez.github.io/funcionalidades-de-claude/31-aprender-y-seguir-los-cambios.md)
+- [32. ¿Qué uso para qué?](https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.md)

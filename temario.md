@@ -8,7 +8,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Tabla de contenido
 
-*Los 32 capítulos con sus secciones, sus laboratorios y sus comparaciones. Está en revisión: todavía puede cambiar.*
+*Los 32 capítulos con sus secciones, sus laboratorios y sus comparaciones.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/temario.html.
 
