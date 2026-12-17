@@ -1,0 +1,11 @@
+# Claude de punta a punta: todas sus funcionalidades
+
+> Todas las funcionalidades de Claude vigentes a diciembre de 2026, explicadas para cualquier área y comparadas entre sí: planes y modelos; la conversación, la búsqueda, la memoria, los proyectos, los archivos y los artefactos; Docs, Sheets, Slides, Design, Motion y Data; la voz, el móvil y el escritorio; conectores, skills y plugins; Claude en Office, Google, Chrome, Slack y Google Meet; Cowork, Duet y el uso de la computadora; Claude Code; la API, el Agent SDK, Managed Agents y las nubes; y la administración, la privacidad y la seguridad. Cada capítulo enlaza a la documentación oficial.
+
+Curso visual e interactivo de Alexander A. Ramírez M., con licencia CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Sitio: https://aaramirez.github.io/funcionalidades-de-claude/
+
+Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso entero en un solo archivo: https://aaramirez.github.io/funcionalidades-de-claude/curso-completo.md
+
+## Tabla de contenido
+
+- [Tabla de contenido](https://aaramirez.github.io/funcionalidades-de-claude/temario.md)
