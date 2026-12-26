@@ -16,7 +16,7 @@ Cada página tiene su versión en Markdown (el mismo nombre con .md). El curso e
 - [02. Planes y límites](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.md)
 - [03. Los modelos](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.md)
 
-## Parte 2 · Conversar, recordar y crear
+## Parte 2 · Las apps de Claude: conversar, recordar y crear
 
 - [04. La conversación](https://aaramirez.github.io/funcionalidades-de-claude/04-la-conversacion.md)
 - [05. Buscar e investigar](https://aaramirez.github.io/funcionalidades-de-claude/05-buscar-e-investigar.md)

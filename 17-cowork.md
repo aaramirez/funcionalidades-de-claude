@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Celia Bastidas** es supervisora del centro de atención de la empresa de servicios ficticia (datos inventados, igual que en todo el curso). Cada lunes tiene que contarle a la directora de operaciones cómo le fue al centro la semana anterior. La semana del 7 al 13 de diciembre de 2026 entraron **9.300 contactos**: 4.650 por teléfono, 3.255 por chat y 1.395 por correo. Hoy copia esas cifras de tres reportes a un documento. Con **Cowork** (*Claude Cowork*, el modo de Claude para tareas de varios pasos que terminan en archivos) puede dejar el trabajo encargado y volver a recoger el informe hecho.
 
-Una advertencia, una sola vez en el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo que se marca como «explicación del curso» no es una afirmación de Anthropic.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo que se marca como «explicación del curso» no es una afirmación de Anthropic.
 
 ## Encargar en vez de preguntar: de la respuesta al entregable terminado
 
@@ -90,6 +90,10 @@ El **modo de permiso** (*permission mode*) decide cuándo Claude te pregunta ant
 - **Manual**: Claude pregunta antes de usar herramientas nuevas o abrir sitios nuevos.
 
 Por defecto, los planes Pro, Max, Ultra y Team suelen empezar en Auto, y **Enterprise empieza en Manual**, salvo en el panel lateral de Claude en Chrome. La empresa ficticia es Enterprise: salvo que Irene cambie algo, Celia empieza en Manual. En Team y Enterprise, además, el administrador puede apagar Auto para toda la organización. El modo vale para toda la conversación y se puede cambiar o detener la tarea en cualquier momento.
+
+Un aviso con fecha sobre el modo Auto: según el registro de cambios del 18 de diciembre de 2026, desde el **16 de febrero de 2027** exigirá que las revisiones de seguridad se hagan en los servidores, así que conviene actualizar Claude Desktop a la versión 19.9903.1 o posterior; si no, podrías perder el modo Auto (fuente: [cambios del modo automático](https://claude.com/changelog/auto-mode-changes-february-16); el [capítulo 21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) lo detalla).
+
+Si una tarea en el navegador se topa con una pantalla de acceso, desde el 18 de diciembre de 2026 hay dos ayudas: Claude puede buscar el **código de verificación** (*verification code*, el número de un solo uso que algunos sitios envían por correo) en una aplicación conectada y escribirlo si tú lo autorizas, y puede pedirte un PIN (número de identificación personal) o una clave en un **formulario seguro** (*secure form*), aparte del chat. El [capítulo 18](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html) explica planes y cuidados.
 
 Cada herramienta de un conector (por ejemplo, «enviar un correo») tiene además su propio permiso, y los dos mandos trabajan juntos. Son **tres niveles**: *Always allow*, *Always ask* (antes llamado *Needs approval*, el mismo nivel con un nombre nuevo) y *Blocked*; el [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) explica los nombres.
 

@@ -14,11 +14,11 @@ Autor: Alexander A. Ramírez M.. Licencia: CC BY-SA 4.0 (https://creativecommons
 
 ## Parte 1 · El mapa de Claude
 
-Antes de usar cualquier funcionalidad conviene saber qué es Claude, por qué puertas se entra, qué plan se tiene y qué modelo responde.
+Antes de usar cualquier funcionalidad conviene saber qué es Claude, por qué puertas se entra (las apps de Claude, Claude Code, la API y otras herramientas), qué plan se tiene y qué modelo responde.
 
 ### 01. El mapa: un modelo y muchas puertas
 
-La diferencia entre el modelo, las apps, Claude Code y la plataforma para desarrolladores, y todas las superficies donde aparece Claude.
+La diferencia entre el modelo, las apps de Claude (Claude apps), Claude Code y la plataforma para desarrolladores, y todas las superficies donde aparece Claude.
 
 - Un motor y muchos vehículos: el modelo (Claude) frente a los productos que lo usan
 - Las cuatro familias de productos: las apps de Claude, Claude Code, la plataforma para desarrolladores (*Claude Platform*) y Claude en otras herramientas
@@ -31,7 +31,7 @@ La diferencia entre el modelo, las apps, Claude Code y la plataforma para desarr
 **Laboratorios**
 
 - El mapa interactivo: haz clic en una superficie (web, escritorio, móvil, Excel, Slack, terminal, API) y mira qué funcionalidades tiene y cuáles no
-- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 16 de diciembre de 2026
+- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 21 de diciembre de 2026
 
 **La idea clave:** Claude es un modelo; lo que cambia de una puerta a otra es lo que el producto le deja hacer.
 
@@ -59,7 +59,7 @@ Free, Pro, Max, Ultra, Team, Enterprise, Educación y Gobierno: qué incluye cad
 
 La familia Claude 5, el esfuerzo y el pensamiento, la ventana de contexto y cómo elegir modelo para cada tarea.
 
-- Cuatro cocineros con distinta experiencia y distinta velocidad: Fable 5.2, Opus 5.5, Sonnet 5.5 y Haiku 5.5
+- Cuatro cocineros con distinta experiencia y distinta velocidad: Fable 5.2, Opus 5.6, Sonnet 5.6 y Haiku 5.5
 - Los modelos anteriores que siguen disponibles, los retirados, Mythos (de acceso limitado) y cómo se anuncia un retiro (*deprecation*)
 - El selector de modelos y el cambio automático de modelo en una conversación
 - El esfuerzo (*effort*: bajo, medio, alto, extra alto y máximo) y el pensamiento (*thinking*) que se ve en una sección desplegable
@@ -75,9 +75,9 @@ La familia Claude 5, el esfuerzo y el pensamiento, la ventana de contexto y cóm
 
 **La idea clave:** Más modelo y más esfuerzo no siempre es mejor: se elige por la tarea.
 
-## Parte 2 · Conversar, recordar y crear
+## Parte 2 · Las apps de Claude: conversar, recordar y crear
 
-Lo que se hace dentro de Claude, sin conectar nada: conversar, buscar, recordar, organizar en proyectos y crear archivos, artefactos, documentos, hojas, presentaciones, diseños y tableros.
+Lo que se hace dentro de las apps de Claude (Claude apps: web, escritorio y móvil), sin conectar nada: conversar, buscar, recordar, organizar en proyectos y crear archivos, artefactos, documentos, hojas, presentaciones, diseños y tableros.
 
 ### 04. La conversación: pedir, adjuntar y personalizar
 
@@ -201,9 +201,9 @@ Los documentos vivos, las hojas de cálculo, las presentaciones y las pizarras q
 
 - Escribir a cuatro manos con un colega que nunca se cansa: las plantillas de artefacto
 - Claude Docs: documentos vivos con pestañas, comentarios, colaboración en tiempo real y exportación a Word, PDF, Markdown y Google Docs
-- Claude Sheets (beta): fórmulas, gráficos, historial, importar y exportar
+- Claude Sheets: fórmulas, gráficos, historial, importar y exportar
 - Claude Slides: presentaciones que se editan, se presentan y se exportan a PowerPoint y PDF
-- Claude Whiteboards (beta): hablar, escribir y dibujar mientras Claude arma el diagrama
+- Claude Whiteboards: hablar, escribir y dibujar mientras Claude arma el diagrama
 - Comparación: Claude Docs frente a Word o Google Docs, Sheets frente a Excel y Slides frente a PowerPoint con Claude
 - Documentación oficial: Claude Docs, Sheets, Whiteboards y Slides
 
@@ -214,17 +214,18 @@ Los documentos vivos, las hojas de cálculo, las presentaciones y las pizarras q
 
 **La idea clave:** Cuando el trabajo es de varios, se hace en un documento vivo y no en archivos que van y vienen.
 
-### 11. Claude Design, Motion y Claude Data
+### 11. Claude Design, Motion, 3D Builds y Claude Data
 
-Diseños y prototipos con el sistema de diseño de tu organización, animaciones cortas y tableros y relatos con datos, con consultas certificadas.
+Diseños y prototipos con el sistema de diseño de tu organización, animaciones cortas, objetos en 3D para imprimir y tableros y relatos con datos, con consultas certificadas.
 
 - Claude Design: diseños, prototipos interactivos y piezas de una página, con edición en lienzo y exportación a PDF, PowerPoint, HTML, Canva y Google Slides
 - El sistema de diseño de la organización y el fin del sitio independiente de Claude Design
-- Claude Motion (beta): explicadores y gráficos animados que salen como video MP4
+- Claude Motion: explicadores y gráficos animados que salen como video MP4
+- Claude 3D Builds (beta): describir un objeto y obtener un modelo para probar e imprimir
 - Claude Data: preguntas en lenguaje natural sobre un almacén de datos, tableros y relatos con datos
-- Las consultas certificadas y el compartir en vivo (beta): cuando el equipo de datos garantiza la cifra
+- Las consultas certificadas y el compartir en vivo: cuando el equipo de datos garantiza la cifra
 - Comparación: un tablero en Claude Data, un artefacto hecho a mano y un tablero en una herramienta de inteligencia de negocios
-- Documentación oficial: Claude Design, Motion y Claude Data
+- Documentación oficial: Claude Design, Motion, 3D Builds y Claude Data
 
 **Laboratorios**
 
@@ -233,9 +234,9 @@ Diseños y prototipos con el sistema de diseño de tu organización, animaciones
 
 **La idea clave:** Un número que va a decidir algo tiene que salir de una consulta que alguien responsable aprobó.
 
-### 12. Voz, móvil y escritorio: Claude en todas partes
+### 12. Las apps de Claude: voz, móvil y escritorio
 
-El modo voz, el dictado, la escritura rápida, los atajos, los widgets y el reloj, y lo que solo hace la app de escritorio.
+Las apps de Claude (Claude apps) fuera del navegador: el modo voz, el dictado, la escritura rápida, los atajos, los widgets y el reloj, y lo que solo hace la app de escritorio.
 
 - Hablarle a Claude mientras manejas o caminas: el modo voz, sus voces, sus conectores y sus idiomas
 - Dictado en el móvil, entrada rápida en Mac (*Quick entry*) y escritura rápida en cualquier aplicación (*Quick write*, beta)
@@ -382,7 +383,7 @@ El agente proactivo con su propia computadora en la nube: el resumen de la maña
 - El resumen de la mañana (*morning brief*) y la revisión de tus apps cada pocas horas
 - El hilo principal, los canales por tema y las pestañas de tareas y de trabajos terminados
 - Su computadora y su navegador en la nube, las reglas permanentes y lo que siempre pregunta antes (enviar, pagar, borrar)
-- Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (Estados Unidos)
+- Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (en algunos países)
 - Disponibilidad: planes, países y Enterprise en beta privada; lo que todavía no hace
 - Comparación: Duet frente a Cowork y a las tareas programadas
 - Documentación oficial: Claude Duet y Duet para Mac
@@ -527,7 +528,7 @@ Cómo Claude llama a tus funciones, las herramientas que ejecuta Anthropic, el c
 - La búsqueda de herramientas en catálogos grandes y la herramienta asesora (beta)
 - Las herramientas del servidor: búsqueda web, lectura de páginas, ejecución de código y memoria
 - Uso de la computadora y del navegador, editor de texto y Bash
-- El conector MCP (beta), los túneles MCP (vista previa) y las Agent Skills con su API
+- El conector MCP (beta), los túneles MCP y las Agent Skills con su API
 - Comparación: herramienta propia, herramienta del servidor, servidor MCP y skill
 - Documentación oficial: uso de herramientas, referencia de herramientas, conector MCP y Agent Skills
 
@@ -581,13 +582,14 @@ Lo que necesita quien administra Claude en una organización, lo que todos deben
 
 ### 29. Administrar Claude en una organización
 
-Roles, identidad, las políticas que activan o apagan cada funcionalidad, el despliegue en equipos y celulares, Claude Code administrado y las analíticas de uso.
+Roles, identidad, las políticas que activan o apagan cada funcionalidad, el despliegue en equipos y celulares, Claude Code administrado, la pasarela Claude apps gateway y las analíticas de uso.
 
 - El tablero de interruptores de un edificio: la consola de administración de Team y Enterprise
 - Miembros, roles y grupos; inicio de sesión único (*SSO*, *Single Sign-On*), aprovisionamiento automático (*SCIM*) y dominios verificados
 - Las políticas por funcionalidad: modelos, búsqueda web, memoria, conectores, skills, plugins, artefactos y Explore, la experiencia unificada, Cowork, Duet, Tag, Meetings, Chrome, navegador, uso de la computadora y el acceso completo de las apps de escritorio
 - Desplegar la app de escritorio, Claude para Intune, restringir las apps móviles y el centro de seguridad
 - Claude Code en la organización: configuración administrada, MCP y plugins permitidos, pasarelas y proveedores de nube
+- Claude apps gateway: la pasarela propia de Anthropic para Claude Code, con inicio de sesión único, modelos por grupo y límites de gasto
 - Analíticas de uso, informes inteligentes, etiquetas de proyecto, centros de costo y OpenTelemetry
 - Comparación: qué controla un administrador en Team y qué solo en Enterprise
 - Documentación oficial: la colección de Team y Enterprise, la guía de despliegue y la administración de Claude Code
@@ -595,6 +597,7 @@ Roles, identidad, las políticas que activan o apagan cada funcionalidad, el des
 **Laboratorios**
 
 - La consola de Irene: activa y apaga funcionalidades por rol y mira qué ve y qué no ve cada empleado de la empresa ficticia, y qué error le aparece
+- ¿Qué tope de gasto se aplica?: cambia los topes de la persona, de sus grupos y de la organización en Claude apps gateway y mira cuál manda y si el siguiente pedido pasa
 
 **La idea clave:** Se activa por grupos y con propósito: cada interruptor encendido es una capacidad y también un riesgo.
 
@@ -664,7 +667,7 @@ Todas las funcionalidades lado a lado: superficies, formas de guardar contexto, 
 
 Es lunes 14 de diciembre de 2026. En la empresa de servicios ficticia, que vende un servicio por suscripción a hogares y pequeños comercios (800 empleados, 150.000 clientes), cinco personas abren Claude por cinco puertas distintas. **Celia Bastidas**, supervisora del centro de atención, lo abre en el navegador para redactar la respuesta a un reclamo. **Óscar Lizarazo**, analista de finanzas, lo tiene en una barra lateral de Excel. **Germán Toledo**, jefe de técnicos en la calle, le habla desde el celular. **Adrián Cuéllar**, desarrollador, le escribe en la terminal. **Irene Castaño**, de seguridad y gobierno, decide desde la consola de administración qué se enciende para todos. Los datos de la empresa son inventados y se dice así en todo el curso. Lo que sí es real es el producto, una herramienta de inteligencia artificial (*artificial intelligence*, IA): este capítulo es el mapa para no perderse en él.
 
-**Una advertencia que vale para todo el curso.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el **16 de diciembre de 2026**. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) (*changelog*) dice qué cambió desde entonces.
+**Actualizado al 21 de diciembre de 2026.** **Una advertencia que vale para todo el curso.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el **16 de diciembre de 2026** y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) (*changelog*) dice qué cambió desde entonces.
 
 ## Un motor y muchos vehículos: el modelo y los productos que lo usan
 
@@ -721,7 +724,7 @@ Para sentir cómo cambia lo que se puede hacer según la puerta, usa el primer l
 
 > **Laboratorio interactivo: El mapa interactivo**
 >
-> Haz clic en una superficie (web, escritorio, móvil, Excel, Slack, terminal o API) y mira, en la columna de la derecha, qué funcionalidades tiene (conversar, editar en tu archivo, delegar tareas largas, artefactos, voz, conectores y trabajar con código), cuáles solo tiene en parte y cuáles la documentación no menciona. La lectura te dice el estado y el plan de esa superficie al 16-12-2026. Es un resumen del curso: la tabla completa con plan y estado de cada funcionalidad está en el capítulo 32.
+> Haz clic en una superficie (web, escritorio, móvil, Excel, Slack, terminal o API) y mira, en la columna de la derecha, qué funcionalidades tiene (conversar, editar en tu archivo, delegar tareas largas, artefactos, voz, conectores y trabajar con código), cuáles solo tiene en parte y cuáles la documentación no menciona. La lectura te dice el estado y el plan de esa superficie al 21-12-2026. Es un resumen del curso: la tabla completa con plan y estado de cada funcionalidad está en el capítulo 32.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/01-el-mapa.html#01-lab-1
 
@@ -745,17 +748,17 @@ Anthropic marca el estado de cada funcionalidad. Las tres etiquetas que importan
 - **Beta**: el plato del día. Funciona y se puede pedir, pero la cocina todavía lo está afinando: puede cambiar de ingredientes, tener fallas o estar solo para algunos clientes. Se usa, pero sin apoyar en él un proceso que no pueda fallar.
 - **Vista previa de investigación** (*research preview*): una prueba de la cocina para cocineros curiosos. Es lo más nuevo y lo menos garantizado: puede cambiar mucho o desaparecer.
 
-Esa es la explicación del curso; Anthropic usa las etiquetas en sus páginas y no hace falta que coincida palabra por palabra con esta analogía. Lo que sí es un dato oficial: **la lista oficial de funciones en beta y vista previa**, que Anthropic mantiene en una página de ayuda, a la fecha de verificación incluye, entre las dirigidas a usuarios, a Claude Sheets, Claude Whiteboards, Claude Motion, Explore, los perfiles de Claude, la instalación de artefactos como apps, los widgets, Personal Finance, la transferencia de archivos con conectores, iniciar sesión con Claude en otras apps, la nueva versión de Proyectos y Claude Meetings, y en Claude Data, las consultas certificadas y el compartir en vivo. Ninguna figura marcada «research preview» en esa lista.
+Esa es la explicación del curso; Anthropic usa las etiquetas en sus páginas y no hace falta que coincida palabra por palabra con esta analogía. Lo que sí es un dato oficial: **la lista oficial de funciones en beta y vista previa**, que Anthropic mantiene en una página de ayuda, incluye al 21 de diciembre de 2026, entre las dirigidas a usuarios, a Explore, los perfiles de Claude, la instalación de artefactos como apps, los widgets, Claude 3D Builds (diseñar objetos para imprimir en 3D), Personal Finance, la transferencia de archivos con conectores en Claude Code en la web, iniciar sesión con Claude en otras apps, la nueva versión de Proyectos, Claude Meetings, la escritura rápida (*Quick write*) y la traducción en vivo. Ninguna figura marcada «research preview» en esa lista.
 
-Dos casos recientes lo muestran. **Duet**, el agente que se adelanta, salió de vista previa de investigación el 10 de diciembre de 2026, es decir, hace una semana, y ahora es estable (en Enterprise, en beta privada). Y **Dispatch**, que mandaba mensajes al computador desde el celular, se **retiró** el 11 de diciembre de 2026 y lo reemplazan los proyectos nuevos y Cowork en la nube. Las etiquetas cambian con el tiempo, y las funciones también se retiran.
+Las etiquetas se mueven, y tres casos recientes lo muestran. El 17 de diciembre de 2026, **Claude Sheets, Claude Whiteboards, Claude Motion**, las consultas certificadas y el compartir en vivo de Claude Data salieron de beta y pasaron a estables. **Duet**, el agente que se adelanta, salió de vista previa de investigación el 10 de diciembre de 2026 y ahora es estable (en Enterprise, en beta privada). Y **Dispatch**, que mandaba mensajes al computador desde el celular, se **retiró** el 11 de diciembre de 2026 y lo reemplazan los proyectos nuevos y Cowork en la nube. Las funciones cambian de etiqueta y también se retiran. Ser estable no quiere decir que todos la tengan ya: algunas llegan por partes y en Enterprise varias se activan por defecto más tarde, el 6 de enero de 2027.
 
-*Diagrama: **La escalera de las etiquetas.** Tres peldaños que suben de izquierda a derecha: vista previa de investigación (lo más nuevo, puede cambiar mucho o irse), beta (funciona, pero se afina y puede estar solo para algunos) y estable (disponible para todos, con cambios avisados). Debajo de cada peldaño, un ejemplo del 16 de diciembre de 2026: Duet salió de vista previa el 10 de diciembre; Claude Sheets, Whiteboards y Motion están en beta; Cowork en la nube y Claude para Excel son estables. A un lado, una flecha punteada hacia «Retirado» con el caso de Dispatch (11 de diciembre).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/01-el-mapa.html#01-diagrama-4))
+*Diagrama: **La escalera de las etiquetas.** Tres peldaños que suben de izquierda a derecha: vista previa de investigación (lo más nuevo, puede cambiar mucho o irse), beta (funciona, pero se afina y puede estar solo para algunos) y estable (disponible para todos, con cambios avisados). Debajo de cada peldaño, un ejemplo al 21 de diciembre de 2026: Duet salió de vista previa el 10 de diciembre; 3D Builds, Meetings y Explore están en beta; Claude Sheets, Whiteboards y Motion (estables desde el 17 de diciembre), Cowork en la nube y Claude para Excel son estables. A un lado, una flecha punteada hacia «Retirado» con el caso de Dispatch (11 de diciembre).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/01-el-mapa.html#01-diagrama-4))
 
 **El riesgo de cada etiqueta, en práctica.** Una función beta se prueba con datos de ejemplo y se muestra a otros con la advertencia «esto puede cambiar». Una función estable se enseña al equipo. Y cuando una función beta decide algo con dinero o con datos de clientes, hay una persona que la revisa. El segundo laboratorio te deja ordenar quince funcionalidades en esas cuatro cajas (estable, beta, vista previa y retirada) y compararlas con lo que dice la documentación.
 
 > **Laboratorio interactivo: Clasificador de etiquetas**
 >
-> Elige una funcionalidad de la lista y asígnale una etiqueta: estable, beta, vista previa de investigación o retirada. El laboratorio compara tu elección con la documentación oficial del 16-12-2026 y te explica el porqué. Al final, la lectura cuenta cuántas acertaste y qué dato sorprende más: en la lista oficial de beta no hay ninguna función en vista previa de investigación.
+> Elige una funcionalidad de la lista y asígnale una etiqueta: estable, beta, vista previa de investigación o retirada. El laboratorio compara tu elección con la documentación oficial del 21-12-2026 y te explica el porqué. Al final, la lectura cuenta cuántas acertaste y qué dato sorprende más: en la lista oficial de beta no hay ninguna función en vista previa de investigación.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/01-el-mapa.html#01-lab-2
 
@@ -766,7 +769,7 @@ No necesitas cuenta de Claude. Abre en el navegador el [registro de cambios de C
 1. En el registro de cambios, busca la entrada más reciente que lleve la etiqueta de estable, otra de beta y otra de administración, y anota su fecha.
 2. Busca una entrada que diga que una función **sale** de beta o de vista previa.
 3. En la página de funciones en beta, elige una que te interese y compara su estado con lo que dice la entrada del registro.
-4. Anota en una línea la fecha de hoy y qué cambió desde el 16 de diciembre de 2026.
+4. Anota en una línea la fecha de hoy y qué cambió desde el 21 de diciembre de 2026.
 
 **Qué observar:** que cada entrada del registro lleva fecha y etiqueta, y que esas etiquetas son las del capítulo. Observa si algo cambió de estado desde este capítulo; si pasó, la página oficial manda.
 
@@ -844,7 +847,7 @@ La idea clave: **Claude es un modelo; lo que cambia de una puerta a otra es lo q
 
 **Óscar Lizarazo** es analista de finanzas en la empresa de servicios ficticia. Esta semana prepara el cierre de cobros de noviembre: 150.000 clientes, una tarifa promedio de US$30, US$4,50 millones facturados. Lleva una conversación larguísima con Claude, con tres hojas de cálculo adjuntas, el modelo más potente y el **esfuerzo** (*effort*, cuánta atención le pone Claude a cada respuesta) en su nivel más alto, «Max» (que no es el plan Max: es un ajuste de la conversación). De pronto aparece un aviso de que se acerca al límite. Óscar se pregunta si hizo algo mal. No: pidió mucho, y Claude gasta según lo que se le pide. Hasta el 30 de noviembre la empresa estaba en un piloto con el plan **Team**, para 40 personas. El 1 de diciembre migró al plan **Enterprise**, con 800 asientos. Este capítulo explica qué cambió, con los planes y los límites de Claude, para que Óscar (y tú) sepan qué mirar.
 
-Lo que se dice aquí del producto se verificó en la documentación oficial el 16 de diciembre de 2026, y los precios son de Estados Unidos, en dólares, leídos ese día en [`claude.com/pricing`](https://claude.com/pricing). Planes, cifras y nombres cambian; la página oficial vigente manda.
+**Actualizado al 21 de diciembre de 2026.** Lo que se dice aquí del producto se verificó en la documentación oficial el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Los precios son de Estados Unidos, en dólares, leídos el 16 de diciembre de 2026 en [`claude.com/pricing`](https://claude.com/pricing). Planes, cifras y nombres cambian; la página oficial vigente manda.
 
 ## Un plan de celular con minutos: por qué Claude mide el uso y no los mensajes
 
@@ -865,7 +868,7 @@ Hay dos clases de límite, y conviene no mezclarlas:
 
 Los planes individuales son para una persona con una cuenta propia, bajo los términos de consumidor (el capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html) explica qué cambia en privacidad).
 
-- **Free** (gratis, US$0): chat en la web, el escritorio y el celular, búsqueda web, creación de archivos y ejecución de código, memoria, conectores, artefactos, Docs y Design. Uso limitado cada 5 horas y por semana, solo los modelos Sonnet y Haiku (sin Opus ni Fable) y hasta 5 proyectos.
+- **Free** (gratis, US$0): chat en la web, el escritorio y el celular, búsqueda web, creación de archivos y ejecución de código, memoria, conectores, artefactos, Docs y Design. Desde el 17 de diciembre de 2026 se suman, en despliegue gradual, [Sheets](https://claude.com/changelog/claude-sheets-is-generally-available) (hojas de cálculo) y [Whiteboards](https://claude.com/changelog/claude-whiteboards-is-now-generally-available) (pizarras compartidas, que en Free no se pueden compartir por enlace ni invitación). Uso limitado cada 5 horas y por semana, solo los modelos Sonnet y Haiku (sin Opus ni Fable) y hasta 5 proyectos.
 - **Pro**: US$20 al mes pagando mes a mes, o US$17 al mes pagando el año por adelantado (US$200). Más uso que Free, el modelo Opus, Claude Code (el agente para programar), Cowork (el que ejecuta tareas largas), proyectos, Research (la investigación profunda), Claude en Chrome, Microsoft 365 y tareas programadas, además de créditos de uso. Los modelos **Fable** (los más capaces) no vienen incluidos en el límite: se pagan con créditos.
 - **Max**: US$100 al mes, solo mensual. Es **cinco veces el uso de Pro**, cada 5 horas y cada semana. Incluye Fable hasta el 50 % del límite semanal, US$100 al mes en créditos de la API (*Application Programming Interface*, la puerta por la que los programas usan Claude; se paga aparte, ver capítulo [25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html)), acceso anticipado y prioridad.
 - **Ultra**: US$200 al mes. Es el plan que antes se llamaba **Max 20x**. La ayuda oficial de Ultra lo describe como diez veces el uso semanal de Pro y **sin límite de 5 horas** en cuentas verificadas, con US$200 al mes en créditos de la API.
@@ -878,7 +881,7 @@ Una duda de nombres que conviene aclarar: si has leído «Max 20x» en artículo
 
 Cuando el trabajo es de un grupo, la cuenta la compra la organización, con términos comerciales, administración central y un administrador que decide qué se enciende. Hay cuatro familias:
 
-**Team** (de 2 a 150 personas). Tiene dos clases de asiento que se pueden mezclar: **Standard** a US$20 por persona al mes con pago anual (US$25 mes a mes) y **Premium** a US$100 (US$125). Según la ayuda, el asiento Standard rinde 1,25 veces el de Pro por sesión y el Premium, 6,25 veces. Incluye Claude Code, Duet (el agente que se adelanta a tus tareas; capítulo [19](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html)), Design, Slides, Docs, Data, Microsoft 365, Claude Tag (el Claude que vive en Slack; capítulo [16](https://aaramirez.github.io/funcionalidades-de-claude/16-meetings-y-tag.html)), búsqueda empresarial, inicio de sesión único (*SSO*, *Single Sign-On*) y facturación central. **No incluye** roles personalizados, aprovisionamiento automático (*SCIM*, *System for Cross-domain Identity Management*), registros de auditoría, API de cumplimiento, retención personalizada ni HIPAA (la ley estadounidense que protege los datos de salud). La página de precios habla además de «hasta US$500 al mes en créditos de la API agrupados»; el artículo del plan solo dice «créditos mensuales» sin cifra. Es una de las contradicciones entre fuentes: para Team, confía en la página de precios en vivo.
+**Team** (de 2 a 150 personas). Tiene dos clases de asiento que se pueden mezclar: **Standard** a US$20 por persona al mes con pago anual (US$25 mes a mes) y **Premium** a US$100 (US$125). Según la ayuda, el asiento Standard rinde 1,25 veces el de Pro por sesión y el Premium, 6,25 veces. Incluye Claude Code, Duet (el agente que se adelanta a tus tareas; capítulo [19](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html)), Design, Slides, Docs, Sheets, Whiteboards, Motion (animaciones), Data, Microsoft 365, Claude Tag (el Claude que vive en Slack; capítulo [16](https://aaramirez.github.io/funcionalidades-de-claude/16-meetings-y-tag.html)), búsqueda empresarial, inicio de sesión único (*SSO*, *Single Sign-On*) y facturación central. **No incluye** roles personalizados, aprovisionamiento automático (*SCIM*, *System for Cross-domain Identity Management*), registros de auditoría, API de cumplimiento, retención personalizada ni HIPAA (la ley estadounidense que protege los datos de salud). La página de precios habla además de «hasta US$500 al mes en créditos de la API agrupados»; el artículo del plan solo dice «créditos mensuales» sin cifra. Es una de las contradicciones entre fuentes: para Team, confía en la página de precios en vivo.
 
 **Enterprise**. US$20 por persona al mes con contrato anual **más el uso a las tarifas de la API**: es un modelo por asiento más consumo. El autoservicio pide un mínimo de 20 asientos y, con ventas, 50 o más. Agrega límites de gasto, roles personalizados, SCIM, auditoría, la API de cumplimiento, retención personalizada, lista de direcciones IP (*Internet Protocol*, las direcciones de las computadoras en la red) permitidas, claves de cifrado propias, inferencia solo en Estados Unidos y HIPAA. No tiene límites de uso por asiento: tiene **límites de gasto** (más abajo).
 
@@ -920,7 +923,7 @@ Para sentir cómo los modelos y el esfuerzo mueven el consumo, usa el simulador.
 
 > **Laboratorio interactivo: Simulador de consumo**
 >
-> Elige el modelo, el esfuerzo, cuántos mensajes tiene la conversación y cuántos PDF adjuntas, y mira cuánto gasta la tarea. La lectura te dice los tokens, el costo a tarifa de API del 16-12-2026, cuánto de la sesión de 5 horas y de la semana consume en el plan que elijas, y cuántas tareas como esa le caben al mes a una persona del grupo de Enterprise que elijas. El tamaño de las sesiones y las semanas es una escala inventada del curso: Anthropic no publica cuánto es un límite, solo cuántas veces el de Pro.
+> Elige el modelo, el esfuerzo, cuántos mensajes tiene la conversación y cuántos PDF adjuntas, y mira cuánto gasta la tarea. La lectura te dice los tokens, el costo a tarifa de API del 21-12-2026, cuánto de la sesión de 5 horas y de la semana consume en el plan que elijas, y cuántas tareas como esa le caben al mes a una persona del grupo de Enterprise que elijas. El tamaño de las sesiones y las semanas es una escala inventada del curso: Anthropic no publica cuánto es un límite, solo cuántas veces el de Pro.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html#02-lab-1
 
@@ -1029,7 +1032,7 @@ La idea clave: **El límite se gasta según el modelo, el esfuerzo y el contexto
 
 # Los modelos: Fable, Opus, Sonnet y Haiku
 
-*Celia necesita responder un reclamo en dos minutos, Óscar quiere entender por qué dos tableros muestran cifras distintas y Adrián tiene que resumir 40.000 contactos al mes. Las tres tareas no piden el mismo cocinero. Este capítulo presenta la familia Claude 5 (Fable 5.2, Opus 5.5, Sonnet 5.5 y Haiku 5.5), los modelos anteriores y los retirados, el selector, el esfuerzo y el pensamiento, la ventana de contexto, el enrutador automático y el modo rápido. Harás dos laboratorios: elegir el modelo para diez tareas y ver cómo se llena la ventana de contexto.*
+*Celia necesita responder un reclamo en dos minutos, Óscar quiere entender por qué dos tableros muestran cifras distintas y Adrián tiene que resumir 40.000 contactos al mes. Las tres tareas no piden el mismo cocinero. Este capítulo presenta la familia Claude 5 (Fable 5.2, Opus 5.6, Sonnet 5.6 y Haiku 5.5), los modelos anteriores y los retirados, el selector, el esfuerzo y el pensamiento, la ventana de contexto, el enrutador automático y el modo rápido. Harás dos laboratorios: elegir el modelo para diez tareas y ver cómo se llena la ventana de contexto.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html.
 
@@ -1037,30 +1040,32 @@ Es la semana del 14 de diciembre de 2026 en la empresa de servicios ficticia. **
 
 Los modelos y su ventana de contexto son tema de este capítulo. Cómo funciona por dentro un modelo de lenguaje (los **tokens**, que son los trozos de texto en que divide lo que lee y escribe; el entrenamiento; las alucinaciones) lo trata el curso [«IA generativa»](https://aaramirez.github.io/ia-generativa/) (la IA es la inteligencia artificial). Los precios de la **API** (*Application Programming Interface*, la puerta por la que los programas le hacen pedidos a Claude) se leen aquí en la tabla de comparación, y el capítulo [25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) los desarrolla.
 
-Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, y los nombres de los modelos cambian rápido (los cuatro modelos vigentes se lanzaron entre septiembre y noviembre de 2026). Si algo difiere, manda el [registro de cambios](https://claude.com/changelog) y la página oficial de cada modelo.
+**Actualizado al 21 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, y los nombres de los modelos cambian rápido (los cuatro modelos vigentes se lanzaron entre octubre y diciembre de 2026). Si algo difiere, manda el [registro de cambios](https://claude.com/changelog) y la página oficial de cada modelo.
 
 ## Cuatro cocineros con distinta experiencia y distinta velocidad
 
 En una cocina trabajan cuatro cocineros. Hay un **chef de alta cocina**, el más capaz y el más caro, al que se le encargan los platos que nadie más sabe hacer. Hay un **jefe de cocina**, que resuelve casi todo bien y es el que se llama por defecto. Hay un **cocinero de línea**, rápido y muy bueno en lo cotidiano. Y hay un **ayudante veloz**, que corta, ordena y sirve cientos de porciones por hora. Nadie contrata al chef de alta cocina para pelar papas, ni al ayudante para el plato de la boda.
 
-> **Imagínalo así.** Los cuatro cocineros. **Fable 5.2** es el chef de alta cocina; **Opus 5.5**, el jefe de cocina; **Sonnet 5.5**, el cocinero de línea; **Haiku 5.5**, el ayudante veloz. Es una analogía de este curso, no una clasificación de Anthropic. Se elige por el plato (la tarea), no por el prestigio.
+> **Imagínalo así.** Los cuatro cocineros. **Fable 5.2** es el chef de alta cocina; **Opus 5.6**, el jefe de cocina; **Sonnet 5.6**, el cocinero de línea; **Haiku 5.5**, el ayudante veloz. Es una analogía de este curso, no una clasificación de Anthropic. Se elige por el plato (la tarea), no por el prestigio.
 
-Esto es lo que dice la documentación oficial de los cuatro modelos vigentes a diciembre de 2026. Los cuatro leen texto e imágenes, escriben texto, tienen una **ventana de contexto** (*context window*, lo que caben leyendo a la vez) de un millón de tokens, pueden escribir hasta 128.000 tokens de una vez y conocen el mundo hasta junio de 2026:
+Esto es lo que dice la documentación oficial de los cuatro modelos vigentes al 21 de diciembre de 2026. Los cuatro leen texto e imágenes, escriben texto, tienen una **ventana de contexto** (*context window*, lo que caben leyendo a la vez) de un millón de tokens y pueden escribir hasta 128.000 tokens de una vez. Su conocimiento fiable llega hasta junio de 2026 en Fable 5.2 y Haiku 5.5, y hasta octubre de 2026 en Opus 5.6 y Sonnet 5.6:
 
 - **Claude Fable 5.2**: el más capaz abierto a todos. Lanzado el 9 de noviembre de 2026. Piensa siempre: su pensamiento no se puede apagar (se explica más abajo; en la API se llama *adaptive thinking*, pensamiento adaptativo). Pide retención de datos de 30 días: no es compatible con la retención cero clásica (*ZDR*, *Zero Data Retention*, un acuerdo por contrato para que no se guarden los datos) (el capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html) lo explica).
-- **Claude Opus 5.5**: la recomendación general de la documentación para «la mayoría de las cargas». Lanzado el 22 de septiembre de 2026. Es el que usan por defecto Research y Duet.
-- **Claude Sonnet 5.5**: el equilibrio entre velocidad e inteligencia. Lanzado el 28 de septiembre de 2026.
+- **Claude Opus 5.6**: la recomendación general de la documentación para «la mayoría de las cargas», pensado para trabajos largos de programación y de oficina. [Lanzado el 21 de diciembre de 2026](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6). También pide retención de 30 días, salvo en las organizaciones que califican para usarlo con retención cero; para los planes Free, Pro, Max y Ultra [no cambia nada](https://claude.com/changelog/claude-opus-5-6-data-retention).
+- **Claude Sonnet 5.6**: el equilibrio entre velocidad e inteligencia. Lanzado el 21 de diciembre de 2026.
 - **Claude Haiku 5.5**: el más rápido. Lanzado el 7 de octubre de 2026.
 
-*Diagrama: **Los cuatro cocineros.** Cuatro columnas de izquierda a derecha, de más capaz a más veloz: Fable 5.2 (el chef de alta cocina: lo más difícil), Opus 5.5 (el jefe de cocina: casi todo), Sonnet 5.5 (el cocinero de línea: lo cotidiano, rápido) y Haiku 5.5 (el ayudante veloz: volumen y rapidez). Debajo de cada una, el precio por millón de tokens de entrada y de salida: US$8 y US$40, US$4 y US$20, US$2 y US$10, y desde US$0,10 y US$0,50. Una flecha de izquierda a derecha dice «más capacidad» y otra, de derecha a izquierda, «más velocidad y menos costo».* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-1))
+Opus 5.5 y Sonnet 5.5 (lanzados el 22 y el 28 de septiembre de 2026) siguen activos y al mismo precio que sus sucesores. Algunos productos todavía los usan: según la ayuda oficial, [Research](https://support.claude.com/en/articles/11088861-use-research-on-claude) (la investigación profunda) corre sobre Opus 5.5.
 
-Una pregunta frecuente es qué significan los números. «5.5» es el número de versión: cada modelo nuevo de la familia sube. Hay modelos con el mismo nombre y distinta versión (por ejemplo, Sonnet 5 y Sonnet 5.5), y la versión importa porque cambia el precio, lo que sabe y los planes donde está.
+*Diagrama: **Los cuatro cocineros.** Cuatro columnas de izquierda a derecha, de más capaz a más veloz: Fable 5.2 (el chef de alta cocina: lo más difícil), Opus 5.6 (el jefe de cocina: casi todo), Sonnet 5.6 (el cocinero de línea: lo cotidiano, rápido) y Haiku 5.5 (el ayudante veloz: volumen y rapidez). Debajo de cada una, el precio por millón de tokens de entrada y de salida: US$8 y US$40, US$4 y US$20, US$2 y US$10, y desde US$0,10 y US$0,50. Una flecha de izquierda a derecha dice «más capacidad» y otra, de derecha a izquierda, «más velocidad y menos costo».* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-1))
+
+Una pregunta frecuente es qué significan los números. «5.6» es el número de versión: cada modelo nuevo de la familia sube. Hay modelos con el mismo nombre y distinta versión (por ejemplo, Sonnet 5.5 y Sonnet 5.6), y la versión importa porque cambia el precio, lo que sabe y los planes donde está.
 
 ## Los modelos anteriores que siguen disponibles, los retirados, Mythos y cómo se anuncia un retiro
 
 Los modelos viejos no desaparecen de un día para otro. La documentación de la plataforma (la de la API) mantiene una tabla de estado con tres situaciones:
 
-- **Activos**. Siguen respondiendo, con una fecha mínima de retiro (*retirement*). Al 16 de diciembre de 2026 están, entre otros, Fable 5.1 y Fable 5, Opus 5, Opus 4.8, 4.7 y 4.6, Sonnet 5 y Sonnet 4.6, y Haiku 4.5.
+- **Activos**. Siguen respondiendo, con una fecha mínima de retiro (*retirement*). Al 21 de diciembre de 2026 están, entre otros, Fable 5.1 y Fable 5, Opus 5.5, Opus 5, Opus 4.8, 4.7 y 4.6, Sonnet 5.5, Sonnet 5 y Sonnet 4.6, y Haiku 4.5.
 - **Deprecados** (*deprecated*): ya se anunció que se van, pero todavía responden. Opus 4.5 se declaró deprecado el 23 de noviembre de 2026 y se retira el 22 de enero de 2027.
 - **Retirados** (*retired*): ya no responden; las solicitudes devuelven un error 404. Sonnet 4.5 se retiró el 30 de noviembre de 2026, Opus 4.1 el 5 de agosto y Opus 4 y Sonnet 4 el 15 de junio.
 
@@ -1068,17 +1073,17 @@ Así se anuncia un retiro: primero aparece en la página de [deprecaciones de mo
 
 Hay además una familia de acceso restringido: **Claude Mythos** (la versión 5.2 está disponible para organizaciones verificadas, por ejemplo las del Programa de Verificación en Ciberseguridad). No está en los planes de las apps ni se contrata como los otros: es una excepción para casos específicos.
 
-*Diagrama: **La vida de un modelo.** Una línea de tiempo con cuatro estados: lanzado, activo, deprecado (con una flecha «se anuncia en la página de deprecaciones y en el registro de cambios») y retirado (las solicitudes dan error 404). Debajo, ejemplos del 16 de diciembre de 2026: Sonnet 5.5 está activo; Opus 4.5 se declaró deprecado el 23 de noviembre y se retira el 22 de enero de 2027; Sonnet 4.5 se retiró el 30 de noviembre. Al lado, una caja aparte para Mythos: acceso limitado a organizaciones verificadas.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-2))
+*Diagrama: **La vida de un modelo.** Una línea de tiempo con cuatro estados: lanzado, activo, deprecado (con una flecha «se anuncia en la página de deprecaciones y en el registro de cambios») y retirado (las solicitudes dan error 404). Debajo, ejemplos del 21 de diciembre de 2026: Sonnet 5.6 está activo; Opus 4.5 se declaró deprecado el 23 de noviembre y se retira el 22 de enero de 2027; Sonnet 4.5 se retiró el 30 de noviembre. Al lado, una caja aparte para Mythos: acceso limitado a organizaciones verificadas.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-2))
 
 ## El selector de modelos y el cambio automático de modelo en una conversación
 
-En el chat, el **selector de modelos** es el nombre del modelo que aparece junto al botón de enviar. Se hace clic en él y se elige uno; con «More models» (más modelos) aparecen los demás. En el móvil se toca el nombre en la caja de mensaje (a veces hay que tocar primero la caja). La lista que se ve en diciembre de 2026 incluye Fable 5.2, 5.1 y 5, Opus 5.5, 5, 4.7 y 4.6, Sonnet 5.5, 5 y 4.6, y Haiku 5.5, y cambia: los modelos más viejos van saliendo del selector. No memorices la lista; mira la tuya.
+En el chat, el **selector de modelos** es el nombre del modelo que aparece junto al botón de enviar. Se hace clic en él y se elige uno; con «More models» (más modelos) aparecen los demás. En el móvil se toca el nombre en la caja de mensaje (a veces hay que tocar primero la caja). La lista que se ve a finales de diciembre de 2026 incluye Fable 5.2, 5.1 y 5, Opus 5.6, 5.5, 5, 4.7 y 4.6, Sonnet 5.6, 5.5, 5 y 4.6, y Haiku 5.5, y cambia: los modelos más viejos van saliendo del selector. No memorices la lista; mira la tuya.
 
 Tres precisiones de planes: Free tiene Sonnet y Haiku, sin Opus ni Fable; Fable no está en Free; y el modo voz no ofrece Fable (el capítulo [12](https://aaramirez.github.io/funcionalidades-de-claude/12-voz-movil-y-escritorio.html) lo cuenta).
 
 Puede pasar algo que sorprende: **Claude cambia de modelo en medio de una conversación**. La ayuda oficial tiene artículos dedicados a explicar por qué Claude cambió de modelo, por ejemplo, en una conversación con modelos Fable. El curso no inventa la razón: lo publicado es el título y la existencia de esos artículos, y el detalle vigente se lee en la [ayuda oficial de modelos](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings), que enlaza a ellos. Lo que sí conviene hacer es mirar siempre qué modelo respondió, porque un cambio de modelo cambia la calidad y el consumo.
 
-En una organización con Enterprise, el administrador puede apagar modelos o niveles de esfuerzo para ciertos roles y fijar el modelo y el esfuerzo por defecto de las conversaciones nuevas. Haiku siempre está disponible. En la empresa ficticia, Irene decidió qué modelos ven los grupos; el capítulo [29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra esa pantalla.
+En una organización con Enterprise, el administrador puede apagar modelos o niveles de esfuerzo para ciertos roles y fijar el modelo y el esfuerzo por defecto de las conversaciones nuevas. Haiku siempre está disponible. Además, en Enterprise, Opus 5.6 y Sonnet 5.6 [vienen apagados](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6) hasta que un propietario los encienda en Organization settings > Models (la configuración de la organización, sección de modelos). El 5 de enero de 2027 el acceso y los valores por defecto se actualizan según la configuración de cada organización, salvo que un propietario lo rechace antes. En la empresa ficticia, Irene decidió qué modelos ven los grupos; el capítulo [29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra esa pantalla.
 
 ## El esfuerzo y el pensamiento que se ve en una sección desplegable
 
@@ -1089,15 +1094,15 @@ El **esfuerzo** (*effort*) es cuánta atención le pone Claude a la tarea. Es co
 - **Extra high** (*xhigh*, extra alto): tareas largas de programación y de agentes; está en Opus 4.7 y modelos más nuevos.
 - **Max** (máximo): lo más a fondo, para el razonamiento más profundo.
 
-Cada modelo tiene un nivel recomendado marcado «Default» (por defecto). En la API, por ejemplo, los valores por defecto son: Fable 5.2 y Sonnet 5.5 en «high», Opus 5.5 y Haiku 5.5 en «medium». Más esfuerzo significa más **uso**: es una de las cuatro perillas del capítulo 2.
+Cada modelo tiene un nivel recomendado marcado «Default» (por defecto). En la API, por ejemplo, los [valores por defecto](https://platform.claude.com/docs/en/build-with-claude/effort) son: Fable 5.2 en «high», y Opus 5.6, Sonnet 5.6 y Haiku 5.5 en «medium». Sonnet 5.5 tenía «high»: quien pase de él a Sonnet 5.6 debe probar los niveles en sus propias tareas. Más esfuerzo significa más **uso**: es una de las cuatro perillas del capítulo 2.
 
-El **pensamiento** (*thinking*) es el razonamiento previo a la respuesta, y según la ayuda oficial tiene dos casos. En los modelos nuevos de las apps (Fable 5.2, Opus 5.5, Sonnet 5.5, Haiku 5.5, Fable 5.1 y Opus 5) el pensamiento **está siempre activo y no se puede apagar**: no aparece ningún interruptor y, para que Claude piense menos, se baja el esfuerzo. En la API a esto se le llama *pensamiento adaptativo* (*adaptive thinking*): el modelo decide cuánto razonar según el nivel de esfuerzo. En los demás modelos sí hay un interruptor «Thinking» (o «Extended», en los modelos sin niveles de esfuerzo) en el menú del modelo, al pasar el cursor sobre «Effort». Cuando Claude piensa, aparece un indicador «Thinking» con un cronómetro; al terminar, sobre la respuesta hay una sección desplegable «Thinking» que muestra un **resumen** de su razonamiento. A veces el pensamiento se corta con un aviso de que el resto no está disponible, porque los sistemas de seguridad marcaron el contenido; reformular el pedido suele ayudar.
+El **pensamiento** (*thinking*) es el razonamiento previo a la respuesta, y según la ayuda oficial tiene dos casos. En los modelos nuevos de las apps (Fable 5.2 y 5.1, Opus 5.6, 5.5 y 5, Sonnet 5.6 y 5.5, y Haiku 5.5) el pensamiento **está siempre activo y no se puede apagar**: no aparece ningún interruptor y, para que Claude piense menos, se baja el esfuerzo. En la API a esto se le llama *pensamiento adaptativo* (*adaptive thinking*): el modelo decide cuánto razonar según el nivel de esfuerzo. Sonnet 5.6 cambia una cosa respecto de Sonnet 5.5: [tampoco en la API se puede saltar el pensamiento previo](https://claude.com/changelog/claude-sonnet-5-6-thinking-always-on), y un programa que lo pida recibe un error. Además, Opus 5.6 y Sonnet 5.6 [estiman con más realismo](https://claude.com/changelog/better-time-estimates) cuánto tardará su propio trabajo en la API y en las plataformas en la nube. En los demás modelos sí hay un interruptor «Thinking» (o «Extended», en los modelos sin niveles de esfuerzo) en el menú del modelo, al pasar el cursor sobre «Effort». Cuando Claude piensa, aparece un indicador «Thinking» con un cronómetro; al terminar, sobre la respuesta hay una sección desplegable «Thinking» que muestra un **resumen** de su razonamiento. A veces el pensamiento se corta con un aviso de que el resto no está disponible, porque los sistemas de seguridad marcaron el contenido; reformular el pedido suele ayudar.
 
 *Diagrama: **El selector, el esfuerzo y el pensamiento.** Un esquema simplificado (no es la interfaz real) de una caja de mensaje con tres controles: el nombre del modelo junto al botón de enviar, que abre una lista de modelos con «More models»; dentro de la lista, un submenú «Effort» con cinco niveles (Low, Medium, High, Extra high y Max) y uno de ellos marcado «Default»; y un interruptor «Thinking» que solo aparece en los modelos donde el pensamiento no está siempre activo. Debajo, una respuesta con una sección desplegable «Thinking» y su resumen. Una flecha indica que más esfuerzo es más uso.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-3))
 
 ## La ventana de contexto: hasta un millón de tokens y lo que pasa cuando se llena
 
-Imagina un escritorio. Todo lo que Claude puede considerar a la vez, la conversación, los archivos adjuntos y sus propias respuestas, tiene que caber sobre ese escritorio. Su tamaño es la **ventana de contexto**. Se mide en **tokens** (los trozos de texto del principio del capítulo: una palabra común son uno o dos, y una palabra rara, varios). Según la ayuda oficial, en los planes de pago la ventana llega a **un millón de tokens** en los modelos más nuevos (y a 500.000 o 200.000 en otros). Es muchísimo: sirve para varios documentos largos a la vez. Pero se llena, sobre todo con archivos grandes y conversaciones de muchas vueltas, y cada mensaje nuevo **vuelve a leer** todo lo anterior (por eso una conversación larga gasta más que muchas cortas).
+Imagina un escritorio. Todo lo que Claude puede considerar a la vez, la conversación, los archivos adjuntos y sus propias respuestas, tiene que caber sobre ese escritorio. Su tamaño es la **ventana de contexto**. Se mide en **tokens** (los trozos de texto del principio del capítulo: una palabra común son uno o dos, y una palabra rara, varios). Según la ayuda oficial, en los planes de pago la ventana llega a **un millón de tokens** en los modelos más nuevos (y a 500.000 o 200.000 en otros). (Sonnet 5.6 y 5.5 se quedan en 500.000 si tu cuenta ya tiene el chat y Cowork, la función de tareas largas, unidos en una sola experiencia). Es muchísimo: sirve para varios documentos largos a la vez. Pero se llena, sobre todo con archivos grandes y conversaciones de muchas vueltas, y cada mensaje nuevo **vuelve a leer** todo lo anterior (por eso una conversación larga gasta más que muchas cortas).
 
 Cuando se acerca al límite, la ayuda explica que los chats largos usan **gestión automática de contexto**; y para el límite de longitud la recomendación es abrir una conversación nueva o usar un **proyecto** (capítulo [7](https://aaramirez.github.io/funcionalidades-de-claude/07-proyectos.html)). La ayuda que revisamos no publica el algoritmo exacto, así que lo que muestra el segundo laboratorio, resumir lo más antiguo, es una ilustración del curso (la idea general, que en la API se llama **compactación**, *compaction*), no una descripción del comportamiento interno de Anthropic.
 
@@ -1109,7 +1114,7 @@ Un detalle de costo que sí es oficial: desde Opus 4.7 los modelos usan un token
 
 No necesitas cuenta. Abre la [visión general de modelos](https://platform.claude.com/docs/en/models/overview) y la [página de precios de la API](https://platform.claude.com/docs/en/about-claude/pricing).
 
-1. Anota, para Fable 5.2, Opus 5.5, Sonnet 5.5 y Haiku 5.5, su precio de entrada y de salida por millón de tokens, su ventana de contexto y su fecha de lanzamiento.
+1. Anota, para Fable 5.2, Opus 5.6, Sonnet 5.6 y Haiku 5.5, su precio de entrada y de salida por millón de tokens, su ventana de contexto y su fecha de lanzamiento.
 2. Busca la tabla de modelos anteriores y anota uno que esté deprecado y uno ya retirado, con sus fechas.
 3. Abre la página de ayuda [Cambiar el modelo, el esfuerzo y el pensamiento](https://support.claude.com/en/articles/8664678-change-the-model-effort-and-thinking-settings) y anota los cinco niveles de esfuerzo y para qué sirve cada uno.
 4. Si tienes cuenta de Claude, gratuita o de tu organización, abre el selector de modelos y anota cuáles ves y cuál dice «Default». Usa solo datos de ejemplo del curso.
@@ -1118,26 +1123,26 @@ No necesitas cuenta. Abre la [visión general de modelos](https://platform.claud
 
 ## El enrutador automático de modelos (beta, Enterprise) y el modo rápido
 
-Para que nadie tenga que elegir modelo en cada conversación, existe el **enrutador de modelos** (*model router*), llamado «Auto». Un clasificador elige, por cada **conversación nueva**, el modelo (Haiku, Sonnet u Opus 5.5) y el esfuerzo. Está en **beta** desde el 14 de diciembre de 2026, solo para **Enterprise**, lo activa el administrador y no está disponible en organizaciones con retención cero, con HIPAA (*Health Insurance Portability and Accountability Act*, la ley estadounidense de datos de salud) o con claves propias (*CMEK*, *Customer-Managed Encryption Keys*, claves de cifrado que controla el cliente). Es una explicación útil del curso (inferencia): el enrutador cambia al usuario la decisión que este capítulo enseña a tomar.
+Para que nadie tenga que elegir modelo en cada conversación, existe el **enrutador de modelos** (*model router*), llamado «Auto». Un clasificador elige, por cada **conversación nueva**, el modelo (Haiku, Sonnet u Opus, siempre la versión más reciente) y el esfuerzo. En Enterprise, los modelos lanzados en diciembre de 2026 entran en el enrutador el 5 de enero de 2027. Está en **beta** desde el 14 de diciembre de 2026, solo para **Enterprise**, lo activa el administrador y no está disponible en organizaciones con retención cero, con HIPAA (*Health Insurance Portability and Accountability Act*, la ley estadounidense de datos de salud) o con claves propias (*CMEK*, *Customer-Managed Encryption Keys*, claves de cifrado que controla el cliente). Es una explicación útil del curso (inferencia): el enrutador cambia al usuario la decisión que este capítulo enseña a tomar.
 
-El **modo rápido** (*fast mode*) es otra cosa: el mismo modelo, pero hasta unas 2,5 veces más rápido en tokens por segundo, a un precio mayor. En la API cuesta US$16 y US$80 por millón de tokens con Fable 5.2 (el doble del precio normal) y US$8 y US$40 con Opus 5.5, y es estable para ambos. En Claude Code se enciende con `/fast` y el administrador lo habilita en Team y Enterprise. Se usa cuando la rapidez vale más que el costo: una sesión en vivo, no un trabajo por lotes.
+El **modo rápido** (*fast mode*) es otra cosa: el mismo modelo, pero hasta unas 2,5 veces más rápido en tokens por segundo, a un precio mayor. En la API de Anthropic cuesta US$16 y US$80 por millón de tokens con Fable 5.2 (el doble del precio normal) y US$8 y US$40 con Opus 5.5, y es estable para ambos. Con Opus 5.6, por ahora, [solo está en Claude sobre Google Cloud](https://platform.claude.com/docs/en/build-with-claude/fast-mode). En Claude Code se enciende con `/fast` y el administrador lo habilita en Team y Enterprise. Se usa cuando la rapidez vale más que el costo: una sesión en vivo, no un trabajo por lotes.
 
 ## Comparación: modelo por modelo en capacidad, velocidad, costo y planes donde está
 
 | Modelo | Es bueno para | Velocidad | API por millón de tokens (entrada / salida) | Dónde está |
 |---|---|---|---|---|
 | **Fable 5.2** | Lo más difícil: análisis largos, código complejo | La más lenta de las cuatro | US$8 / US$40 | Pro (con créditos de uso), Max, Ultra, Team y Enterprise; no en Free |
-| **Opus 5.5** | Casi todo; es el recomendado general | Media | US$4 / US$20 | Pro y superiores; no en Free |
-| **Sonnet 5.5** | Trabajo cotidiano rápido y bueno | Rápida | US$2 / US$10 | Todos los planes, incluido Free |
+| **Opus 5.6** | Casi todo; es el recomendado general | Media | US$4 / US$20 | Pro y superiores; no en Free; en Enterprise hay que encenderlo |
+| **Sonnet 5.6** | Trabajo cotidiano rápido y bueno | Rápida | US$2 / US$10 | Todos los planes, incluido Free; en Enterprise hay que encenderlo |
 | **Haiku 5.5** | Volumen, clasificar, resumir, respuestas cortas | La más rápida | Desde US$0,10 / US$0,50 | Todos los planes, incluido Free |
 
 Dos notas. La velocidad es una clasificación cualitativa de este curso a partir de cómo describe la documentación a cada modelo, no una medida. Y el precio de Haiku 5.5 sube a US$0,50 y US$2,50 si el pedido supera los 100.000 tokens; los demás modelos de la familia 5 cobran lo mismo con el contexto completo.
 
-> **En la práctica.** Un reparto razonable de la empresa ficticia, como ejemplo del curso (no como regla de Anthropic): **Celia** redacta respuestas a reclamos con Sonnet 5.5 y esfuerzo medio, y sube a Opus 5.5 solo para los casos delicados. **Óscar** usa Opus 5.5 para auditar el cierre y reserva Fable 5.2 con esfuerzo alto para la pregunta de por qué dos tableros difieren. **Adrián**, que resume los 40.000 contactos del mes (2.500 tokens de entrada y 500 de salida cada uno), compara los cuatro modelos por costo en el capítulo [25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) y descubre que la diferencia entre Haiku y Fable es de ochenta veces.
+> **En la práctica.** Un reparto razonable de la empresa ficticia, como ejemplo del curso (no como regla de Anthropic): **Celia** redacta respuestas a reclamos con Sonnet 5.6 y esfuerzo medio, y sube a Opus 5.6 solo para los casos delicados. **Óscar** usa Opus 5.6 para auditar el cierre y reserva Fable 5.2 con esfuerzo alto para la pregunta de por qué dos tableros difieren. **Adrián**, que resume los 40.000 contactos del mes (2.500 tokens de entrada y 500 de salida cada uno), compara los cuatro modelos por costo en el capítulo [25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) y descubre que la diferencia entre Haiku y Fable es de ochenta veces. Como la empresa está en Enterprise, Irene tiene que encender antes Opus 5.6 y Sonnet 5.6.
 
 > **Laboratorio interactivo: Elige el modelo**
 >
-> Elige una de diez tareas del trabajo de la empresa ficticia, y después un modelo y un esfuerzo. El laboratorio estima la calidad (si el modelo alcanza para esa tarea), el tiempo y el costo a tarifa de API del 16-12-2026, y te dice cuál es la combinación más barata que da una calidad buena. Las dificultades y las velocidades son estimaciones del curso, no mediciones: sirven para ver la idea de que más modelo y más esfuerzo no siempre es mejor.
+> Elige una de diez tareas del trabajo de la empresa ficticia, y después un modelo y un esfuerzo. El laboratorio estima la calidad (si el modelo alcanza para esa tarea), el tiempo y el costo a tarifa de API del 21-12-2026, y te dice cuál es la combinación más barata que da una calidad buena. Las dificultades y las velocidades son estimaciones del curso, no mediciones: sirven para ver la idea de que más modelo y más esfuerzo no siempre es mejor.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-lab-1
 
@@ -1155,6 +1160,7 @@ El segundo laboratorio muestra qué pasa con la ventana de contexto. Agrega docu
 - [Los modelos Fable en tu plan](https://support.claude.com/en/articles/15424964-claude-fable-models-on-your-plan): cuánto de Fable va incluido y cuándo va con créditos.
 - [Tamaño de la ventana de contexto en los planes de pago](https://support.claude.com/en/articles/8606394-how-large-is-the-context-window-on-paid-claude-plans): cuántos tokens caben.
 - [El enrutador de modelos en Claude unificado (beta)](https://support.claude.com/en/articles/18415222-model-router-in-unified-claude-beta): cómo funciona «Auto».
+- [Claude Opus 5.6 y Claude Sonnet 5.6](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6): el anuncio de los modelos del 21 de diciembre.
 - [Visión general de modelos](https://platform.claude.com/docs/en/models/overview): todos los modelos, sus precios, contextos y estados.
 - [Deprecaciones de modelos](https://platform.claude.com/docs/en/about-claude/model-deprecations): fechas de deprecación y retiro.
 - [Elegir un modelo](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model): la guía oficial para decidir.
@@ -1165,7 +1171,7 @@ La idea clave: **Más modelo y más esfuerzo no siempre es mejor: se elige por l
 ### Pruébate
 
 - **Celia quiere una respuesta amable al reclamo R1. ¿Qué modelo y esfuerzo parecen adecuados y por qué?**
-  Respuesta: Un modelo ligero como Sonnet 5.5 o Haiku 5.5, con esfuerzo bajo o medio: la tarea es corta y cotidiana. Un modelo grande con esfuerzo máximo gasta uso de más sin mejorar la respuesta.
+  Respuesta: Un modelo ligero como Sonnet 5.6 o Haiku 5.5, con esfuerzo bajo o medio: la tarea es corta y cotidiana. Un modelo grande con esfuerzo máximo gasta uso de más sin mejorar la respuesta.
 - **¿Qué diferencia hay entre un modelo «deprecado» y uno «retirado»?**
   Respuesta: Deprecado: ya se anunció que se va, pero todavía responde. Retirado: ya no responde; las solicitudes devuelven un error 404.
 - **¿Qué es la ventana de contexto y por qué una conversación larga gasta más que varias cortas?**
@@ -1205,7 +1211,7 @@ La idea clave: **Más modelo y más esfuerzo no siempre es mejor: se elige por l
 
 **Celia Bastidas** supervisa el centro de atención de la empresa de servicios ficticia: 90 agentes, unos 40.000 contactos al mes por teléfono, chat y correo. Hoy tiene tres reclamos para resolver. **R1**: un cobro duplicado de noviembre (dos cargos de US$30). **R2**: una visita técnica que no se hizo (el cliente esperó toda la mañana del 9 de diciembre). **R3**: un cambio de plan sin aviso del nuevo precio (de US$30 a US$36). Abre Claude, copia el primer reclamo y escribe: «Respóndele al cliente». Recibe una carta educada, correcta y vacía: «Lamentamos los inconvenientes, revisaremos su caso». Podría ser la respuesta a cualquier reclamo de cualquier empresa. Lo que le falta no es un mejor modelo: es un mejor pedido. Los datos son inventados, como todos los de la empresa.
 
-Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué cambió.
+**Actualizado al 21 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué cambió.
 
 ## Pedirle a Claude como a un colega nuevo: contexto, tarea, formato y ejemplos
 
@@ -1300,7 +1306,7 @@ Celia lo prueba con el reclamo R2: pide «un diagrama de la secuencia de la visi
 
 Cinco ajustes pequeños, pero que mejoran el uso diario:
 
-- **Idioma de la interfaz.** Once idiomas en la web y el escritorio: inglés, francés, alemán, hindi, indonesio, italiano, japonés, coreano, portugués de Brasil, español de Latinoamérica y español de España. Se cambia desde tu ícono de perfil, en la sección «Language» (Idioma). Cambiar la interfaz **no cambia el idioma de las respuestas**: Claude responde en el idioma en que le escribes. El modo voz tiene su propio ajuste de idioma, en **Settings > Capabilities > Voice** (Ajustes > Capacidades > Voz; si no aparece ahí, en Settings > General).
+- **Idioma de la interfaz.** Once idiomas en la web y el escritorio: inglés, francés, alemán, hindi, indonesio, italiano, japonés, coreano, portugués de Brasil, español de Latinoamérica y español de España. Se cambia desde tu ícono de perfil, en la sección «Language» (Idioma). Cambiar la interfaz **no cambia el idioma de las respuestas**: Claude responde en el idioma en que le escribes. El modo voz tiene su propio ajuste de idioma, en **Settings > Capabilities > Voice** (Ajustes > Capacidades > Voz; si no aparece ahí, en Settings > General). Desde el 17 de diciembre de 2026, la voz y el dictado [funcionan en más idiomas](https://claude.com/changelog/more-voice-and-dictation-languages); en idiomas distintos del inglés están en beta en todos los planes.
 - **Apariencia.** Tema claro u oscuro y otras opciones, en los ajustes de apariencia.
 - **Accesibilidad.** Los artefactos se pueden usar con el teclado y con un lector de pantalla, y Claude Docs (los documentos que se crean y se editan junto a Claude) tiene atajos de teclado (capítulo [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html)).
 - **Recordatorios de descanso** (*break reminders*): después de un tiempo diario que eliges, un aviso suave que puedes cerrar, posponer o ignorar.
@@ -1386,7 +1392,7 @@ La idea clave: **Un buen pedido dice para qué, con qué datos y en qué formato
 
 **Celia Bastidas** supervisa el centro de atención de la empresa de servicios ficticia: 90 agentes y unos 40.000 contactos al mes. Esta semana llegó el reclamo R2: un cliente esperó toda la mañana del 9 de diciembre y el técnico nunca apareció. Celia quiere proponer una regla clara de compensación para estos casos y se pregunta qué hacen otras empresas de servicios por suscripción. Tiene delante a Claude, el asistente de inteligencia artificial (*artificial intelligence*, IA) de Anthropic, y tres maneras de pedirle ayuda: que responda con lo que sabe, que busque en la web o que arme un informe con varias fuentes. Elegir bien ahorra tiempo y uso del plan, y revisar lo que vuelve evita llevar a una reunión una cifra mal copiada.
 
-Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas del ejemplo son ficticias y los datos, sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas del ejemplo son ficticias y los datos, sintéticos.
 
 ## Preguntarle a un compañero, ir a la biblioteca o encargar un informe: tres formas de buscar
 
@@ -1443,7 +1449,7 @@ Research no es una búsqueda más larga: es otro modo de trabajar. Según la ayu
 
 **Qué consulta.** La web y las herramientas conectadas, incluidos los conectores de Google Workspace (Gmail, Google Calendar y Google Docs) y otros que estén habilitados para ese chat. Según la ayuda, usa las herramientas de los conectores sin pedir aprobación cada vez, y no puede usar las de servidores **MCP** (*Model Context Protocol*, protocolo de contexto de modelos) locales configurados en Claude Desktop. Los **conectores** (*connectors*) y el MCP son el tema del capítulo [13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html). En la app móvil, Research busca solo en la web y se salta los conectores sin avisar: si quieres incluirlos, empieza el encargo en la web o en el escritorio.
 
-**Dónde está y qué modelo usa.** Research está disponible en los planes de pago (Pro, Max, Ultra, Team y Enterprise), en la web, en el escritorio y en el móvil. Corre sobre Claude Opus 5.5, con respaldo en Opus 4.8, sin importar qué modelo elegiste para la conversación. En Team y Enterprise, si un administrador apagó ambos modelos Opus para tu rol, Research falla. Está catalogado como funcionalidad estable (*generally available*, GA). Consume el mismo límite de uso que una conversación normal, pero más rápido, porque recupera muchas fuentes y escribe una respuesta extensa. La ayuda no publica cuánto tarda; la guía de cuándo usar cada función habla de 1 a 3 minutos. En la empresa ficticia, Research está activado para los supervisores de Atención, Finanzas, Desarrollo y Seguridad y TI (tecnologías de la información); Celia lo tiene porque es supervisora.
+**Dónde está y qué modelo usa.** Research está disponible en los planes de pago (Pro, Max, Ultra, Team y Enterprise), en la web, en el escritorio y en el móvil. Corre sobre Claude Opus 5.5, con respaldo en Opus 4.8, sin importar qué modelo elegiste para la conversación. Aunque Opus 5.6 salió el 21 de diciembre de 2026, la [ayuda de Research](https://support.claude.com/en/articles/11088861-use-research-on-claude) sigue indicando Opus 5.5. En Team y Enterprise, si un administrador apagó ambos modelos Opus para tu rol, Research falla. Está catalogado como funcionalidad estable (*generally available*, GA). Consume el mismo límite de uso que una conversación normal, pero más rápido, porque recupera muchas fuentes y escribe una respuesta extensa. La ayuda no publica cuánto tarda; la guía de cuándo usar cada función habla de 1 a 3 minutos. En la empresa ficticia, Research está activado para los supervisores de Atención, Finanzas, Desarrollo y Seguridad y TI (tecnologías de la información); Celia lo tiene porque es supervisora.
 
 Un buen encargo de Research es como un buen encargo a una persona: dice la pregunta, los criterios y el formato.
 
@@ -1588,7 +1594,7 @@ La idea clave: **Se pide una investigación cuando la respuesta necesita varias 
 
 **Celia Bastidas**, supervisora del centro de atención de la empresa ficticia, abre Claude el lunes y escribe lo mismo que escribió el viernes: «Responde corto y con viñetas, que superviso un centro de atención». Hace tres semanas que lo repite. La **memoria** (*memory*) de Claude existe para eso: que la segunda vez no haga falta. Pero la memoria también plantea preguntas que a Celia no le gustan: ¿qué guardó exactamente?, ¿puede ver alguien más esa libreta?, ¿qué pasa si un día habla de algo que no quiere que quede? Este capítulo responde esas preguntas con las reglas de la ayuda oficial, que Celia, como referente de inteligencia artificial (*artificial intelligence*, IA) de su área, necesita saber antes de enseñárselas a sus agentes.
 
-Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
 
 ## La libreta del asistente: la memoria por temas, la revisión en segundo plano y el historial de 30 días
 
@@ -1783,7 +1789,7 @@ La idea clave: **La memoria ayuda, pero se decide qué recuerda: lo sensible va 
 
 **Celia Bastidas**, supervisora del centro de atención de la empresa ficticia, tiene sobre la mesa tres reclamos de la semana. **R1**: un cliente recibió dos cargos de US$30 por noviembre. **R2**: un técnico no llegó a la visita del 9 de diciembre y el cliente esperó toda la mañana. **R3**: un plan pasó de US$30 a US$36 sin avisar el nuevo precio. Para cada uno, Celia pega el mensaje en Claude y, antes, explica cómo debe sonar la respuesta, cuál es la política que aplica y qué no se puede prometer. Al tercer reclamo ya lo escribe de memoria, y al día siguiente tiene que volver a empezar. Un **proyecto** (*project*) resuelve exactamente eso: lo que se repite en muchas conversaciones se guarda una vez y todas las conversaciones del proyecto lo heredan.
 
-Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y los proyectos son una de las funciones que más se mueven: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y los proyectos son una de las funciones que más se mueven: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
 
 ## Una carpeta con instrucciones pegadas en la tapa: qué es un proyecto
 
@@ -1860,6 +1866,8 @@ En la empresa ficticia, Celia comparte «Atención: reclamos» con las 90 agente
 *Diagrama: **Ver o editar.** Celia es la creadora del proyecto y elige con quién compartirlo: una persona, un grupo en bloque o toda la organización. Dos niveles: «Can view», que ve y conversa sin cambiar nada (las 90 agentes), y «Can edit», que cambia las instrucciones y el conocimiento y administra miembros (Celia y las 4 supervisoras). Los Owners pueden apagar el compartir; la nueva versión de los proyectos no se comparte.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/07-proyectos.html#07-diagrama-3))
 
 Hay un detalle que importa mucho en Enterprise: la guía de administración habla de la visibilidad y del compartir de proyectos, y de que la nueva versión es una opción que la organización activa. El capítulo [29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra esas políticas.
+
+Además, desde el 18 de diciembre de 2026, las organizaciones Enterprise elegibles cuentan con las [etiquetas de proyecto](https://claude.com/changelog/project-tags-is-now-generally-available) (*project tags*): códigos que la organización ya usa, como el de un centro de costo, que se ponen a proyectos, chats y sesiones para ver la mayor parte de su gasto por etiqueta. No cambia nada hasta que un Owner crea la primera etiqueta, y todos en la organización ven sus nombres y valores.
 
 ## La nueva versión de los proyectos (beta): una conversación que reparte el trabajo en hilos paralelos en la nube y reemplaza a Dispatch
 
@@ -1964,7 +1972,7 @@ La idea clave: **Lo que se repite en muchas conversaciones va al proyecto, no a 
 
 **Óscar Lizarazo** es analista de finanzas en la empresa de servicios ficticia, la de 150.000 clientes. El comité de cobranza se reúne en una hora y la directora de operaciones quiere tres cifras de noviembre: cuánto se facturó, cuánto se cobró hasta el 30 y cuánto sigue en mora. Óscar tiene una hoja con una fila por cliente. Hacer las cuentas a mano es lento y es fácil equivocarse; pedírselas a Claude «a ojo» es peor, porque un modelo de lenguaje no suma miles de filas de memoria. Pero Claude no tiene por qué sumar de memoria: puede **escribir un programa** que sume, correrlo y entregarle el resultado con el programa a la vista. Ese es el tema del capítulo.
 
-Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en este capítulo. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió. Lo que no lleva enlace es explicación de este curso. La empresa y las personas son ficticias y los datos, sintéticos.
 
 ## Un asistente con su propia computadora prestada: la ejecución de código en una caja aislada (*sandbox*)
 
@@ -2079,13 +2087,13 @@ La defensa práctica para quien no administra nada: mirar lo que Claude va hacie
 
 ## Guardar en Google Drive, descargar y los límites de tamaño
 
-Cuando Claude termina, el archivo aparece en la conversación y se **descarga** con un clic; la ayuda dice que los archivos creados siguen disponibles para bajar durante toda la conversación. También se pueden **guardar directamente en Google Drive**. Para una organización que trabaja con Microsoft 365, como la ficticia, lo habitual es descargarlos y subirlos a su carpeta compartida. Los conectores que mandan y guardan archivos en otras aplicaciones son el tema del capítulo [13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) (beta).
+Cuando Claude termina, el archivo aparece en la conversación y se **descarga** con un clic; la ayuda dice que los archivos creados siguen disponibles para bajar durante toda la conversación. También se pueden **guardar directamente en Google Drive**. Para una organización que trabaja con Microsoft 365, como la ficticia, lo habitual es descargarlos y subirlos a su carpeta compartida. Además, desde el 18 de diciembre de 2026 es estable [mandar y guardar archivos con los conectores](https://claude.com/changelog/files-now-work-with-connectors) (los enlaces con otras aplicaciones, capítulo [13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html)): funciona con los conectores del directorio que lo admiten, y Claude pregunta antes del primer envío a cada aplicación. Viene encendido en Pro, Max y Ultra; en Free solo funciona en los chats y aún se está desplegando; en Team y Enterprise está apagado hasta que un propietario lo encienda.
 
 Los límites de tamaño, según la ayuda de crear archivos: **30 MB por archivo** en la caja de ejecución, es decir, en los archivos que Claude crea o procesa ahí; las aplicaciones conectadas tienen sus propios límites. Los límites para lo que subes al chat son otros y los explica el capítulo [4](https://aaramirez.github.io/funcionalidades-de-claude/04-la-conversacion.html). Un PDF de más de 30 MB igual puede procesarse en el entorno de ejecución sin cargarse en el contexto de la conversación. Y hay límites de **tiempo**: la tarea y la caja duran un tiempo acotado. En conversaciones largas, la ayuda menciona que el contexto se amplió para flujos de varios pasos.
 
 ## Comparación: archivo descargable, artefacto y documento de Claude Docs
 
-Todas las salidas de este capítulo son archivos. Pero hay otras dos maneras de entregar lo que Claude produce, que los capítulos [9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html) y [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) desarrollan: el **artefacto** (una página o aplicación que se toca) y el **documento de Claude Docs** (un texto vivo que se escribe en equipo). La fila «Cuándo conviene» es criterio de este curso; el resto, de las ayudas oficiales.
+Todas las salidas de este capítulo son archivos. Pero hay otras dos maneras de entregar lo que Claude produce, que los capítulos [9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html) y [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) desarrollan: el **artefacto** (una página o aplicación que se toca) y el **documento de Claude Docs** (un texto vivo que se escribe en equipo). La fila «Cuándo conviene» es criterio de este curso; el resto, de las ayudas oficiales. Si lo que necesitas es una hoja de cálculo viva, que varias personas y Claude editen juntos, existe además [Claude Sheets](https://claude.com/changelog/claude-sheets-is-generally-available), estable desde el 17 de diciembre de 2026 (capítulo [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html)).
 
 |  | Archivo descargable | Artefacto | Documento de Claude Docs |
 |---|---|---|---|
@@ -2155,7 +2163,7 @@ La idea clave: **Si Claude calculó algo, el código que corrió es la prueba: s
 
 **Irene Castaño**, de seguridad y gobierno en la empresa de servicios ficticia (800 empleados, 150.000 clientes, datos todos sintéticos), administra Claude en la organización. Esta semana le llegaron dos solicitudes sobre el mismo tipo de objeto: **Celia Bastidas**, supervisora del centro de atención, quiere compartir con otras cuatro supervisoras un panel que armó con Claude, y **Germán Toledo**, jefe de técnicos, pidió instalar como app de escritorio una herramienta que le avise cuando llegue una orden de trabajo. Los dos hablan de **artefactos** (*artifacts*), y Irene tiene que decidir qué se les permite.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, tal como aparecen en la interfaz, con su traducción la primera vez.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, tal como aparecen en la interfaz, con su traducción la primera vez.
 
 ## La conversación y lo que queda servido en la mesa
 
@@ -2167,16 +2175,19 @@ Según la ayuda de Anthropic, un artefacto es contenido que Claude hace y que t�
 
 **Dónde se guardan.** Todo lo que haces queda en la página de artefactos (`claude.ai/artifacts`). En la web y en la app de escritorio, para Free, Pro, Max y Ultra, esa página se llama «Your library» (tu biblioteca) y tiene una pestaña «Artifacts» desde la que ves, ordenas y creas artefactos nuevos a partir de **plantillas** (*templates*). Lo creado antes del 16 de septiembre de 2026 es un **artefacto antiguo** (*legacy artifact*): sigue funcionando y puede publicarse o compartirse, pero ya no se pueden crear más de ese tipo. En el celular puedes pedir diseños, presentaciones y documentos, verlos en la pestaña «Artifacts» y editarlos; cambiar cómo se comparten exige la web o el escritorio.
 
-*Diagrama: **De la conversación a la biblioteca.** A la izquierda, la conversación con Claude. En el centro, el artefacto abierto al lado, con las siete plantillas debajo (Docs, Slides y Design, estables según la ayuda y activadas por defecto, aunque la etiqueta varía entre fuentes; Data, para tableros con datos de la empresa, en los planes de pago; Sheets y Whiteboards en beta; Motion en beta solo en Team y Enterprise). A la derecha, la biblioteca «Artifacts» donde queda guardado todo. Una nota recuerda que un artefacto empieza privado. Es un esquema, no la interfaz real.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html#09-diagrama-1))
+*Diagrama: **De la conversación a la biblioteca.** A la izquierda, la conversación con Claude. En el centro, el artefacto abierto al lado, con las siete plantillas debajo (Docs, Slides y Design, estables según la ayuda y activadas por defecto, aunque la etiqueta varía entre fuentes; Data, para tableros con datos de la empresa, en los planes de pago; Sheets y Whiteboards, estables en todos los planes; Motion, estable solo en Team y Enterprise) y, aparte, 3D Builds, en beta en Pro, Max y Ultra. A la derecha, la biblioteca «Artifacts» donde queda guardado todo. Una nota recuerda que un artefacto empieza privado. Es un esquema, no la interfaz real.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html#09-diagrama-1))
 
-Las plantillas y su estado, al 16-12-2026 (los capítulos [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) las explican una por una):
+Las plantillas y su estado, al 21-12-2026 (los capítulos [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) las explican una por una):
 
 | Plantilla | Planes | Estado |
 |---|---|---|
 | Docs, Slides y Design | Todos | Estable según la ayuda y activadas por defecto (la etiqueta varía entre fuentes: ver capítulos 10 y 11) |
-| Data (**Claude Data**: tableros y relatos con datos de la empresa) | Pro, Max, Ultra, Team y Enterprise | Estable (consultas certificadas y compartir en vivo, beta) |
-| Sheets y Whiteboards | Pro, Max, Ultra, Team y Enterprise | Beta |
-| Motion | Solo Team y Enterprise | Beta |
+| Data (**Claude Data**: tableros y relatos con datos de la empresa) | Pro, Max, Ultra, Team y Enterprise | Estable (consultas certificadas y compartir en vivo, solo Team y Enterprise) |
+| Sheets y Whiteboards | Todos, incluido Free (ahí las pizarras no se comparten) | Estable desde el 17-12-2026, en despliegue gradual |
+| Motion | Solo Team y Enterprise | Estable desde el 17-12-2026 |
+| 3D Builds (diseñar objetos en 3D; [capítulo 11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html)) | Pro, Max y Ultra | Beta |
+
+En Enterprise, Sheets, Whiteboards y Motion se activan por defecto el 6 de enero de 2027, salvo que un propietario haya guardado otro ajuste.
 
 Un artefacto que no viene de una plantilla (una herramienta interactiva, un tablero hecho a mano, un juego) es la forma más libre y es la que el curso hermano trata a fondo. Para el vocabulario de las partes de una página (tarjeta, selector, pestañas), el curso «Anatomía de una página web» ([aaramirez.github.io/anatomia-de-una-pagina-web](https://aaramirez.github.io/anatomia-de-una-pagina-web/)) es el diccionario.
 
@@ -2231,7 +2242,7 @@ Un artefacto puede hacer más que mostrar: puede **recordar** y puede **llamar a
 
 **Claude adentro** (*AI-powered artifacts*): el artefacto puede llamar a Claude. Quien lo usa inicia sesión con su propia cuenta de Claude, así que **no hace falta una clave de API** (*API key*, la llave que identifica a un programa ante un servicio) y el uso cuenta contra el plan de cada persona, no contra el de quien lo creó. En Team y Enterprise, un propietario puede apagar este ajuste («AI-powered artifacts») en «Organization settings > Capabilities» (ajustes de la organización > capacidades).
 
-**Conectores** (*connectors*, los puentes entre Claude y otras aplicaciones; el [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) es su dueño): un artefacto puede usar los que ya tienes, como Slack o un calendario, y también conectores personalizados. Claude te pide aprobar las aplicaciones y las herramientas la primera vez, puedes apagar herramientas sueltas y esa elección se conserva. La regla de oro es que **cada persona conecta sus propias aplicaciones, aun en un artefacto compartido**: dos supervisoras que abren el panel de Celia ven lo que cada una tiene permiso de ver. La excepción es el **compartir en vivo** de Claude Data (la plantilla de tableros con datos de la empresa; capítulo [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html)), que muestra resultados con la conexión de quien comparte. Un propietario puede apagar esa excepción para toda la organización.
+**Conectores** (*connectors*, los puentes entre Claude y otras aplicaciones; el [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) es su dueño): un artefacto puede usar los que ya tienes, como Slack o un calendario, y también conectores personalizados. Claude te pide aprobar las aplicaciones y las herramientas la primera vez, puedes apagar herramientas sueltas y esa elección se conserva. La regla de oro es que **cada persona conecta sus propias aplicaciones, aun en un artefacto compartido**: dos supervisoras que abren el panel de Celia ven lo que cada una tiene permiso de ver. La excepción es el **compartir en vivo** de Claude Data (la plantilla de tableros con datos de la empresa; capítulo [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html)), que muestra resultados con la conexión de quien comparte. En Enterprise viene apagado y, en Team, un propietario puede apagar esa excepción para toda la organización.
 
 *Diagrama: **Quién pone qué cuando se abre un artefacto compartido.** Arriba, el artefacto de Celia. Debajo, tres personas lo abren: Celia, una supervisora y una agente. De cada una sale una flecha hacia su propio plan («el uso de Claude cuenta aquí») y otra hacia sus propios conectores («cada quien conecta lo suyo»). A la derecha, una caja aparte, con línea punteada: el almacenamiento compartido, al que todos escriben si tienen nivel Contributor o Editor. Abajo, una nota: sin claves de API.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html#09-diagrama-2))
 
@@ -2371,7 +2382,7 @@ La idea clave: **Un artefacto es software: se comparte con intención, se revisa
 
 **Celia Bastidas**, supervisora del centro de atención de la empresa de servicios ficticia (90 agentes, unos 40.000 contactos al mes, datos todos sintéticos), tiene esta semana cuatro entregables distintos. Una guía para responder reclamos que revisarán otras supervisoras, un seguimiento con cifras, una presentación corta para la directora de operaciones y un esquema del recorrido de un reclamo. Antes los habría hecho en cuatro programas distintos y los habría mandado por correo. Hoy puede hacerlos en la misma conversación con Claude.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez.
 
 ## Escribir a cuatro manos con un colega que nunca se cansa: las plantillas de artefacto
 
@@ -2379,19 +2390,19 @@ Un pianista toca a cuatro manos con otro: cada uno tiene su parte del teclado, l
 
 > **Imagínalo así.** Es tocar el piano a cuatro manos y no mandarse partituras por correo. Cada quien toca su parte, todos escuchan lo que suena y la pieza es una sola. Lo que no funciona es que cada uno toque en su casa y después se junten las partes: eso es mandarse archivos de un lado a otro.
 
-Todo esto son **plantillas** (*templates*) de **artefacto** (*artifact*, lo que Claude crea y abre al lado de la conversación; el [capítulo 9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html) explica qué es, cómo se comparte y cómo se retira). Hay siete plantillas: Docs, Slides, Sheets, Whiteboards, Design, Motion y Data. Este capítulo trata las cuatro primeras y el [capítulo 11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html), las otras tres.
+Todo esto son **plantillas** (*templates*) de **artefacto** (*artifact*, lo que Claude crea y abre al lado de la conversación; el [capítulo 9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html) explica qué es, cómo se comparte y cómo se retira). Hay siete plantillas: Docs, Slides, Sheets, Whiteboards, Design, Motion y Data. Este capítulo trata las cuatro primeras y el [capítulo 11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html), las otras tres, junto con 3D Builds, un tipo de artefacto en beta para diseñar objetos.
 
 Se empieza de tres maneras, según la ayuda de Anthropic: pidiéndolo en cualquier conversación («hazme un documento con…»), escribiendo un atajo como `/docs` al principio del mensaje o elegir «Output» (salida) en la caja del mensaje y después la plantilla, o abriendo la pestaña «Artifacts» y eligiendo la plantilla de esa lista. Si no aparecen plantillas, el botón «New» (nuevo) de arriba a la derecha las ofrece. Todo lo que haces queda guardado en esa misma pestaña.
 
 Dos cosas valen para las cuatro plantillas. **Primera:** empiezan privadas, y para trabajar en equipo se comparte con «Share» (compartir), con los niveles lector, comentarista y editor que ya conoces. **Segunda:** el trabajo que Claude hace dentro cuenta contra los límites de uso de tu plan (el [capítulo 2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html) explica esos límites).
 
-*Diagrama: **¿Qué plantilla para qué entregable?** Un árbol de decisión de izquierda a derecha. Desde «Quiero entregar…» salen cuatro caminos: un texto que se lee y se comenta lleva a Docs; números con fórmulas y gráficos llevan a Sheets; algo que se presenta ante un grupo lleva a Slides; ideas que se ordenan entre varios con flechas y grupos llevan a Whiteboards. Debajo, en gris, las otras tres plantillas del capítulo 11: diseño o prototipo (Design), animación corta (Motion) y tablero con datos de un almacén (Data). Cada rama indica si es estable o beta.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-diagrama-1))
+*Diagrama: **¿Qué plantilla para qué entregable?** Un árbol de decisión de izquierda a derecha. Desde «Quiero entregar…» salen cuatro caminos: un texto que se lee y se comenta lleva a Docs; números con fórmulas y gráficos llevan a Sheets; algo que se presenta ante un grupo lleva a Slides; ideas que se ordenan entre varios con flechas y grupos llevan a Whiteboards. Debajo, en gris, las otras tres plantillas del capítulo 11: diseño o prototipo (Design), animación corta (Motion) y tablero con datos de un almacén (Data). Cada rama indica su estado.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-diagrama-1))
 
 El laboratorio siguiente reproduce esa decisión con los entregables de Celia.
 
 > **Laboratorio interactivo: ¿Qué plantilla uso?**
 >
-> Elige qué necesitas entregar, a quién y cómo se va a editar, y mira la plantilla recomendada, la alternativa, su estado al 16-12-2026 y qué advertencia conviene tener presente (por ejemplo, que Sheets es beta o que un enlace abierto solo deja ver).
+> Elige qué necesitas entregar, a quién y cómo se va a editar, y mira la plantilla recomendada, la alternativa, su estado al 21-12-2026 y qué advertencia conviene tener presente (por ejemplo, que 3D Builds es beta o que un enlace abierto solo deja ver).
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-lab-1
 
@@ -2431,18 +2442,21 @@ Necesitas el plan gratuito de Claude. Usa solo los datos del curso.
 
 **Qué observar:** cómo aparece el cambio de Claude, a quién se atribuye y si el comentario quedó resuelto; qué formatos de exportación ofrece tu plan, y qué se conserva y qué se pierde (las pestañas, los comentarios, el formato) cuando el documento pasa a un archivo.
 
-## Claude Sheets (beta): fórmulas, gráficos, historial, importar y exportar
+## Claude Sheets: fórmulas, gráficos, historial, importar y exportar
 
-**Claude Sheets** es una hoja de cálculo dentro de Claude, en beta, para Pro, Max, Ultra, Team y Enterprise. Funciona en la web, la app de escritorio y las apps de iOS y Android, y no en Claude Code. En Team viene activada; en Enterprise, apagada hasta que un administrador la active en «Organization settings > Artifacts» (ajustes de la organización > artefactos). Tú y Claude editan las mismas celdas, y las ediciones de Claude se marcan con un contorno mientras llegan para ver qué cambió.
+**Claude Sheets** es una hoja de cálculo dentro de Claude. Salió de beta el 17 de diciembre de 2026 y está en todos los planes, incluido Free, con despliegue gradual, así que puede que todavía no la veas. Funciona en la web, la app de escritorio y las apps de iOS y Android, y no en Claude Code. En Team viene activada; en la mayoría de las organizaciones Enterprise se activa por defecto el 6 de enero de 2027, salvo que un propietario haya guardado otro ajuste (desde el 18 de diciembre puede elegir «Keep disabled», mantener desactivada). Tú y Claude editan las mismas celdas, y las ediciones de Claude se marcan con un contorno mientras llegan para ver qué cambió.
 
 - **Crear.** Desde una conversación («hazme un seguimiento de reclamos con estas columnas») o desde la pestaña «Artifacts», con la ficha «Sheets», en blanco o con una descripción.
-- **Fórmulas.** Escribes `=` en una celda, describes el resultado que quieres y eliges «Write this formula» (escribe esta fórmula); después «Keep» (conservar) o «Discard» (descartar). Las fórmulas quedan visibles en las celdas, y hay más de 250 funciones. Si una celda da error, «Fix with Claude» (arréglalo con Claude).
+- **Fórmulas.** Escribes `=` en una celda, describes el resultado que quieres y eliges «Write this formula» (escribe esta fórmula); después «Keep» (conservar) o «Discard» (descartar). Las fórmulas quedan visibles en las celdas, y hay más de 350 funciones. Si una celda da error, «Fix with Claude» (arréglalo con Claude).
 - **Gráficos.** Seleccionas números y eliges «Insert chart» (insertar gráfico), o describes el gráfico y eliges «Make this chart». Hay barras, líneas y tortas, y otros tipos que Claude puede generar.
+- **Resúmenes y filtros.** Tiene **tablas dinámicas** (*pivot tables*, resúmenes que se arman agrupando columnas) y **vistas de filtro** (*filter views*, un filtro guardado que cualquiera con acceso puede elegir).
+- **Hojas conectadas** (*connected sheets*). Llenas una pestaña desde un conector y la actualizas con un clic, sin volver a exportar los datos. Ojo: quien pueda abrir la hoja ve los datos cargados, aunque no tenga acceso a la fuente.
+- **Probar y entender.** En las **hojas dinámicas** (*dynamic sheets*) pruebas escenarios moviendo deslizadores y rastreas cualquier cifra hasta su fórmula; también puedes describir un **gráfico a tu medida** (*custom visuals*) y pedirle a Claude un **recorrido** (*walkthrough*) paso a paso por una hoja grande.
 - **Historial.** Cuando Claude termina, una tarjeta lista lo que cambió y un botón «Undo» deshace solo ese cambio. Para volver más atrás está «Version history» (historial de versiones), que restaura una versión y quita las ediciones posteriores. «View history» en una celda muestra quién la editó y cuándo.
-- **Importar y exportar.** Importa CSV (*Comma-Separated Values*, valores separados por comas), Google Sheets, Excel o lo pegado desde esas hojas. Exporta `.xlsx` o CSV. El PDF no está aún.
+- **Importar y exportar.** Importa CSV (*Comma-Separated Values*, valores separados por comas), Google Sheets, Excel o lo pegado desde esas hojas. Exporta `.xlsx` o CSV. El PDF no está aún. «Send to» (enviar a) la manda a Google Sheets, Airtable, Smartsheet, monday.com o Asana.
 - **Compartir.** Empiezan privadas. «Share» da el nivel «Can edit» (puede editar) y se puede comentar celdas con «Send to Claude». En Team y Enterprise, `@` en una celda agrega a una persona de la organización. «Anyone with the link» da solo lectura a quien tenga sesión en Claude, y quien está fuera de la organización no puede comentar.
 
-**Lo que Sheets no hace**, según la propia ayuda: no corre macros, VBA (*Visual Basic for Applications*, el lenguaje de las macros de Excel), Power Query, DAX (*Data Analysis Expressions*, un lenguaje de fórmulas de análisis de datos) ni diseños de impresión de Excel; no trae datos en vivo de aplicaciones conectadas, y los documentos, presentaciones y tableros no pueden usar una hoja como fuente de datos; no funciona en configuraciones compatibles con HIPAA (*Health Insurance Portability and Accountability Act*, la ley estadounidense de privacidad de datos de salud); y admite más de 500.000 celdas con contenido. En el [capítulo 15](https://aaramirez.github.io/funcionalidades-de-claude/15-claude-en-tus-aplicaciones.html) verás **Claude para Excel**, el complemento que trabaja sobre tus libros de Excel de siempre; aquí hablamos de la hoja nativa de Claude.
+**Lo que Sheets no hace**, según la propia ayuda: no corre macros, VBA (*Visual Basic for Applications*, el lenguaje de las macros de Excel), Power Query, DAX (*Data Analysis Expressions*, un lenguaje de fórmulas de análisis de datos) ni diseños de impresión de Excel; y admite hasta un millón de celdas con contenido. Los tableros de Claude Data pueden usar una hoja como fuente de datos; los documentos y las presentaciones, no. No está en configuraciones compatibles con HIPAA (*Health Insurance Portability and Accountability Act*, la ley estadounidense de privacidad de datos de salud) y viene apagada en organizaciones con claves de cifrado propias o retención cero de datos. En el [capítulo 15](https://aaramirez.github.io/funcionalidades-de-claude/15-claude-en-tus-aplicaciones.html) verás **Claude para Excel**, el complemento que trabaja sobre tus libros de Excel de siempre; aquí hablamos de la hoja nativa de Claude.
 
 Para el seguimiento de Celia, una hoja con columnas de reclamo, canal, monto y estado y una fórmula que sume lo pendiente de devolver (en R1 son US$30, el cargo duplicado; en R3 son US$6 por mes de diferencia, de US$30 a US$36) es un caso típico: datos chicos, fórmulas simples y varias personas mirando.
 
@@ -2454,17 +2468,17 @@ Hay un atajo útil: un documento de Claude Docs se puede **convertir en presenta
 
 El teclado también cuenta: la ayuda tiene una tabla de atajos para Slides y un artículo de accesibilidad con teclado y lector de pantalla.
 
-## Claude Whiteboards (beta): hablar, escribir y dibujar mientras Claude arma el diagrama
+## Claude Whiteboards: hablar, escribir y dibujar mientras Claude arma el diagrama
 
-**Claude Whiteboards** es una pizarra compartida donde tú, tu equipo y Claude esbozan ideas. Está en beta para Pro, Max, Ultra, Team y Enterprise, en la web, en la app de escritorio y en el celular. En Team viene activada; en Enterprise se activa por defecto el 6 de enero de 2027, salvo que un propietario elija «Keep disabled» (mantener desactivada). Está apagada por defecto en organizaciones con claves de cifrado propias o retención cero de datos, y no está disponible en configuraciones HIPAA ni en despliegues K-12 o híbridos.
+**Claude Whiteboards** es una pizarra compartida donde tú, tu equipo y Claude esbozan ideas. Salió de beta el 17 de diciembre de 2026 y está en todos los planes, con despliegue gradual, en la web, en la app de escritorio y en el celular. En Free las pizarras son privadas y no se pueden compartir. En Team viene activada; en la mayoría de las organizaciones Enterprise se activa por defecto el 6 de enero de 2027, salvo que un propietario haya guardado otro ajuste, como «Keep disabled» (mantener desactivada). Está apagada por defecto en organizaciones con claves de cifrado propias o retención cero de datos, y no está disponible en configuraciones HIPAA ni en organizaciones con condiciones K-12 (escolares) o despliegue híbrido.
 
 Se pide a Claude en cualquier conversación o con la ficha «Whiteboard» de la pestaña «Artifacts». Puedes **dictar** con el micrófono de la caja del mensaje (la marca de verificación termina y la «X» o `Esc` descartan), **escribir** o **dibujar**; Claude agrupa ideas relacionadas, ordena pasos y conecta lo que depende de otra cosa con formas, flechas y secciones. Puedes pedirle que reagrupe por tema o como línea de tiempo, o que encuentre huecos entre los pasos; con clic derecho en una zona vacía y «Comment on an area…» (comentar un área) lo enfocas en una región. Lo que Claude agrega lo ve todo el que pueda abrir la pizarra.
 
-Para el equipo: los compañeros editan en vivo y puedes seguirlos por la pizarra. **Exportar:** pedirle a Claude que la convierta en documento o presentación, «Send to» (enviar a) Lucid, Miro o Zoho Vani, o «Share > Export > PNG» (una imagen). No se puede importar una pizarra desde un archivo. Cabe un máximo de 3.000 elementos (con flechas) y unos 3,5 MB. «Ask Claude» no está en el celular: ahí se le pide en el chat.
+Para el equipo: los compañeros editan en vivo y puedes seguirlos por la pizarra; a gente de fuera de la organización se la invita por correo, si la organización lo permite. **Exportar:** pedirle a Claude que la convierta en documento o presentación, «Send to» (enviar a) Lucid, Miro o Zoho Vani, o «Share > Export > PNG» (una imagen). No se puede importar una pizarra desde un archivo. Cabe un máximo de 3.000 elementos (con flechas) y unos 3,5 MB. «Ask Claude» no está en el celular: ahí se le pide en el chat.
 
 Celia usa la pizarra para dibujar el recorrido de un reclamo (llega por teléfono, chat o correo; se clasifica; se verifica el cargo; se responde; se cierra) y deja que Claude marque en qué paso se pierden más reclamos.
 
-*Diagrama: **Qué sale de cada plantilla.** Cuatro filas, una por plantilla, con su estado (Docs y Slides, estables; Sheets y Whiteboards, beta) y a la derecha los formatos de salida: Docs, a Word, PDF, Markdown, Google Docs, HTML y texto plano; Sheets, a .xlsx y CSV (el PDF todavía no); Slides, a PowerPoint, PDF y Google Slides; Whiteboards, a PNG, a un documento o presentación, o a Lucid, Miro o Zoho Vani. Una nota: antes de mandar un archivo exportado, ábrelo y mira qué se perdió.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-diagrama-3))
+*Diagrama: **Qué sale de cada plantilla.** Cuatro filas, una por plantilla, con su estado (las cuatro, estables) y a la derecha los formatos de salida: Docs, a Word, PDF, Markdown, Google Docs, HTML y texto plano; Sheets, a .xlsx y CSV (el PDF todavía no); Slides, a PowerPoint, PDF y Google Slides; Whiteboards, a PNG, a un documento o presentación, o a Lucid, Miro o Zoho Vani. Una nota: antes de mandar un archivo exportado, ábrelo y mira qué se perdió.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-diagrama-3))
 
 ## Comparación: Claude Docs frente a Word o Google Docs, Sheets frente a Excel y Slides frente a PowerPoint con Claude
 
@@ -2474,8 +2488,8 @@ No es una competencia: son herramientas para trabajos distintos. La tabla reúne
 |---|---|---|---|
 | Dónde vive el archivo | En tu biblioteca de artefactos de Claude | En tu computadora o en OneDrive y SharePoint | En Google Drive |
 | Cómo se trabaja con Claude | La misma conversación crea y cambia el archivo | Un complemento en la barra lateral (estable en Excel y PowerPoint, según la documentación oficial y el registro de cambios) | Una barra lateral (beta) |
-| Qué trae | Colaboración en vivo, historial de Sheets, exportar a varios formatos | Todo lo que ya tiene Office: macros, tablas dinámicas (resúmenes que se arman arrastrando columnas), plantillas de la empresa | Archivos nativos de Google |
-| Qué no tiene | Macros, Power Query, DAX; datos en vivo de conectores en Sheets; PDF desde Sheets | Hay que instalar el complemento; en Outlook, el administrador de Microsoft 365 da el consentimiento | Archivos de Office sin convertir; no funciona en Firefox |
+| Qué trae | Colaboración en vivo, exportar a varios formatos y, en Sheets, historial, tablas dinámicas y hojas conectadas | Todo lo que ya tiene Office: macros, tablas dinámicas, plantillas de la empresa | Archivos nativos de Google |
+| Qué no tiene | Macros, Power Query, DAX; PDF desde Sheets | Hay que instalar el complemento; en Outlook, el administrador de Microsoft 365 da el consentimiento | Archivos de Office sin convertir; no funciona en Firefox |
 | Cuándo elegirlo | Un documento nuevo que se arma entre varios y se comenta | Un archivo existente, o formatos que el cliente exige en Office | Una cuenta de Google ya en uso |
 
 En la empresa de Irene, **todos** tienen activados Docs, Sheets y Slides y también los complementos de Claude para Excel, Word, PowerPoint y Outlook, sobre una empresa que trabaja en Microsoft 365. La regla práctica de Celia: si el archivo nace en la conversación y lo escriben varias personas, usa la plantilla de Claude; si ya existe un libro de Excel con macros o una presentación con la plantilla corporativa, usa el complemento. El Google Docs, Sheets y Slides con Claude es una prueba con una cuenta personal, y se tratará en el capítulo 15.
@@ -2497,11 +2511,11 @@ La idea clave: **Cuando el trabajo es de varios, se hace en un documento vivo y 
 ### Pruébate
 
 - **Celia necesita números con fórmulas y un gráfico, y que otras dos personas los editen. ¿Qué plantilla y qué advertencia?**
-  Respuesta: Claude Sheets, que está en beta; las otras personas necesitan nivel de edición. La advertencia es que no corre macros ni trae datos en vivo de conectores.
+  Respuesta: Claude Sheets; las otras personas necesitan nivel de edición. La advertencia es que no corre macros y que, en una hoja conectada, quien la abre ve los datos cargados aunque no tenga acceso a la fuente.
 - **Una agente que solo puede leer el documento le pide un cambio a Claude. ¿Qué pasa?**
   Respuesta: Nada: Claude solo trabaja cuando una persona con permiso se lo pide y solo puede hacer lo que esa persona puede. Quien solo ve no obtiene ediciones de Claude.
 - **¿Qué plantilla usarías para ordenar entre cuatro personas las etapas de un reclamo con flechas y grupos?**
-  Respuesta: Claude Whiteboards (beta): se dibuja, escribe o dicta, y Claude agrupa y conecta. Se exporta a PNG, a documento o presentación, o a Lucid o Miro.
+  Respuesta: Claude Whiteboards: se dibuja, escribe o dicta, y Claude agrupa y conecta. Se exporta a PNG, a documento o presentación, o a Lucid o Miro.
 - **¿En qué formatos sale un documento de Claude Docs?**
   Respuesta: Word, PDF, Markdown y Google Docs, y en «More formats», HTML y texto plano. También se puede convertir en presentación con Slides.
 - **Una presentación de PowerPoint con la plantilla de la empresa necesita cambios. ¿Slides o complemento?**
@@ -2532,20 +2546,22 @@ La idea clave: **Cuando el trabajo es de varios, se hace en un documento vivo y 
 ### Para saber más
 
 - [Registro de cambios de Claude](https://claude.com/changelog) · novedades de cada semana
+- [Claude Sheets ya es estable](https://claude.com/changelog/claude-sheets-is-generally-available) · novedad del 17-12-2026
+- [Claude Whiteboards ya es estable](https://claude.com/changelog/claude-whiteboards-is-now-generally-available) · novedad del 17-12-2026
 - [Claude Docs: los enlaces se abren sin cuenta](https://claude.com/changelog/claude-docs-links-open-without-an-account) · novedad del 14-12-2026
 - [«Artefactos interactivos en Claude»: iterar y compartir](https://aaramirez.github.io/artefactos-en-claude/03-iterar-versionar-y-compartir.html) · curso hermano
 
 ---
 
-# Claude Design, Motion y Claude Data
+# Claude Design, Motion, 3D Builds y Claude Data
 
-*Óscar Lizarazo, analista de finanzas, tiene que presentar el cierre de cobros de noviembre y llega con dos tableros que dicen cosas distintas: US$4,50 millones en uno y US$4,62 millones en el otro. Este capítulo recorre tres plantillas de artefacto que pasan de la idea a algo que se muestra: Claude Design (diseños y prototipos), Claude Motion (animaciones que salen como video) y Claude Data (tableros y relatos con datos de un almacén). Explica cómo se usan, qué estado y planes tienen, qué decide la organización y por qué una cifra que va a decidir algo debe salir de una consulta certificada. Harás dos laboratorios: comparar dos tableros y exportar un diseño.*
+*Óscar Lizarazo, analista de finanzas, tiene que presentar el cierre de cobros de noviembre y llega con dos tableros que dicen cosas distintas: US$4,50 millones en uno y US$4,62 millones en el otro. Este capítulo recorre cuatro tipos de artefacto que pasan de la idea a algo que se muestra: Claude Design (diseños y prototipos), Claude Motion (animaciones que salen como video), Claude 3D Builds (objetos en 3D) y Claude Data (tableros y relatos con datos de un almacén). Explica cómo se usan, qué estado y planes tienen, qué decide la organización y por qué una cifra que va a decidir algo debe salir de una consulta certificada. Harás dos laboratorios: comparar dos tableros y exportar un diseño.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html.
 
 **Óscar Lizarazo**, analista de finanzas de la empresa de servicios ficticia (800 empleados, 150.000 clientes, datos todos sintéticos), cierra noviembre. Los números son estos: se facturaron **US$4,50 M**, se cobraron al 30 de noviembre **US$4,23 M (94 %)** y quedaron en mora **9.000 clientes (6 %), es decir, US$270.000**. Para mostrarlo quiere una página de resumen bien diseñada, una animación de 30 segundos para la reunión mensual y un tablero que la directora de operaciones pueda abrir sola. Eso son tres plantillas de Claude. Y el tablero, además, le va a dar un susto.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez. En este capítulo no se asume que sabes de diseño ni de bases de datos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez. En este capítulo no se asume que sabes de diseño ni de bases de datos.
 
 ## Claude Design: diseños, prototipos interactivos y piezas de una página
 
@@ -2601,23 +2617,35 @@ Necesitas el plan gratuito de Claude (Design está disponible en todos los plane
 
 **Qué observar:** cuál de las tres maneras de cambiar fue más rápida para cada cambio; qué formatos de exportación aparecen en tu plan; y qué se perdió al pasar al PDF (por ejemplo, que ya no se puede editar y que un filtro, si lo hubiera, ya no funciona).
 
-## Claude Motion (beta): explicadores y gráficos animados que salen como video MP4
+## Claude Motion: explicadores y gráficos animados que salen como video MP4
 
-**Claude Motion** convierte tu contenido en animaciones cortas: explicadores, gráficos animados o recorridos de un producto. Está **en beta, en Team y Enterprise**. En Team viene activada; en Enterprise está **apagada hasta que un propietario la encienda** en «Organization settings > Artifacts» (ajustes de la organización > artefactos), y puede limitarse a grupos concretos con roles personalizados.
+**Claude Motion** convierte tu contenido en animaciones cortas: explicadores, gráficos animados o recorridos de un producto. Salió de beta el 17 de diciembre de 2026 y es **estable en Team y Enterprise**. En Team viene activada; en Enterprise se activa por defecto el 6 de enero de 2027, salvo que un propietario haya guardado otro ajuste en «Organization settings > Artifacts» (ajustes de la organización > artefactos) o que la organización use configuración compatible con HIPAA (*Health Insurance Portability and Accountability Act*, la ley estadounidense de privacidad de datos de salud), claves de cifrado propias o retención cero de datos. Puede limitarse a grupos concretos con roles personalizados.
 
 Dos cosas que conviene entender bien. **Primera:** cada animación es un artefacto hecho con la plantilla de Motion y Claude **escribe código que anima** textos, gráficos, formas e imágenes. **No usa un modelo que genere video**, así que no puede crear imágenes realistas ni personas. **Segunda:** como es código, se puede cambiar un detalle y dejar el resto intacto, sin volver a generarlo todo.
 
-Se empieza pidiendo una animación en cualquier conversación, o con «Output > Motion», o en la pestaña «Artifacts» con la plantilla de Motion. La ayuda aconseja decir la audiencia, dónde se va a reproducir y cuánto debe durar, y adjuntar el material de origen. Se edita pidiendo cambios en el chat o ajustando en el editor. Se exporta con «Export» a **MP4** (un formato de video que se reproduce casi en cualquier equipo), el único formato que lista la ayuda. Empieza privada, y «Share» la comparte. La ayuda no dice cuál es la duración máxima, pero avisa de que una animación larga o compleja gasta más del límite de uso que un mensaje común.
+Se empieza pidiendo una animación en cualquier conversación, o con «Output > Motion», o en la pestaña «Artifacts» con la plantilla de Motion. La ayuda aconseja decir la audiencia, dónde se va a reproducir y cuánto debe durar, y adjuntar el material de origen. Se edita pidiendo cambios en el chat o ajustando en el editor. Claude puede sumarle música, efectos y narración con voz generada por IA, y tú puedes agregar tus videos o fotos, o grabar la pantalla, la cámara y el micrófono, hasta un máximo de cinco minutos; quien abra la animación ve lo grabado, así que pide permiso a quien aparezca. Se exporta con «Share > Export» a **MP4** (un formato de video que se reproduce casi en cualquier equipo) o **GIF** (una imagen animada), y a **MOV** (otro formato de video) si el fondo es transparente; en la Unión Europea y el Espacio Económico Europeo, el video exportado no lleva la narración generada. Empieza privada, y «Share» la comparte. Una animación larga o compleja gasta más del límite de uso que un mensaje común.
 
-En la empresa del ejemplo, Motion no figura entre lo que Irene Castaño activó: viene apagado en Enterprise y se queda así. Óscar la conoce por la documentación y, para su reunión mensual, usará una presentación. Es un caso útil: no todo lo que existe se enciende, y lo que sí se enciende lo decide quien administra.
+En la empresa del ejemplo, Motion no figura entre lo que Irene Castaño activó, así que hoy sigue apagado; si quiere que continúe así después del 6 de enero, tendrá que guardar ese ajuste. Óscar lo conoce por la documentación y, para su reunión mensual, usará una presentación. No todo lo que existe se enciende, y lo decide quien administra.
 
-*Diagrama: **Cómo nace una animación en Motion.** Cuatro pasos en fila. Uno, tu contenido (texto, cifras, imágenes) más la audiencia, el lugar donde se reproduce y la duración. Dos, Claude escribe código que anima texto, gráficos, formas e imágenes: no es un modelo de video. Tres, tú ajustas pidiendo cambios en el chat o en el editor; como es código, se cambia un detalle y el resto queda igual. Cuatro, Export, MP4. Debajo, una nota: beta, Team y Enterprise; en Enterprise la enciende un propietario.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html#11-diagrama-3))
+*Diagrama: **Cómo nace una animación en Motion.** Cuatro pasos en fila. Uno, tu contenido (texto, cifras, imágenes) más la audiencia, el lugar donde se reproduce y la duración. Dos, Claude escribe código que anima texto, gráficos, formas e imágenes: no es un modelo de video. Tres, tú ajustas pidiendo cambios en el chat o en el editor; como es código, se cambia un detalle y el resto queda igual. Cuatro, Export, a MP4 o GIF. Debajo, una nota: estable en Team y Enterprise; en Enterprise se activa por defecto el 6 de enero de 2027.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html#11-diagrama-3))
+
+## Claude 3D Builds (beta): describir un objeto y obtener un modelo para probar e imprimir
+
+**Claude 3D Builds** es un tipo de artefacto para diseñar objetos físicos. Describes lo que quieres fabricar y Claude arma un **modelo 3D** (una figura con volumen que se puede girar, medir y cambiar). Se anunció el 21 de diciembre de 2026, está en **beta en los planes Pro, Max y Ultra** (no en Team ni en Enterprise) y funciona mejor en la web o en la app de escritorio, aunque también está en iOS y Android. Necesita activada la ejecución de código y la creación de archivos («Create and edit files»).
+
+Para empezar, pídele en una conversación que use 3D Builds, o entra por «Your library» o «Artifacts», pulsa «+» y elige «3D Builds». Di para qué sirve el objeto, qué medidas debe respetar y cómo lo vas a fabricar; puedes adjuntar una foto, un boceto o un archivo de **CAD** (*Computer-Aided Design*, diseño asistido por computadora). Los cambios se piden en el chat o con las herramientas: «Change» (cambiar) para señalar un punto, «Parts» (piezas) para escribir una medida exacta y «Measure» (medir).
+
+Antes de fabricar puedes probarlo: «Try it» lo pone en una escena con física simulada, y en el chat puedes pedir una **prueba de resistencia** (*stress test*) que estima dónde se doblaría o rompería. Son estimaciones: si algo puede lastimar a alguien al fallar, que lo revise una persona calificada. La vista «Build it» (construirlo) muestra las piezas y puede dar instrucciones paso a paso. Exporta **STL** o **3MF** (formatos para impresoras 3D) o **STEP** (para otros programas de CAD); si no tienes impresora, Claude puede ayudarte con otros materiales, por ejemplo con plantillas para imprimir en papel. Claude está diseñado para rechazar armas y personajes con derechos de autor, y un diseño gasta más del límite de uso que un chat común.
+
+Ningún personaje del curso lo usa con la cuenta de la empresa, porque es Enterprise. Germán podría probarlo en casa, con una cuenta personal Pro y sin datos de la empresa, para diseñar un gancho que sostenga sus audífonos en la mesa.
+
+*Diagrama: **Del pedido al objeto en 3D Builds.** Cuatro pasos en fila. Uno, describir: texto, foto, boceto o archivo de diseño, con las medidas y cómo se va a fabricar. Dos, cambiar: en el chat o con las herramientas. Tres, probar: simulación y prueba de resistencia, que son estimaciones. Cuatro, construir: piezas, instrucciones y archivos STL, 3MF o STEP. Debajo, una nota: beta, solo Pro, Max y Ultra.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html#11-diagrama-6))
 
 ## Claude Data: preguntas en lenguaje natural sobre un almacén de datos, tableros y relatos con datos
 
 **Claude Data** (antes llamado Claude Dashboards, según la documentación oficial y el registro de cambios) convierte preguntas en lenguaje natural sobre los datos de tu empresa en **tableros** (*dashboards*), relatos con datos (*data stories*), videos cortos con narración y resúmenes escritos. **Claude escribe las consultas y arma el resultado.** Cada gráfico muestra su consulta y cuándo se actualizó el dato por última vez, y todo lo que haces queda en la pestaña «Artifacts».
 
-**De dónde saca los datos.** De cinco **almacenes de datos** (*data warehouses*, bases pensadas para analizar grandes volúmenes): Amazon Redshift, BigQuery, ClickHouse, Databricks y Snowflake, y de aplicaciones que conectaste a Claude, como Salesforce. El [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) explica los conectores. Una **consulta** (*query*) es la instrucción con que se piden datos a una base: no necesitas escribirlas, pero sí saber que existen, porque son lo que se certifica.
+**De dónde saca los datos.** De **almacenes de datos** (*data warehouses*, bases pensadas para analizar grandes volúmenes), como Amazon Redshift, BigQuery, ClickHouse, Databricks o Snowflake, de aplicaciones que conectaste a Claude, como Salesforce, y de hojas de Claude Sheets. El [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) explica los conectores. Una **consulta** (*query*) es la instrucción con que se piden datos a una base: no necesitas escribirlas, pero sí saber que existen, porque son lo que se certifica.
 
 **Qué produce**, con los nombres de la ayuda:
 
@@ -2630,9 +2658,9 @@ En la empresa del ejemplo, Motion no figura entre lo que Irene Castaño activó:
 
 Para un análisis más profundo, la ayuda sugiere enviar el tablero a otra herramienta. **Ojo con la actualización:** un tablero se actualiza cuando alguien lo abre y los datos ya tocan actualizarse, **no según un horario**; «Refresh data» (actualizar datos) vuelve a consultar cuando tú quieres. Hay historial de versiones para ver y restaurar versiones anteriores, pero quien solo puede ver no puede restaurar. Todo cuenta contra los límites de uso del plan.
 
-**Quién lo tiene.** Pro, Max, Ultra, Team y Enterprise. En Team viene activado con las dos funciones beta (consultas certificadas y compartir en vivo). En Enterprise, Claude Data se activa por defecto el 20-11-2026 salvo que un propietario haya guardado otra configuración, y **las dos funciones beta vienen apagadas**. Los propietarios lo manejan en «Organization settings > Artifacts», sección «Templates» (plantillas); las consultas certificadas y el compartir en vivo están en «Data». En Enterprise se puede limitar a grupos con roles personalizados.
+**Quién lo tiene.** Pro, Max, Ultra, Team y Enterprise. En Team viene activado, con las consultas certificadas y el compartir en vivo encendidos. En la mayoría de las organizaciones Enterprise, Claude Data viene activado, pero el compartir en vivo está apagado y las consultas certificadas se activan por defecto el 6 de enero de 2027, salvo que un propietario haya guardado otro ajuste. Los propietarios lo manejan en «Organization settings > Artifacts», sección «Templates» (plantillas); las consultas certificadas y el compartir en vivo están en «Data». En Enterprise se puede limitar a grupos con roles personalizados.
 
-En la empresa de Irene, **solo Finanzas** (12 personas, Óscar entre ellas) tiene Claude Data, con consultas certificadas por el equipo de datos y sin compartir en vivo. Es un ejemplo de buena práctica: el que maneja cifras de la empresa las ve, y el equipo responsable las aprueba. El indicador con el que trabaja Óscar es el **ingreso mensual recurrente** (*MRR*, *Monthly Recurring Revenue*: lo que entra cada mes por las suscripciones).
+En la empresa de Irene, **solo Finanzas** (12 personas, Óscar entre ellas) tiene Claude Data, con consultas certificadas por el equipo de datos (Irene las encendió sin esperar a enero) y sin compartir en vivo. Es un ejemplo de buena práctica: el que maneja cifras de la empresa las ve, y el equipo responsable las aprueba. El indicador con el que trabaja Óscar es el **ingreso mensual recurrente** (*MRR*, *Monthly Recurring Revenue*: lo que entra cada mes por las suscripciones).
 
 ### Prompt para la IA: Pedir un tablero a Claude Data con la pregunta clara
 
@@ -2640,17 +2668,17 @@ En la empresa de Irene, **solo Finanzas** (12 personas, Óscar entre ellas) tien
 Con la consulta certificada «ingreso mensual recurrente», arma un tablero del cierre de noviembre con tres tarjetas (facturado, cobrado y en mora) y un gráfico de barras por semana. Muestra al lado de cada cifra de dónde sale y cuándo se actualizó. Si una cifra no viene de una consulta certificada, márcala con un aviso. No cambies las definiciones.
 ```
 
-## Las consultas certificadas y el compartir en vivo (beta): cuando el equipo de datos garantiza la cifra
+## Las consultas certificadas y el compartir en vivo: cuando el equipo de datos garantiza la cifra
 
 Aquí está el susto de Óscar. Armó un tablero con Claude Data y le dio **US$4,62 M** de ingreso mensual recurrente para noviembre. El equipo de datos, en cambio, publicó **US$4,50 M**. Revisando, descubren que el tablero de Óscar sumó **4.000 facturas reemitidas de US$30 (US$120.000)** que ya estaban contadas en las originales. Su pregunta era correcta; su definición de «ingreso» no era la de la empresa. Y nadie lo notó porque el número se ve plausible.
 
-**Las consultas certificadas** (*certified queries*, beta) existen para esto. El equipo de datos aprueba consultas oficiales y Claude puede reutilizarlas cuando arma tableros nuevos, y los gráficos hechos sobre ellas muestran una **insignia**. Quien certifica necesita permiso de escritura sobre el artefacto de Data y permiso para gestionar el repositorio de plugins donde se guardan las consultas; por defecto lo tienen los propietarios, y en Enterprise, quien tenga un rol personalizado con «Can manage» (puede gestionar) sobre «Libraries». También se pueden importar definiciones de dbt, Looker o Cube (herramientas que modelan los datos y definen cada indicador de negocio) por conectores existentes. El paso a paso, según la ayuda: se abre la consulta de un gráfico, se activa «Certify query» (certificar consulta), se agrega contexto opcional, se pulsa «Test» (probar) y después «Publish» (publicar); la insignia aparece cuando termina la comprobación.
+**Las consultas certificadas** (*certified queries*), estables desde el 17 de diciembre de 2026 en Team y Enterprise, existen para esto. El equipo de datos aprueba consultas oficiales y Claude puede reutilizarlas cuando arma tableros nuevos, y los gráficos hechos sobre ellas muestran una **insignia**. Quien certifica necesita permiso de escritura sobre el artefacto de Data y permiso para gestionar el repositorio de plugins donde se guardan las consultas; por defecto lo tienen los propietarios, y en Enterprise, quien tenga un rol personalizado con «Can manage» (puede gestionar) sobre «Libraries». Se puede certificar una consulta de cualquier conector, incluidos dbt, Looker o Cube (herramientas que modelan los datos y definen cada indicador de negocio). El paso a paso, según la ayuda: se abre la consulta de un gráfico, se activa «Certify query» (certificar consulta), se agrega contexto opcional, se pulsa «Test» (probar) y después «Publish» (publicar); la insignia aparece cuando termina la comprobación.
 
-*Diagrama: **De una consulta a una cifra certificada.** Cuatro participantes de izquierda a derecha con su línea de vida: Óscar (analista de Finanzas), Claude Data, el equipo de datos y la directora de operaciones. Flechas numeradas: ① Óscar pregunta «ingreso de noviembre»; ② Claude Data escribe una consulta y muestra US$4,62 M sin insignia; ③ el equipo de datos revisa la consulta y descubre las 4.000 facturas reemitidas (US$120.000) contadas dos veces; ④ el equipo corrige la definición, la prueba con Test y la publica con Certify query; ⑤ Claude Data reutiliza la consulta certificada y muestra US$4,50 M con insignia; ⑥ Óscar comparte el tablero como artefacto de la organización con permiso de ver y la directora lo abre: ve la foto del día en que se compartió, con la cifra y su sello; para ver cifras en vivo, Irene tendría que activar el compartir en vivo (beta). Abajo, una nota: sin insignia, nadie responsable la aprobó.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html#11-diagrama-4))
+*Diagrama: **De una consulta a una cifra certificada.** Cuatro participantes de izquierda a derecha con su línea de vida: Óscar (analista de Finanzas), Claude Data, el equipo de datos y la directora de operaciones. Flechas numeradas: ① Óscar pregunta «ingreso de noviembre»; ② Claude Data escribe una consulta y muestra US$4,62 M sin insignia; ③ el equipo de datos revisa la consulta y descubre las 4.000 facturas reemitidas (US$120.000) contadas dos veces; ④ el equipo corrige la definición, la prueba con Test y la publica con Certify query; ⑤ Claude Data reutiliza la consulta certificada y muestra US$4,50 M con insignia; ⑥ Óscar abre el tablero en la reunión de cierre y la directora lo ve en su pantalla, con la cifra y su insignia; para que ella lo abriera por su cuenta haría falta su propio acceso a los datos o el compartir en vivo. Abajo, una nota: sin insignia, nadie responsable la aprobó.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html#11-diagrama-4))
 
-El **compartir en vivo** (*live sharing*, beta) resuelve otro problema: que tus compañeros vean resultados sin tener su propia conexión al almacén de datos. Se activa en el menú «Sources» (fuentes) de un artefacto, eligiendo «Your access» (tu acceso) junto a cada conector. Queda limitado a las consultas exactas que el tablero necesita, y esas no pueden cambiar sin la aprobación de un editor. La contrapartida es seria: **quienes lo ven obtienen resultados con tu acceso, aunque ellos no puedan acceder a la fuente**. Por eso la ayuda dice que se revise lo que muestra un tablero antes de compartirlo así, y un propietario puede apagarlo para toda la organización.
+El **compartir en vivo** (*live sharing*), también estable desde el 17 de diciembre, resuelve otro problema: que tus compañeros de la organización vean resultados sin tener su propia conexión a los datos. Se activa en «Sources» (fuentes), en el menú de un conector: «Your access» (tu acceso), se revisan las consultas y «Share access» (compartir acceso). El tablero corre las consultas que aprobó quien comparte, con **su acceso**. La contrapartida es seria: quienes miran pueden ver todo lo que devuelve una consulta compartida, aunque no esté en la página ni puedan abrir la fuente, y pueden cambiar sus parámetros. Además, si quien comparte eligió «Always allow» (permitir siempre) en el chat, Claude puede actualizar lo compartido sin preguntar, y una consulta compartida puede incluir herramientas que cambian datos: conviene compartir desde un rol de solo lectura. Fuera de la organización no se ven esos resultados, y un propietario puede apagarlo.
 
-En la empresa de Irene el compartir en vivo no está activado, y Óscar no lo necesita. Le comparte el tablero a la directora de operaciones como artefacto dentro de la organización, con permiso de ver: ella lo abre y ve la foto del día en que se compartió, con la cifra y su insignia tal como estaban. Para que viera cifras en vivo, Irene tendría que activar el compartir en vivo (beta), con el riesgo que acaba de leerse.
+En la empresa de Irene el compartir en vivo no está activado, y Óscar no lo necesita. Sin él, un tablero compartido carga los datos con la conexión de **quien lo abre** ([ayuda oficial](https://support.claude.com/en/articles/17454700-get-started-with-claude-data)), y la directora de operaciones no tiene acceso al almacén de datos. Por eso Óscar abre el tablero en la reunión de cierre y ella lo ve en su pantalla, con la cifra y su insignia. Para que lo abriera por su cuenta, tendría que recibir acceso propio a los datos, o Irene tendría que activar el compartir en vivo, con el riesgo que acaba de leerse.
 
 El laboratorio siguiente reproduce el susto de Óscar.
 
@@ -2678,10 +2706,10 @@ Los tres sirven para mostrar cifras y son útiles en situaciones distintas. Las 
 |  | Tablero en Claude Data | Artefacto hecho a mano | Tablero en una herramienta de BI |
 |---|---|---|---|
 | De dónde salen los datos | Almacén de datos conectado, o aplicaciones conectadas | Lo que pegas o subes, o conectores personales | Fuentes que configura el equipo de datos |
-| Quién garantiza la cifra | El equipo de datos, si la consulta está certificada (beta) | Nadie, salvo que tú compruebes | Normalmente el equipo de datos |
+| Quién garantiza la cifra | El equipo de datos, si la consulta está certificada | Nadie, salvo que tú compruebes | Normalmente el equipo de datos |
 | Cómo se actualiza | Al abrirlo si toca, y con «Refresh data»; no por horario | Solo lo que cargues de nuevo | Suele haber actualizaciones programadas |
 | Cómo se pide | En lenguaje natural | En lenguaje natural, de a un cambio | Armado por analistas con la herramienta |
-| Estado | Estable; consultas certificadas y compartir en vivo, beta | Estable | Producto del mercado |
+| Estado | Estable | Estable | Producto del mercado |
 | Cuándo elegirlo | Preguntas nuevas sobre datos de la empresa | Una herramienta chica con datos propios | Reportes que toda la empresa usa de forma permanente |
 
 La regla práctica de Óscar es una pregunta: ¿esta cifra va a decidir algo? Si no, un artefacto o un tablero de exploración sirve. Si sí, que salga de una consulta certificada, y si la empresa ya tiene un tablero permanente en su herramienta de BI, no se duplica en Claude.
@@ -2702,6 +2730,8 @@ La idea clave: **Un número que va a decidir algo tiene que salir de una consult
   Respuesta: Los colegas ven resultados sin tener su propia conexión al almacén de datos, pero los ven con el acceso de quien comparte, aunque ellos no podrían verlos solos. Hay que revisar lo que muestra el tablero antes de compartirlo así.
 - **¿Por qué una animación de Motion no es un video generado?**
   Respuesta: Porque Claude escribe código que anima el texto, los gráficos y las formas, y no usa un modelo de video. Por eso no hace personas ni imágenes realistas y se puede cambiar un detalle sin rehacer todo.
+- **¿Puede Óscar usar 3D Builds con su cuenta de la empresa?**
+  Respuesta: No: está en beta solo en Pro, Max y Ultra, y la empresa del curso usa Enterprise.
 - **El sitio claude.ai/design cerró el 14 de diciembre de 2026. ¿Dónde está Claude Design ahora?**
   Respuesta: Integrado en Claude, como una plantilla de artefacto: se pide en una conversación (Output > Design), en la pestaña «Artifacts» o con /design en Claude Code.
 
@@ -2715,16 +2745,20 @@ La idea clave: **Un número que va a decidir algo tiene que salir de una consult
    Pista: busca «qué es dbt data build tool explicado».
 3. ¿Qué es el **linaje** (*data lineage*) de una cifra y cómo habría mostrado las facturas reemitidas de Óscar?
    Pista: busca «data lineage qué es».
-4. ¿Qué es un **códec de video** y por qué el MP4 se reproduce en casi todos los equipos?
+4. ¿Qué hay dentro de un archivo **STL** y cómo lo convierte una impresora 3D en un objeto?
+   Pista: busca «qué es un archivo STL y qué hace un laminador 3D».
+5. ¿Qué es un **códec de video** y por qué el MP4 se reproduce en casi todos los equipos?
    Pista: busca «qué es un códec y qué es un contenedor de video».
 
-## Documentación oficial
+## Documentación oficial: Claude Design, Motion, 3D Builds y Claude Data
 
 - [Get started with Claude Design](https://support.claude.com/en/articles/14604416-get-started-with-claude-design): cómo empezar, el lienzo, los formatos de exportación y el cierre del sitio independiente.
 - [Set up your design system in Claude Design](https://support.claude.com/en/articles/14604397-set-up-your-design-system-in-claude-design): fuentes del sistema de diseño y quién lo comparte.
 - [Move from standalone Claude Design to Claude](https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude): la mudanza al Claude integrado.
 - [Claude Design is built into Claude](https://claude.com/changelog/claude-design-built-into-claude): la entrada del registro de cambios.
-- [Claude Motion](https://support.claude.com/en/articles/17454997): qué es, cómo se pide, MP4 y disponibilidad.
+- [Claude Motion](https://support.claude.com/en/articles/17454997): qué es, cómo se pide, sonido y grabación, exportar y disponibilidad.
+- [Claude 3D Builds](https://support.claude.com/en/articles/19151300): crear, cambiar, probar y exportar un diseño (beta).
+- [Introducing Claude 3D Builds](https://claude.com/resources/articles/claude-3d-builds): el anuncio de 3D Builds.
 - [Get started with Claude Data](https://support.claude.com/en/articles/17454700-get-started-with-claude-data): consultas certificadas, compartir en vivo, fuentes y administración.
 
 ### Para saber más
@@ -2734,15 +2768,15 @@ La idea clave: **Un número que va a decidir algo tiene que salir de una consult
 
 ---
 
-# Voz, móvil y escritorio: Claude en todas partes
+# Las apps de Claude: voz, móvil y escritorio
 
 *Germán Toledo, jefe de técnicos en la calle, pasa el día entre la camioneta, los postes, las casas de los clientes y la oficina, casi siempre con las manos ocupadas. Este capítulo recorre las superficies de Claude que no son un navegador sentado frente a un escritorio: el modo voz, el dictado, la entrada rápida y la escritura rápida, los atajos y los widgets del celular, el Apple Watch, los enlaces que abren Claude con un pedido listo y la app de escritorio. Cada una dice qué plan la tiene y si es estable o beta. Harás un laboratorio: un día de Germán, momento por momento.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/12-voz-movil-y-escritorio.html.
 
-**Germán Toledo**, jefe de técnicos de la empresa de servicios ficticia (120 técnicos en la calle, unas 9.000 visitas al mes, datos todos sintéticos), no trabaja sentado. Su día es una camioneta, un poste, una casa y, al final, una oficina. Las manos casi siempre están ocupadas, y lo que necesita de Claude es corto: dejar anotado el parte de una visita, preguntar un procedimiento, mirar qué viene en la agenda. Para eso importa menos qué hace Claude que **por dónde se le habla**.
+**Germán Toledo**, jefe de técnicos de la empresa de servicios ficticia (120 técnicos en la calle, unas 9.000 visitas al mes, datos todos sintéticos), no trabaja sentado. Su día es una camioneta, un poste, una casa y, al final, una oficina. **Las apps de Claude** (*Claude apps*) son la web, la app de escritorio y las del móvil, y este capítulo mira sobre todo lo que hacen más allá del chat escrito. Las manos casi siempre están ocupadas, y lo que necesita de Claude es corto: dejar anotado el parte de una visita, preguntar un procedimiento, mirar qué viene en la agenda. Para eso importa menos qué hace Claude que **por dónde se le habla**.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez. Los planes del ejemplo son los de Germán, **Enterprise**, y varias funciones de este capítulo no están en ese plan: es una de las lecciones. Germán, además, está en el piloto de Duet que tiene la empresa (un agente proactivo de trabajo, del [capítulo 19](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html)); aquí no se trata.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez. Los planes del ejemplo son los de Germán, **Enterprise**, y varias funciones de este capítulo no están en ese plan: es una de las lecciones. Germán, además, está en el piloto de Duet que tiene la empresa (un agente proactivo de trabajo, del [capítulo 19](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html)); aquí no se trata.
 
 ## Hablarle a Claude mientras manejas o caminas: el modo voz, sus voces, sus conectores y sus idiomas
 
@@ -2755,10 +2789,12 @@ Imagina que, en lugar de escribirle una carta a un colega, lo llamas por teléfo
 - **Manos libres** (*hands-free*) es el modo por defecto: Claude escucha de forma continua y responde en las pausas naturales. En lugares ruidosos conviene cambiar a **pulsar para hablar** (*push-to-talk*), donde mantienes un botón mientras hablas.
 - **Voces.** Eliges una al empezar. Para cambiarla en la web o el escritorio, «Settings > Capabilities» (ajustes > capacidades) y «Voice settings» (o «Settings > General» si «Voice» no está ahí). En el móvil, el ícono de engranaje durante la conversación cambia la voz y la velocidad.
 - **Conectores.** El modo voz puede usar herramientas conectadas como Gmail, Google Calendar, Google Docs y Slack. El plan Free admite una herramienta conectada y los planes de pago, más. Esa lista es la de la ayuda: **Outlook no figura en ella**, y Germán trabaja con Microsoft 365 y Slack, así que en voz cuenta con Slack. Los conectores son del [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html).
-- **Idiomas.** Soporta muchos, y los distintos del inglés están en beta. Se elige en «Settings > Capabilities > Voice > Spoken language» (idioma hablado) o «Settings > General > Voice > Language». El idioma de la interfaz de la app no lo cambia.
+- **Idiomas.** Desde el 17 de diciembre de 2026 son más, 50 en la lista de la ayuda, y los distintos del inglés están en beta en todos los planes. Se elige en «Settings > Capabilities > Voice > Spoken language» (idioma hablado) o «Settings > General > Voice > Language». El idioma de la interfaz de la app no lo cambia.
 - **Planes.** Todos: Free, Pro, Max, Ultra, Team y Enterprise, en móvil, escritorio y web. Las conversaciones de voz **cuentan contra tus límites de uso** como cualquier otra (el [capítulo 2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html) los explica).
 - **Qué queda guardado.** La conversación queda como **texto** en tu historial; el audio no se guarda por defecto. En Free, Pro, Max y Ultra puedes optar por compartir grabaciones con Anthropic para mejorar la voz y el dictado. El [capítulo 6](https://aaramirez.github.io/funcionalidades-de-claude/06-memoria-e-historial.html) trata el historial.
 - **Modelos.** Usa los mismos que el chat de texto: empieza con el último que usaste y pasa a la última generación de ese modelo. **Claude Fable** (el modelo más capaz de la familia; [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html)) **no está disponible en el modo voz.**
+
+**Traducción en vivo** (*live translation*, beta, desde el 17 de diciembre). Dos personas que hablan idiomas distintos comparten un teléfono: pides «Ayúdame a hablar con alguien que habla francés», revisas los dos idiomas en la tarjeta, tocas «Start» y Claude muestra y dice en voz alta cada traducción. Usa los mismos idiomas que el modo voz, pide un iPhone o un Android y está en **Pro, Max y Ultra**, así que Germán, con Enterprise, no la tiene. Avisa a la otra persona de que traduce una IA y de que la conversación queda guardada como texto (el audio se borra), y no dependas de ella en temas médicos, legales o de emergencia, porque Claude puede equivocarse.
 
 Un recordatorio de sentido común: «mientras manejas» significa sin tocar el teléfono, y la atención al volante y las normas de tu país mandan sobre cualquier funcionalidad.
 
@@ -2779,11 +2815,11 @@ Necesitas una cuenta de Claude (el plan gratuito basta) y un micrófono, en el c
 
 Tres funciones se parecen y no son lo mismo.
 
-**Dictado en el móvil** (*dictation*). Abres un chat nuevo, tocas el micrófono a la derecha del campo de texto y hablas; la flecha envía y la «X» cancela. Soporta 12 idiomas (inglés, francés, alemán, hindi, italiano, japonés, coreano, portugués, ruso, español, turco y ucraniano), y los que no son inglés están en beta. **No es modo voz**: el dictado convierte tu voz en texto y Claude responde con texto, mientras que el modo voz es una conversación hablada en la que Claude contesta con voz y puede usar tus herramientas. Está en todos los planes; por defecto, la grabación se borra al convertirse en texto y el pedido queda como texto en el historial.
+**Dictado en el móvil** (*dictation*). Abres un chat nuevo, tocas el micrófono a la derecha del campo de texto y hablas; la flecha envía y la «X» cancela. La ayuda lista 60 idiomas, entre ellos el español, y los que no son inglés están en beta. **No es modo voz**: el dictado convierte tu voz en texto y Claude responde con texto, mientras que el modo voz es una conversación hablada en la que Claude contesta con voz y puede usar tus herramientas. Está en todos los planes; por defecto, la grabación se borra al convertirse en texto y el pedido queda como texto en el historial.
 
 **Entrada rápida en Mac** (*Quick entry*). Con la app de escritorio en macOS, **tocar dos veces la tecla Option** abre un cuadro de texto para un chat nuevo desde cualquier programa (también se puede usar Option + Espacio u otra combinación). Aparece «Drag to take a screenshot» (arrastra para capturar la pantalla): seleccionas un área, o haces clic en una ventana, y se adjunta a tu mensaje. Hay también un atajo de dictado con la tecla de mayúsculas fijas (Caps Lock), apagado por defecto, que requiere macOS 14 o posterior. Pide macOS 12 o posterior, funciona en todos los planes y solo en macOS; en «Settings > Desktop app» (ajustes > app de escritorio) se configura.
 
-**Escritura rápida** (*Quick write*, beta; también se llama «Dictate anywhere», dictar en cualquier parte). Mantienes una tecla, hablas y el texto aparece **en el cursor de casi cualquier aplicación**. Se enciende en «Settings > Desktop app» con «Dictate anywhere» bajo «Quick write», y en macOS pide permisos de Accesibilidad y Micrófono. Tiene cuatro modos: **Dictate** (dictar, manteniendo Right Command en macOS o Right Ctrl en Windows y Linux), **Write for me** (que Claude redacte o edite un texto), **Speak** (hablar) y **Type** (escribir tu pedido). Las teclas se pueden cambiar, `Esc` cancela y el dictado se corta solo a los dos minutos. Pide la app de escritorio 19.28495.0 o posterior y macOS 14 o posterior, Windows o Linux con X11 (no Wayland).
+**Escritura rápida** (*Quick write*, beta; en los ajustes se llama «Dictate anywhere», dictar en cualquier parte). Mantienes una tecla, hablas y el texto aparece **en el cursor de casi cualquier aplicación**. Desde el 17 de diciembre de 2026 se despliega en macOS, Windows y Linux con X11 (no Wayland), y pide la app de escritorio 19.28495.0 o posterior y, en Mac, macOS 14 o posterior. Se enciende en «Settings > Desktop app» con «Dictate anywhere» bajo «Quick write», y en macOS pide permisos de Accesibilidad y Micrófono. Para dictar mantienes Right Command (macOS) o Right Ctrl (Windows y Linux), y con otras dos combinaciones le pides a Claude, hablando o escribiendo, que redacte, edite o responda. Con «Clean up dictation» (limpiar el dictado) Claude ordena lo que dijiste; si lo apagas, quedan tus palabras exactas. Las teclas se pueden cambiar, `Esc` cancela y el dictado se corta solo a los dos minutos. En una computadora con política de dispositivo de Claude queda apagada hasta que un administrador la encienda.
 
 **La trampa del plan**: la escritura rápida es de **Free, Pro, Max y Ultra**, es decir, **no está en Team ni en Enterprise**. Germán, con Enterprise, no la tiene. Tampoco escribe en terminales, gestores de contraseñas ni campos seguros, y los pedidos no aparecen en el historial pero cuentan contra los límites de uso. Y, como todo texto de Claude, puede traer errores: se revisa antes de enviarlo.
 
@@ -2839,7 +2875,7 @@ La app de escritorio de Claude está para **macOS 13 (Ventura) o superior, Windo
 
 No todo está en todas partes. Tres ejemplos que aparecen en la documentación oficial y el registro de cambios, para aprender a mirar la disponibilidad antes de prometerla.
 
-**Personal Finance** (finanzas personales, beta). Es de planes individuales (Pro, Max y Ultra) y solo con bancos de Estados Unidos, con despliegue gradual. Funciona con **Plaid**, una red que conecta aplicaciones con bancos y se encarga del inicio de sesión, de modo que Claude no recibe tu contraseña. Es **solo de lectura**: «no puede mover, administrar ni invertir tu dinero». Se pueden vincular hasta 16 bancos y Claude lee hasta 24 meses de movimientos. No se usa en tareas programadas, tareas de Cowork ni Claude Code, y los chats que usan tus cuentas quedan fuera de la memoria y del resumen mensual. La ayuda advierte que Claude se puede equivocar y que no da consejos de inversión. Germán no la tiene: es de planes individuales en Estados Unidos y no aplica a su cuenta de Enterprise.
+**Personal Finance** (finanzas personales, beta). Es de planes individuales (Pro, Max y Ultra) y solo con bancos de Estados Unidos, con despliegue gradual. Funciona con **Plaid**, una red que conecta aplicaciones con bancos y se encarga del inicio de sesión, de modo que Claude no recibe tu contraseña. Es **solo de lectura**: «no puede mover, administrar ni invertir tu dinero». Desde el 18 de diciembre tiene un **modo de privacidad** (*privacy mode*) que oculta tus saldos a quien mire la pantalla, aunque no oculta los chats; en la web y el escritorio se enciende en el menú de tres puntos de Personal Finance, y en el celular, en sus ajustes. Se pueden vincular hasta 16 bancos y Claude lee hasta 24 meses de movimientos. No se usa en tareas programadas, tareas de Cowork ni Claude Code, y los chats que usan tus cuentas quedan fuera de la memoria y del resumen mensual. La ayuda advierte que Claude se puede equivocar y que no da consejos de inversión. Germán no la tiene: es de planes individuales en Estados Unidos y no aplica a su cuenta de Enterprise.
 
 **Resumen mensual** (*monthly recap*). Un resumen de cómo usaste Claude; requiere memoria y está en Free, Pro, Max y Ultra, no en Team ni Enterprise. Salió de beta el 24 de noviembre de 2026, con despliegue gradual. Hay una contradicción menor entre fuentes sobre si es para todas las regiones o solo para Estados Unidos, así que mira la entrada de esa fecha en el [registro de cambios](https://claude.com/changelog).
 
@@ -2853,6 +2889,7 @@ La regla es la misma de siempre: antes de contarle a un compañero «Claude hace
 |---|---|---|---|---|
 | Modo voz | Sí | Sí | Sí | Sí, hablando |
 | Dictado | No figura | Atajo de dictado en Mac y escritura rápida | Sí (micrófono del campo de texto) | No |
+| Traducción en vivo (beta) | No | No | iPhone y Android, en Pro, Max y Ultra | No |
 | Entrada rápida | No | Solo macOS | No | No |
 | Escritura rápida (beta) | No | Mac, Windows y Linux X11; no en Team ni Enterprise | No | No |
 | Widgets | No | No | Estándar en iOS y Android; hechos por Claude (beta) en Pro, Max y Ultra | No |
@@ -2928,6 +2965,7 @@ La idea clave: **La mejor superficie es la que tienes a mano en ese momento, sie
 - [Use voice mode](https://support.claude.com/en/articles/11101966-use-voice-mode): iniciar, manos libres, voces, conectores, idiomas y planes.
 - [Use dictation on Claude mobile](https://support.claude.com/en/articles/10065434-use-dictation-on-claude-mobile): dictado en iOS y Android.
 - [Install Claude Desktop](https://support.claude.com/en/articles/10065433-install-claude-desktop): instalación, Linux, canales de actualización y extensiones.
+- [Use live translation](https://support.claude.com/en/articles/19080023-use-live-translation): la traducción en vivo (beta).
 - [Use Quick entry with Claude Desktop on Mac](https://support.claude.com/en/articles/12626668-use-quick-entry-with-claude-desktop-on-mac): la entrada rápida.
 - [Use Quick write in Claude Desktop](https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop): la escritura rápida (beta).
 - [Make your own home screen widgets with Claude for iOS](https://support.claude.com/en/articles/18999074-make-your-own-home-screen-widgets-with-claude-for-ios): los widgets que Claude fabrica.
@@ -2950,7 +2988,7 @@ La idea clave: **La mejor superficie es la que tienes a mano en ese momento, sie
 
 **Irene Castaño** es la persona de seguridad y gobierno de la empresa de servicios ficticia, la que administra Claude en la organización: 800 asientos del plan Enterprise, con datos sintéticos como en todo este curso. El comité le pidió una lista corta: de las aplicaciones de la empresa, ¿cuáles puede leer Claude y en cuáles puede escribir? Su respuesta de partida es conservadora: los conectores de **Microsoft 365** (correo, calendario y archivos) y de **Slack** (el chat interno) quedan aprobados para todos, y el resto no se enciende sin una razón. Para decidirlo bien necesita entender qué es un conector, qué permisos hereda Claude y quién puede cambiarlos.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva enlace es explicación de este curso.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva enlace es explicación de este curso.
 
 ## Un enchufe universal: qué es MCP sin tecnicismos
 
@@ -2977,6 +3015,8 @@ No necesitas cuenta. Abre la página [Qué es MCP](https://modelcontextprotocol.
 ## El directorio: de Google Workspace a Slack, y los permisos que hereda Claude
 
 El **directorio de conectores** (*Connectors Directory*) es el catálogo donde se elige qué conectar. Se abre desde el menú «+» de una conversación o desde la página de configuración de conectores, y cada entrada dice para qué sirve, qué puede leer y escribir y en qué planes está. Hay conectores de **Google Workspace** (Drive, Gmail y Calendar), de **Microsoft 365** (Outlook, OneDrive, SharePoint y OneNote, que funcionan en el chat y no dentro de las aplicaciones de Office), de GitHub, Slack, 1Password, Salesforce (disponible de forma general en Team y Enterprise desde el 15 de diciembre de 2026), QuickBooks y muchos más. La ayuda oficial detalla los de [Google Workspace](https://support.claude.com/en/articles/10166901-use-google-workspace-connectors) y el de [Microsoft 365](https://support.claude.com/en/articles/15183774-connect-to-microsoft-365).
+
+Desde el 16 de diciembre de 2026, en los planes Free, Pro y Max se pueden conectar **varias cuentas de Google** (*multiple accounts*, en **beta**, versión de prueba abierta que aún puede cambiar) a Gmail, Google Calendar o Google Drive: en **Customize** (Personalizar) se abre el conector y se elige **Add another account** (agregar otra cuenta). Así, una sola conversación puede buscar en el correo personal y en el de un segundo proyecto, o encontrar un hueco libre en dos calendarios. Funciona en claude.ai, la app de escritorio e iOS y Android (fuente: [varias cuentas de Google](https://claude.com/changelog/connect-multiple-google-accounts)).
 
 Los conectores están disponibles para todos los usuarios en Claude (web), Cowork, Claude Desktop y las apps móviles; la instalación desde el móvil es beta y la vía principal para conectores propios sigue siendo la web o el escritorio. En los planes Team y Enterprise, cada persona solo puede usar los conectores que el **Owner** (propietario de la organización) habilitó, y cada una se autentica con su propia cuenta: no hay una «cuenta compartida de Claude» que vea todo.
 
@@ -3048,10 +3088,10 @@ La regla de prudencia es la del plug-in o la aplicación que se instala de un te
 
 Un **conector interactivo** (*interactive connector*, de las **MCP Apps**) muestra una aplicación del servicio dentro de la conversación: por ejemplo, ante «muéstrame mis tareas abiertas», aparece el tablero de tareas, donde puedes marcar una como hecha. Funciona en la web, el escritorio, iOS y Android; en el directorio se reconocen por la etiqueta «In-chat UI» o «Interactive». Cada desarrollador construye la suya, así que lo que ves y lo que puedes hacer varía. Algo que se selecciona en la aplicación puede tener efecto inmediato en el servicio: la ayuda pide mirar qué hace un botón antes de pulsarlo, como en el sitio original. La aplicación corre en un marco aislado y solo puede contactar los dominios que el conector declaró de antemano (fuente: [conectores interactivos](https://support.claude.com/en/articles/13454812-use-interactive-connectors-in-claude)).
 
-Dos novedades están en **beta** (versión de prueba abierta, que aún puede cambiar):
+Dos novedades de diciembre amplían lo que un conector hace:
 
-- **Enviar y guardar archivos en aplicaciones conectadas** (*file transfers*): Claude puede mandar un archivo a una app conectada y guardar archivos desde ella. En Pro, Max y Ultra se despliega por etapas; en Team y Enterprise está apagada hasta que el Owner la active (fuente: [enviar y guardar archivos](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)).
-- **Iniciar sesión con Claude en otras apps** (*Sign in with Claude*): según el título de su artículo, permite usar tu cuenta de Claude para entrar a otras aplicaciones (fuente: [iniciar sesión en otras apps con tu cuenta de Claude](https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps)). Se trata aquí solo para que la reconozcas.
+- **Enviar y guardar archivos en aplicaciones conectadas** (*file transfers*, transferir archivos), disponible de forma general desde el 18 de diciembre de 2026: le pides a Claude que mande un archivo a una app conectada, o que guarde uno que la app ofrece, por ejemplo poner en tu almacenamiento en la nube una presentación que Claude hizo. Sirve con los conectores del directorio cuyo desarrollador agregó el soporte de archivos, y Claude pide permiso antes de enviar el primer archivo a cada app. Está en la web, Claude Desktop, iOS, Android y Claude Code (en Claude Code en la web sigue en beta). Viene encendido en Pro, Max y Ultra; en Free funciona solo en los chats y aún se despliega; en Team y Enterprise está apagado hasta que el Owner lo active (fuente: [enviar y guardar archivos](https://support.claude.com/en/articles/18534325-send-files-to-connected-apps-and-save-files-from-them)).
+- **Iniciar sesión con Claude en otras apps** (*Sign in with Claude*), en **beta** en Free, Pro, Max, Ultra y Team: puedes crear una cuenta o entrar en plugins compatibles (el [capítulo 14](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html) explica qué es un plugin) con tu cuenta de Claude, sin una contraseña aparte. Sirve solo para crear la cuenta e iniciar sesión (fuente: [iniciar sesión en otras apps con tu cuenta de Claude](https://support.claude.com/en/articles/19079089-use-your-claude-account-to-sign-in-to-other-apps)).
 
 ## Lo que controla la organización: aprobados, autoconexión y túneles
 
@@ -3146,7 +3186,7 @@ La idea clave: **Un conector le presta tus permisos a Claude: se da solo lo nece
 
 **Celia Bastidas** supervisa el centro de atención de la empresa de servicios ficticia: 90 agentes, unos 40.000 contactos al mes, y reclamos de tres clases que se repiten. **R1**: un cobro duplicado de noviembre (dos cargos de US$30). **R2**: una visita técnica que no se hizo (el cliente esperó toda la mañana del 9 de diciembre). **R3**: un cambio de plan sin aviso del nuevo precio (de US$30 a US$36). En el capítulo 7 armó el proyecto de Claude «Atención: reclamos», con los manuales del área. Ahora le falta otra cosa: que cada respuesta siga el mismo procedimiento (verificar, compensar según la política, cerrar con un plazo) sin que cada agente tenga que acordarse. Eso es lo que resuelve una **skill**.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de los reclamos y las políticas de compensación son ejemplos sintéticos del curso.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de los reclamos y las políticas de compensación son ejemplos sintéticos del curso.
 
 ## El manual de procedimientos que el asistente lee solo cuando lo necesita: qué es una skill
 
@@ -3158,7 +3198,7 @@ La documentación lo llama **divulgación progresiva** (*progressive disclosure*
 
 *Diagrama: **Tres niveles de carga.** Un pedido («responde este reclamo por un cobro duplicado») baja a tres cajas. Nivel 1, siempre a la vista: el nombre y la descripción de cada skill, poco texto. Nivel 2, si el pedido coincide: las instrucciones del archivo SKILL.md. Nivel 3, solo si hace falta: los archivos de apoyo que SKILL.md menciona, como la política de compensaciones. Debajo, la consecuencia: la descripción es el aviso que le dice a Claude cuándo usar la skill.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html#14-diagrama-1))
 
-Para usar skills hace falta que esté activada la **ejecución de código y creación de archivos** (*code execution and file creation*, en Settings > Capabilities, o «Create and edit files» en el diseño nuevo). En Team y Enterprise, el **Owner** (propietario de la organización, quien la administra) la enciende en Organization settings > Plugins & skills, pestaña Policy; en Team viene activada de fábrica. Las skills están en todos los planes (Free, Pro, Max, Ultra, Team y Enterprise) y en Claude Code; para quienes desarrollan, en la interfaz de programación (*Application Programming Interface*, API) están en beta (el capítulo 26 las trata). Se administran en `claude.ai/customize/skills`.
+Para usar skills hace falta que esté activada la **ejecución de código y creación de archivos** (*code execution and file creation*, en Settings > Capabilities, o «Create and edit files» en el diseño nuevo). En Team y Enterprise, el **Owner** (propietario de la organización, quien la administra) la enciende en Organization settings > Plugins & skills, pestaña Policy; en Team viene activada de fábrica. Las skills están en todos los planes (Free, Pro, Max, Ultra, Team y Enterprise) y en Claude Code; para quienes desarrollan, en la interfaz de programación (*Application Programming Interface*, API) son estables desde el 19 de agosto de 2026 (el capítulo 26 las trata). Se administran en `claude.ai/customize/skills`.
 
 ## Las skills integradas, las de socios y las que creas tú
 
@@ -3170,6 +3210,8 @@ La ayuda oficial distingue cuatro orígenes:
 - **De la organización** (*organization provisioned skills*): en Team y Enterprise, los Owners las ponen a disposición de todos; aparecen en la lista de cada miembro con un indicador de equipo y cada persona puede apagarlas.
 
 *Diagrama: **Cuatro orígenes de una skill.** Cuatro tarjetas: las integradas (Anthropic; Excel, Word, PowerPoint y PDF; Claude las usa solas), las de socios (Notion, Figma, Atlassian; con sus conectores), las propias (las creas tú; solo las ves tú salvo que las compartas) y las de la organización (las provee un Owner; cada persona puede apagarlas en su lista). Al pie, una regla: una skill de terceros trae instrucciones y archivos, así que se instala solo de fuentes de confianza.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html#14-diagrama-2))
+
+Además de esos cuatro orígenes, un **conector** puede traer sus propias skills: un servidor del protocolo de contexto de modelos (*Model Context Protocol*, **MCP**, capítulo 13) entrega, junto con sus herramientas, las instrucciones para usarlas bien. Desde el 18 de diciembre de 2026 está disponible de forma general (*skills over MCP*). En Pro, Max y Ultra viene encendido y no hay ningún interruptor. En Team y Enterprise está apagado hasta que la organización lo active, y el 21 de enero de 2027 pasa a estar encendido por defecto para los miembros que cumplan las condiciones; quien administra puede dejarlo apagado cambiando antes dos ajustes. Como una skill puede indicar a Claude que ejecute código, agrega solo servidores en los que confíes (fuente: [skills de servidores MCP](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available) y [la página de MCP en Claude Code](https://code.claude.com/docs/en/mcp)).
 
 En las aplicaciones de Microsoft 365 (Excel, Word, PowerPoint y Outlook), escribir `/` en la barra lateral muestra las skills disponibles; también se puede describir la tarea y dejar que Claude elija (el capítulo 15 muestra esos complementos). La ayuda de skills advierte algo que vale para todas: instala skills solo de fuentes de confianza, y revisa los archivos que traen, sus dependencias y cualquier instrucción que se conecte con redes externas antes de activarla (fuente: [usar skills en Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude)).
 
@@ -3234,6 +3276,8 @@ Al aprobar, se elige la **disponibilidad**: **Available to install** (aparece en
 
 *Diagrama: **De una persona a toda la organización.** Una persona crea una skill o un plugin y elige Publish to org. La política de publicación decide el camino: Requires review (un Owner aprueba o rechaza), Open (se publica sin revisión) u Off (el botón no aparece). En Enterprise, si el escaneo de seguridad (beta) está activo, el elemento debe pasarlo. Al final, la biblioteca de la organización lo ofrece con una de tres disponibilidades: Available to install, Installed by default o Required.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html#14-diagrama-4))
 
+Desde el 18 de diciembre de 2026, además, una actualización de un plugin de la organización que llega sincronizada desde Git puede esperar a que termine su escaneo de contenido mientras los miembros siguen con la versión que ya tenían. El cambio llega poco a poco a las organizaciones.
+
 El **escaneo de seguridad de skills y plugins** (*skill and plugin security scanning*, Enterprise, **beta** desde el 6 de agosto de 2026) revisa lo que viene de terceros: lo que pasa se instala con normalidad, lo riesgoso muestra un aviso y lo malicioso se bloquea hasta que se corrija y se vuelva a subir. No está disponible para organizaciones con claves de cifrado administradas por el cliente (*customer-managed encryption keys*, CMEK), retención cero de datos (*ZDR*, *zero data retention*: el proveedor no guarda lo que envías) ni HIPAA (*Health Insurance Portability and Accountability Act*, la ley de EE. UU. sobre datos de salud; el capítulo 30 explica estos términos). En las organizaciones HIPAA, las skills vienen apagadas hasta que un Owner las active.
 
 Una consecuencia que conviene saber: las skills que provee la organización también se cargan en Claude Code, la herramienta para programar (el capítulo 20 la presenta). Quien administra puede cortar esa sincronización con la configuración administrada (`syncClaudeAiSkills`); la configuración administrada se explica en los capítulos 21 y 29.
@@ -3251,6 +3295,8 @@ No necesitas cuenta. Abre la guía [Aprovisionar y administrar skills para tu or
 ## Plugins: skills y conectores en un solo paquete
 
 Un **plugin** (*plugin*) empaqueta en una sola unidad skills, conectores del protocolo MCP (*Model Context Protocol*), comandos y agentes. Se agrega una vez desde **Customize > Plugins** y queda guardado en tu cuenta, de modo que también está en Cowork y en Claude Code sin instalarlo de nuevo (fuente: [plugins](https://claude.com/docs/plugins/overview)). La página de plugins ofrece tres entradas: uno de la lista (directorio de Anthropic y de tu organización), **Add > Add marketplace** (un *marketplace*, «mercado»: un catálogo de plugins en un repositorio de Git) o **Add > Upload plugin** (un `.zip` o `.plugin`). También se puede **Create with Claude**: una conversación donde Claude arma el plugin contigo.
+
+Algunos plugins permiten crear la cuenta o entrar con tu cuenta de Claude, sin un usuario aparte (*Sign in with Claude*, iniciar sesión con Claude, en **beta** en Free, Pro, Max, Ultra y Team desde el 16 de diciembre de 2026). Sirve solo para eso: crear la cuenta e iniciar sesión. Entre los primeros que lo admiten están Airtable, monday.com, Netlify, Sentry, Supabase, Vercel, WordPress.com y Zapier, con HubSpot y Plaud anunciados (fuente: [iniciar sesión en plugins con tu cuenta de Claude](https://claude.com/changelog/sign-in-with-claude-is-now-available)).
 
 No todos los componentes funcionan en todas partes. Los conectores de un plugin deben conectarse con tu cuenta (o con la que el Owner agregó), y las skills cargan aunque no conectes nada.
 
@@ -3336,7 +3382,7 @@ La idea clave: **Lo que tu equipo sabe hacer bien se escribe una vez como skill 
 
 **Óscar Lizarazo** es analista de finanzas en la empresa de servicios ficticia. Tiene abierto el presupuesto 2027, una hoja con cuatro supuestos: **150.000 clientes** al inicio, **2.500 altas** al mes, **1,5 % de bajas** mensuales y una tarifa de **US$30** con un alza del 5 % en abril. La directora de operaciones le pidió ver qué pasa si las bajas suben a 2,0 %. Hasta hoy, Óscar cambiaba la celda, revisaba a mano que todo se recalculara y armaba el resumen en otra aplicación. Con Claude dentro de Excel puede pedirlo en la barra lateral, sin copiar nada. Este capítulo trata de esa idea: en vez de llevarle los papeles al asistente, llevar al asistente al escritorio.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de Óscar son sintéticos, como todos los del curso.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de Óscar son sintéticos, como todos los del curso.
 
 ## Llevar al asistente a tu escritorio en vez de llevarle los papeles
 
@@ -3388,15 +3434,15 @@ No necesitas cuenta. Abre la documentación de [Claude para Excel](https://claud
 
 El mismo complemento («Claude for Microsoft 365») existe para otras tres aplicaciones. Según la página oficial de cada una, están en los mismos planes que Excel; confírmalo ahí, porque los planes cambian:
 
-- **Claude para Word** redacta y edita con **control de cambios** (*tracked changes*) y comentarios, y puede listar las ediciones de un documento marcado por la otra parte.
-- **Claude para PowerPoint** lee, edita y genera diapositivas con tus plantillas; desde el 16 de diciembre de 2026 arma varias diapositivas en paralelo.
+- **Claude para Word** redacta y edita con **control de cambios** (*tracked changes*) y comentarios. Desde el 16 de diciembre de 2026 puedes pedirle que trabaje sobre las marcas de la otra parte: en el modo de control de cambios, cada edición de Claude llega como un cambio marcado y todas quedan listadas en un solo lugar, para que las aceptes o rechaces una por una (fuente: [Claude para Word](https://claude.com/changelog/claude-for-word-redlining)).
+- **Claude para PowerPoint** lee, edita y genera diapositivas. Desde el 16 de diciembre de 2026 arma varias en paralelo, parte de tus plantillas, respeta el aspecto y las convenciones de la presentación a la que agregas y elige un gráfico acorde con tus datos.
 - **Claude para Outlook** ayuda a priorizar la bandeja, redactar en tu voz, resumir hilos y buscar horarios; el administrador da el consentimiento de Microsoft Graph, la interfaz de Microsoft para que otras aplicaciones lean el correo y el calendario.
 
 Lo más útil es que se hablan entre sí. Con **«Let Claude work across files»** (Dejar que Claude trabaje entre archivos) encendido en cada complemento, una sola conversación puede leer de una aplicación y escribir en otra: pasar cifras de un modelo de Excel a una diapositiva, resumir un documento de Word en diapositivas o responder un hilo de Outlook con una cifra de la hoja. La función viene activada de fábrica en Pro y Max y apagada en Team y Enterprise; el interruptor es por dispositivo, y un **Owner** (propietario de la organización, quien la administra) puede apagarla para toda la organización en Organization settings > Products > Office Agents. Tiene límites: Claude solo lee y escribe en los archivos que están **abiertos** y no puede crear, abrir ni cerrar archivos (fuente: [trabajar entre apps de Microsoft 365](https://claude.com/docs/office-agents/work-across-apps)).
 
 *Diagrama: **Una conversación, cuatro aplicaciones.** En el centro, «una conversación»; alrededor, Excel (el modelo de presupuesto), PowerPoint (la presentación), Word (la nota) y Outlook (el hilo de correo), unidos por flechas de ida y vuelta. Al pie, los requisitos: archivos abiertos, complemento activado y «Let Claude work across files» encendido en cada uno; encendido de fábrica en Pro y Max, apagado en Team y Enterprise.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/15-claude-en-tus-aplicaciones.html#15-diagrama-3))
 
-En la empresa de la historia, **Irene** dejó activados para todos los complementos de Excel, Word, PowerPoint y Outlook; los de Microsoft 365 se despliegan desde el centro de administración de Microsoft. Cada complemento tiene sus propias **instrucciones permanentes** (*persistent instructions*) en Settings, por ejemplo «formatea los números con separador de miles»; las de Excel solo valen en Excel.
+En la empresa de la historia, **Irene** dejó activados para todos los complementos de Excel, Word, PowerPoint y Outlook; los de Microsoft 365 se despliegan desde el centro de administración de Microsoft. Cada complemento tiene sus propias **instrucciones permanentes** (*persistent instructions*) en Settings, por ejemplo «formatea los números con separador de miles»; las de Excel solo valen en Excel. Desde el 16 de diciembre de 2026, además, quien administra un plan Enterprise puede revisar los controles de seguridad de estos cuatro complementos en **Organization settings > Security posture** (ajustes de la organización, postura de seguridad), que los compara con la configuración que recomienda Anthropic (fuente: [centro de seguridad](https://claude.com/changelog/security-center-covers-microsoft-365)).
 
 ## Claude en Google Docs, Sheets y Slides (beta): ediciones en el lugar y cuándo pide permiso
 
@@ -3434,7 +3480,7 @@ Qué ofrece:
 - **Flujos grabados** (*recorded workflows*): grabas tus pasos y los guardas como atajo; solo en el panel clásico.
 - **Tareas programadas** diarias, semanales, mensuales o anuales, y **atajos**: un pedido guardado que se invoca con «/».
 
-Y la parte seria. La propia documentación dice que Claude en Chrome «está mejorado con clasificadores de seguridad, pero sigue siendo riesgoso». La guía de uso seguro enumera el riesgo y las precauciones: una página, un correo o un documento puede traer instrucciones escondidas que traten de desviar a Claude; Claude toma capturas de las pestañas con las que trabaja, así que lo que está a la vista puede entrar en la conversación; y conviene empezar con sitios de confianza, usar un perfil de navegador aparte, y no usarlo para cuentas financieras, documentos legales, información médica ni cuentas de trabajo con datos sensibles de la empresa (fuente: [usar Claude en Chrome con seguridad](https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely)). El panel parte en «Automatically approve» (Claude revisa cada acción y pregunta cuando hace falta); para revisar todo, se pasa a «Manually approve». En Team y Enterprise, los administradores pueden permitir o bloquear sitios.
+Y la parte seria. La propia documentación dice que Claude en Chrome «está mejorado con clasificadores de seguridad, pero sigue siendo riesgoso». La guía de uso seguro enumera el riesgo y las precauciones: una página, un correo o un documento puede traer instrucciones escondidas que traten de desviar a Claude; Claude toma capturas de las pestañas con las que trabaja, así que lo que está a la vista puede entrar en la conversación; y conviene empezar con sitios de confianza, usar un perfil de navegador aparte, y no usarlo para cuentas financieras, documentos legales, información médica ni cuentas de trabajo con datos sensibles de la empresa (fuente: [usar Claude en Chrome con seguridad](https://support.claude.com/en/articles/12902428-use-claude-in-chrome-safely)). El panel parte en «Automatically approve» (Claude revisa cada acción y pregunta cuando hace falta); para revisar todo, se pasa a «Manually approve». En Team y Enterprise, los administradores pueden permitir o bloquear sitios. Dos ayudas recientes para iniciar sesión durante una tarea (códigos de verificación y un formulario seguro para claves) también valen en Claude en Chrome; las explica el [capítulo 18](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html).
 
 *Diagrama: **Qué puede hacer Claude en Chrome y cómo usarlo con cuidado.** A la izquierda, sus funciones: panel lateral, varias pestañas, flujos grabados (solo en el panel clásico), tareas programadas y atajos. A la derecha, las precauciones: es una extensión de Chrome y no corre en el móvil; en Team y Enterprise los administradores pueden permitir o bloquear sitios; el panel parte en Automatically approve; y una página puede traer instrucciones escondidas, así que se usa en sitios de confianza. Debajo, dos notas: las tareas con archivos locales necesitan la app de escritorio abierta, y el capítulo 18 compara Chrome con el navegador integrado y con el uso de la computadora.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/15-claude-en-tus-aplicaciones.html#15-diagrama-5))
 
@@ -3532,7 +3578,7 @@ La idea clave: **Claude dentro de la aplicación ve lo que ves tú y edita en el
 
 Hasta ahora, Claude era una conversación entre una persona y el asistente. En este capítulo, Claude entra a lugares donde hay más gente. **Celia Bastidas**, supervisora del centro de atención de la empresa de servicios ficticia (90 agentes, unos 40.000 contactos al mes), escribe en el canal de Atención de Slack: «@Claude, resume los reclamos de cobro duplicado de esta semana». La respuesta aparece en el hilo, y la ve el equipo de Atención (95 personas en el grupo). Y **Óscar Lizarazo**, de finanzas, invita a Claude a la reunión de seguimiento del presupuesto 2027, en Google Meet, para que tome notas y deje las tareas por escrito.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de la empresa son ficticios.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de la empresa son ficticios.
 
 ## Un integrante más del equipo, visible para todos
 
@@ -3573,6 +3619,8 @@ En la empresa de la historia, **Irene Castaño** (seguridad y gobierno) activó 
 **Claude Tag** (*etiquetar a Claude*) es Claude en **Slack**, para los planes Team y Enterprise. Reemplazó a «Claude en Slack» desde el 3 de agosto de 2026 y está disponible de forma general, sin etiqueta de beta. Cualquier persona puede escribir **@Claude** en un canal, en un hilo o en un mensaje directo, y también usar el panel del asistente de IA (inteligencia artificial) de Slack. Claude responde ahí mismo, y en un canal lo ve todo el canal.
 
 Un rasgo práctico: cuando Claude trabaja en una tarea, la documentación explica que lo hace en un **entorno aislado temporal** (*sandbox*): se crea cuando empieza la conversación, guarda el código o los archivos con los que trabaja, y se descarta cuando la conversación queda inactiva. No trabaja en tu computadora (fuente: [Claude Tag, visión general](https://claude.com/docs/claude-tag/overview)). Tag parte sin acceso propio a tus sistemas externos: el administrador conecta los servicios, y los miembros pueden dejar que Claude use sus propios conectores para sus pedidos.
+
+**Elegir el esfuerzo en un hilo.** Desde el 19 de diciembre de 2026, en Slack puedes mencionar a Claude con **`!effort`** y un nivel, por ejemplo `!effort xhigh`, para fijar cuánto se esfuerza en ese hilo. El **esfuerzo** (*effort*) es cuánto razona Claude antes de responder: más esfuerzo puede dar respuestas más trabajadas, pero tarda más y consume más (el [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html) lo explica; fuente: [novedades de la semana](https://claude.com/changelog/also-shipped-december-14-2026)). Como Tag se cobra por uso, conviene subirlo solo cuando la tarea lo pide.
 
 **Memoria por canal.** Claude Tag recuerda según el lugar: tiene memoria por canal, y los Owners pueden ver, editar o borrar esa memoria (fuente: [qué recuerda Claude Tag](https://claude.com/docs/claude-tag/users/memory.md)). Las conversaciones de Slack y las de la web no aparecen en el historial de la otra.
 
@@ -3688,7 +3736,7 @@ La idea clave: **Cuando Claude trabaja para un grupo, todo el grupo sabe que est
 
 **Celia Bastidas** es supervisora del centro de atención de la empresa de servicios ficticia (datos inventados, igual que en todo el curso). Cada lunes tiene que contarle a la directora de operaciones cómo le fue al centro la semana anterior. La semana del 7 al 13 de diciembre de 2026 entraron **9.300 contactos**: 4.650 por teléfono, 3.255 por chat y 1.395 por correo. Hoy copia esas cifras de tres reportes a un documento. Con **Cowork** (*Claude Cowork*, el modo de Claude para tareas de varios pasos que terminan en archivos) puede dejar el trabajo encargado y volver a recoger el informe hecho.
 
-Una advertencia, una sola vez en el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo que se marca como «explicación del curso» no es una afirmación de Anthropic.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez en el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo que se marca como «explicación del curso» no es una afirmación de Anthropic.
 
 ## Encargar en vez de preguntar: de la respuesta al entregable terminado
 
@@ -3763,6 +3811,10 @@ El **modo de permiso** (*permission mode*) decide cuándo Claude te pregunta ant
 - **Manual**: Claude pregunta antes de usar herramientas nuevas o abrir sitios nuevos.
 
 Por defecto, los planes Pro, Max, Ultra y Team suelen empezar en Auto, y **Enterprise empieza en Manual**, salvo en el panel lateral de Claude en Chrome. La empresa ficticia es Enterprise: salvo que Irene cambie algo, Celia empieza en Manual. En Team y Enterprise, además, el administrador puede apagar Auto para toda la organización. El modo vale para toda la conversación y se puede cambiar o detener la tarea en cualquier momento.
+
+Un aviso con fecha sobre el modo Auto: según el registro de cambios del 18 de diciembre de 2026, desde el **16 de febrero de 2027** exigirá que las revisiones de seguridad se hagan en los servidores, así que conviene actualizar Claude Desktop a la versión 19.9903.1 o posterior; si no, podrías perder el modo Auto (fuente: [cambios del modo automático](https://claude.com/changelog/auto-mode-changes-february-16); el [capítulo 21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) lo detalla).
+
+Si una tarea en el navegador se topa con una pantalla de acceso, desde el 18 de diciembre de 2026 hay dos ayudas: Claude puede buscar el **código de verificación** (*verification code*, el número de un solo uso que algunos sitios envían por correo) en una aplicación conectada y escribirlo si tú lo autorizas, y puede pedirte un PIN (número de identificación personal) o una clave en un **formulario seguro** (*secure form*), aparte del chat. El [capítulo 18](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html) explica planes y cuidados.
 
 Cada herramienta de un conector (por ejemplo, «enviar un correo») tiene además su propio permiso, y los dos mandos trabajan juntos. Son **tres niveles**: *Always allow*, *Always ask* (antes llamado *Needs approval*, el mismo nivel con un nombre nuevo) y *Blocked*; el [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) explica los nombres.
 
@@ -3917,7 +3969,7 @@ La idea clave: **Se delega una meta con su entregable y sus límites, y se revis
 
 **Germán Toledo** es jefe de técnicos en la empresa de servicios ficticia (datos inventados): coordina a 120 técnicos que hacen unas 9.000 visitas al mes. Cada mañana abre el portal web de un proveedor de repuestos, entra con su usuario y revisa el estado de 12 pedidos de materiales. El portal no tiene **conector** (*connector*, el enchufe oficial entre Claude y una aplicación, tema del [capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html)). Germán se pregunta si Claude podría hacer esa consulta por él, abriendo la página como lo haría una persona. Sí puede, de tres maneras, y este capítulo las pone en orden.
 
-Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» no es una afirmación de Anthropic. Cómo se encarga una tarea completa lo explica el [capítulo 17](https://aaramirez.github.io/funcionalidades-de-claude/17-cowork.html); aquí vemos qué puede tocar Claude cuando la tarea sale de la conversación.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» no es una afirmación de Anthropic. Cómo se encarga una tarea completa lo explica el [capítulo 17](https://aaramirez.github.io/funcionalidades-de-claude/17-cowork.html); aquí vemos qué puede tocar Claude cuando la tarea sale de la conversación.
 
 ## Prestar el teclado: de usar conectores a usar el navegador y, como último recurso, la pantalla
 
@@ -3943,7 +3995,13 @@ Claude puede navegar también con tu propio Chrome por medio de la extensión **
 
 *Diagrama: **Cuatro maneras de que Claude llegue a una página.** Una cuadrícula de dos por dos. Navegador integrado: dentro de Claude Desktop, con las sesiones que inicias o importas ahí. Claude en Chrome: tu propio Chrome, con las sesiones que ya tienes. Navegador en la nube: un navegador en servidores de Anthropic del que puedes tomar el control (beta). Uso de la computadora: ya no es un navegador sino tu pantalla, con permiso por aplicación. Cada caja dice dónde corre, qué sesiones usa y qué hay que tener abierto.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html#18-diagrama-2))
 
-Sobre lo que Claude ve al escribir en una página del navegador integrado, la documentación dice que está diseñado para **no ver** contraseñas en campos de contraseña, datos de tarjetas, códigos de un solo uso ni otra información que detecte como sensible, pero advierte que la detección no es perfecta: no escribas nada que no quieras que vea. Los pagos, la banca y las cuentas médicas se manejan en tu propio navegador.
+Sobre lo que Claude ve al escribir en una página del navegador integrado, la documentación dice que está diseñado para **no ver** contraseñas en campos de contraseña, datos de tarjetas, códigos de un solo uso que tecleas ni otra información que detecte como sensible, pero advierte que la detección no es perfecta: no escribas nada que no quieras que vea. Los pagos, la banca y las cuentas médicas se manejan en tu propio navegador.
+
+Hay tres ayudas para cuando un sitio pide iniciar sesión a media tarea. Dos son nuevas del 18 de diciembre de 2026; la otra, la de los códigos, ya estaba en Pro, Max y Ultra, y ese día llegó también a Team:
+
+- **Códigos de verificación** (*two-step verification codes*, el segundo paso de un acceso, un número de un solo uso). Claude puede buscar el código en una aplicación conectada, como tu correo, y escribirlo cuando le das el visto bueno (**Fill in**, completar); también puedes elegir **Type it instead** (lo escribo yo). Claude **sí ve** el código que encuentra, y queda en el chat. Funciona en el navegador integrado, Claude en Chrome y el navegador en la nube. Está en Pro, Max, Ultra y Team, encendido por defecto, y quien administra puede apagarlo; en Enterprise se encenderá por defecto el 19 de enero de 2027 (fuente: [códigos de verificación](https://claude.com/changelog/claude-finds-verification-codes)). Aprueba solo un código que tú hayas pedido y mira qué sitio nombra el formulario.
+- **Formulario seguro para PIN y claves** (*secure form*): un PIN (número de identificación personal) o una clave de API se escriben en un formulario aparte, pensado para que no queden en el chat, y el navegador los completa en la página. Si el sitio muestra o conserva el dato en pantalla, Claude podría leerlo, y no está disponible en todos los sitios. Se despliega en Pro, Max y Ultra y en planes Team y Enterprise que cumplan las condiciones, y pide la versión más reciente de Claude Desktop (fuente: [formulario seguro](https://claude.com/docs/cowork/built-in-browser)).
+- **Inicios de sesión guardados** (*saved logins*, en **beta**): al iniciar sesión en una tarea eliges **Save for next time** (guardar para la próxima) y el navegador en la nube puede entrar por ti en visitas siguientes; la contraseña la escribe el navegador y Claude no ve esos campos. Se despliega poco a poco en Pro, Max y Ultra en Estados Unidos, en la web, Mac e iOS, en Claude y en Duet. Por defecto las contraseñas se protegen con tu **llave de acceso** (*passkey*, una forma de entrar sin contraseña) y apruebas cada ingreso; si eliges **Always allow** (permitir siempre), Anthropic guarda la clave de cifrado y puede abrir esa contraseña. Muchos bancos y los accesos únicos de empresa no se pueden guardar (fuente: [inicios de sesión guardados](https://support.claude.com/en/articles/19073289)).
 
 ### Práctica (en el navegador): Lee cómo guarda tus sesiones el navegador integrado
 
@@ -3959,7 +4017,7 @@ No necesitas cuenta de Claude para leer. Abre la página oficial [Usar el navega
 
 El **navegador en la nube** (*cloud browser*) es un navegador que corre en servidores de Anthropic, no en tu computadora. Está en **beta** y en despliegue gradual en **Pro, Max y Ultra**, en la web, el escritorio y el móvil; **no está disponible en Free, Team ni Enterprise**. Se abre desde una tarjeta en el chat o la tarea (en la web y el escritorio, también con el ícono del panel lateral).
 
-Su gracia es el **traspaso**: cuando hay que hacer algo que solo tú puedes hacer, como iniciar sesión, eliges «Take control» (tomar el control), haces tu parte y devuelves con «Hand back to Claude» (devolver a Claude). Mientras tienes el control, Claude no puede usar el navegador, pero sí ve lo que escribes. Tres avisos de la documentación: lo que escribes puede quedar a la vista de Claude (el servicio intenta ocultar contraseñas, tarjetas y códigos, pero depende de cómo esté hecho el sitio, y no debes confiar en eso); si inicias sesión, Claude se queda con la sesión en ese chat o tarea y puede actuar como tú, así que **cierra sesión en el sitio y en cualquier cuenta vinculada (Google, Apple) antes de devolverlo**; y el control vuelve solo a Claude pasado un límite de tiempo o al cerrar el panel, **sin cerrar tu sesión**.
+Su gracia es el **traspaso**: cuando hay que hacer algo que solo tú puedes hacer, como iniciar sesión, eliges «Take control» (tomar el control), haces tu parte y devuelves con «Hand back to Claude» (devolver a Claude). Mientras tienes el control, Claude no puede usar el navegador, pero sí ve lo que escribes. Si tienes Pro, Max o Ultra en Estados Unidos, un inicio de sesión guardado (beta) puede ahorrarte este paso. Tres avisos de la documentación: lo que escribes puede quedar a la vista de Claude (el servicio intenta ocultar contraseñas, tarjetas y códigos, pero depende de cómo esté hecho el sitio, y no debes confiar en eso); si inicias sesión, Claude se queda con la sesión en ese chat o tarea y puede actuar como tú, así que **cierra sesión en el sitio y en cualquier cuenta vinculada (Google, Apple) antes de devolverlo**; y el control vuelve solo a Claude pasado un límite de tiempo o al cerrar el panel, **sin cerrar tu sesión**.
 
 En la empresa ficticia (Enterprise), este camino no existe: es de planes individuales. Lo que sí existe es que el agente **Duet** (el [capítulo 19](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html)) tiene su propio navegador en la nube, con el mismo traspaso.
 
@@ -3983,7 +4041,7 @@ Para elegir el camino, el laboratorio sigue la escalera: eliges quién eres y un
 
 > **Laboratorio interactivo: La escalera de acceso**
 >
-> Elige quién eres (una cuenta Pro, Germán en el grupo Técnicos de la empresa ficticia o un desarrollador de la misma empresa) y una de las seis tareas de trabajo. El laboratorio recorre los cinco caminos de arriba abajo: conector, navegador integrado, Claude en Chrome, navegador en la nube y uso de la computadora. Marca cuáles están disponibles en esa cuenta, cuál elige Claude primero, qué permiso pide y qué puede salir mal. Con la tarea de la terminal verás por qué el nivel «sin escribir» importa. Es un esquema con planes y estados del 16-12-2026.
+> Elige quién eres (una cuenta Pro, Germán en el grupo Técnicos de la empresa ficticia o un desarrollador de la misma empresa) y una de las seis tareas de trabajo. El laboratorio recorre los cinco caminos de arriba abajo: conector, navegador integrado, Claude en Chrome, navegador en la nube y uso de la computadora. Marca cuáles están disponibles en esa cuenta, cuál elige Claude primero, qué permiso pide y qué puede salir mal. Con la tarea de la terminal verás por qué el nivel «sin escribir» importa. Es un esquema con planes y estados del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html#18-lab-1
 
@@ -4070,7 +4128,7 @@ La idea clave: **Cuanto más se parece Claude a una persona usando la pantalla, 
 
 1. ¿Qué es un **gestor de contraseñas** y por qué es más seguro que dejar sesiones iniciadas en todos los sitios?
    Pista: busca «gestor de contraseñas qué es cómo funciona».
-2. ¿Qué es la **autenticación en dos pasos** (*two-factor authentication*) y por qué un código de un solo uso no debería escribirse en un navegador que maneja Claude?
+2. ¿Qué es la **autenticación en dos pasos** (*two-factor authentication*) y qué cambia cuando Claude busca el código en tu correo y lo escribe él, en vez de que lo escribas tú?
    Pista: busca «autenticación de dos factores cómo funciona».
 3. ¿Qué es un **portal de proveedores** y qué alternativas a navegarlo existen, como una API o un intercambio automático de archivos?
    Pista: busca «portal de proveedores integración API EDI».
@@ -4093,7 +4151,7 @@ La idea clave: **Cuanto más se parece Claude a una persona usando la pantalla, 
 
 **Germán Toledo** coordina a los técnicos en la calle de la empresa ficticia (datos inventados): 120 técnicos, unas 9.000 visitas al mes. Su día empieza antes de llegar a la oficina, con el correo de los proveedores y los mensajes de Slack de los jefes de zona. La empresa entró a la **beta privada de Duet para Enterprise** con un piloto de **10 personas**, y Germán es una de ellas. Duet es distinto de lo que viste hasta ahora: no es una conversación a la que tú le pides cosas, sino un asistente que te escribe primero.
 
-Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
 
 ## El asistente que llega antes que tú y te dice qué necesita tu atención
 
@@ -4128,6 +4186,8 @@ La app se organiza en cuatro piezas:
 
 Duet trabaja en **su propia computadora en la nube**, con su navegador, de modo parecido al navegador en la nube del [capítulo 18](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html): puedes **tomar el control** cuando hace falta, por ejemplo para iniciar sesión. No ve los archivos de tu computadora, salvo los que le adjuntes, y en la app de Mac, las carpetas y aplicaciones que le permitas (en Team y Enterprise, un propietario debe habilitarlo antes).
 
+Cuando un sitio pide contraseña, la escribes en un formulario aparte que la envía al navegador sin pasar por el chat. Desde el 18 de diciembre de 2026 puedes además [guardar ese inicio de sesión](https://claude.com/changelog/saved-logins-for-browser-tasks) (*saved logins*) para que Claude lo use la próxima vez. Está en beta, se despliega poco a poco en los planes Pro, Max y Ultra de Estados Unidos, así que no llega a la empresa ficticia. Por defecto la contraseña queda protegida con tu **llave de acceso** (*passkey*, la huella, el rostro o el bloqueo de tu equipo) y apruebas cada entrada. Con «Always allow», Claude puede entrar sin preguntarte casi siempre, y en ese caso Anthropic guarda la clave que permite abrir la contraseña. Algunos inicios de sesión no se pueden guardar, entre ellos los de muchos bancos. La [ayuda sobre inicios de sesión guardados](https://support.claude.com/en/articles/19073289) añade que en la app de Duet para Android todavía no funcionan.
+
 Las **reglas permanentes** (*standing rules*) le dicen qué pasos puede dar sin preguntarte. Se cambian hablándole o en «Settings > Rules» (Ajustes > Reglas). Importante: las reglas **no quitan** las aprobaciones de las acciones de mayor riesgo. Según la página oficial:
 
 | Acción | Qué hace Duet |
@@ -4152,7 +4212,7 @@ El laboratorio recorre una semana de Germán: cada día trae el resumen y tres s
 
 ### Práctica (en el navegador): Haz la lista de lo que Duet pregunta y de lo que nunca hace
 
-No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (en inglés) y busca las secciones «Rules» y «What it asks before».
+No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (en inglés) y busca las secciones «Choose when Claude Duet asks first», «Work with projects, Claude Code, and Cowork» y «Limitations».
 
 1. Copia las dos cosas que Duet hace sin preguntar y las que siempre pregunta (enviar correo, pagar y escribir a tus sesiones, tareas o proyectos).
 2. Anota las tres cosas que no hará ni con aprobación.
@@ -4160,21 +4220,21 @@ No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claud
 
 **Qué observar:** que las reglas amplían lo que Duet hace solo, pero no quitan las aprobaciones de las acciones de mayor riesgo; y que la página no dice nada específico sobre borrar. Anota la fecha de la página: manda sobre este capítulo.
 
-## Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (Estados Unidos)
+## Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (en algunos países)
 
 Duet se usa en **iPhone, Android, la app de Mac y la web** en `claude.ai/duet`. La **app de Duet para Mac** (*Claude Duet for Mac*) es para Mac con chip Apple y macOS 26.5 o posterior. Tiene su propia ventana, llamadas de voz (con el atajo Control + Comando + T), acceso a Calendario y a Recordatorios (en Estados Unidos), acceso a las carpetas que permitas, el uso de la computadora en beta y apagado por defecto, y control de tu Mac desde el móvil.
 
-Los **pagos** merecen su propia línea. Duet puede pagar con **Link** (la cartera digital de Stripe, una empresa de pagos) o con **Shop Pay** (la cartera de Shopify, una plataforma de tiendas en línea): ambas generan una tarjeta de un solo uso limitada al monto que aprobaste. Hoy ambos medios son **solo de Estados Unidos**, para los planes Pro, Max y Ultra de ese país. En una empresa fuera de ese país, o en Enterprise, el pago lo sigue haciendo una persona.
+Los **pagos** merecen su propia línea. Duet puede pagar con **Link** (la cartera digital de Stripe, una empresa de pagos) o con **Shop Pay** (la cartera de Shopify, una plataforma de tiendas en línea): ambas generan una tarjeta de un solo uso limitada al monto que aprobaste. Son para los planes Pro, Max y Ultra, y **solo en algunos países**: según la [ayuda oficial](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) leída el 26 de diciembre de 2026, Shop Pay está en Estados Unidos, y Link, en Estados Unidos, Brasil, Canadá, Japón, México y Singapur. En los demás países, o en una cuenta de empresa, el pago lo sigue haciendo una persona.
 
 *Diagrama: **Dónde está Duet.** Dos grupos de cajas. Superficies: iPhone, Android, la web `claude.ai/duet` y la app de Mac (con chip Apple y macOS 26.5 o posterior). Planes: Pro, Max, Ultra y Team incluyen Duet sin costo extra; Free no; Enterprise, beta privada por ventas. Debajo, la disponibilidad por país: 153 países según dónde se factura el plan, y no en Reino Unido, Suiza ni el Espacio Económico Europeo, donde hay lista de espera.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html#19-diagrama-4))
 
 ## Disponibilidad: planes, países y Enterprise en beta privada; lo que todavía no hace
 
-**Planes.** Pro, Max, Ultra y Team **incluyen Duet sin costo adicional**; usa los límites de tu plan. Free no es elegible. En **Team**, la organización debe activarlo: un propietario puede encenderlo ahora o dejarlo apagado, y si no decide nada, se enciende solo el **17 de diciembre de 2026** en los países compatibles (algunas organizaciones, por ejemplo las que tienen apagada la salida a la red, no se encienden automáticamente). En **Enterprise** es una **beta privada** que se solicita al equipo de cuentas o a ventas (así lo dice la página oficial). La página oficial de Duet no describe controles de administración propios para Enterprise: lo que decide la empresa ficticia sobre el piloto es una decisión de Irene Castaño, y el [capítulo 29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra la consola.
+**Planes.** Pro, Max, Ultra y Team **incluyen Duet sin costo adicional**; usa los límites de tu plan. Free no es elegible. En **Team**, Duet tiene que estar activado para la organización: en la mayoría de los países compatibles viene encendido y un propietario puede apagarlo (algunas organizaciones, por ejemplo las que tienen apagada la salida a la red, no se encienden automáticamente). En **Enterprise** es una **beta privada** que se solicita al equipo de cuentas o a ventas (así lo dice la página oficial). La página oficial de Duet no describe controles de administración propios para Enterprise: lo que decide la empresa ficticia sobre el piloto es una decisión de Irene Castaño, y el [capítulo 29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra la consola.
 
 **Países.** 153, según **dónde se factura tu plan de pago**; no están los planes facturados en el Reino Unido, Suiza ni el Espacio Económico Europeo, donde hay lista de espera. (Un sitio de terceros que aún diga «solo Estados Unidos y con lista de espera» está desactualizado: de ahí la regla del curso de confiar en la fecha de la página oficial.)
 
-**Modelo.** Los planes Pro y los asientos Team Standard no eligen modelo: Duet usa Claude Opus 5.5 y decide el esfuerzo. Max, Ultra y casi todos los asientos Team Premium pueden pasar a Claude Fable 5.2 o elegir el esfuerzo en los ajustes; lo grande, Fable y el esfuerzo alto gastan los límites más rápido (el [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html) explica los modelos).
+**Modelo y esfuerzo.** Desde el 21 de diciembre de 2026, en Pro, Max y Ultra eliges el modelo y el esfuerzo en los ajustes (*Settings*) de Duet, y en Team si los ajustes de tu organización lo permiten ([anuncio](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)); la ayuda de Duet dice que en Enterprise ocurre lo mismo que en Team. La elección vale para el chat y las tareas que tú inicias: el resumen de la mañana, las revisiones y las tareas programadas usan los valores por defecto de Duet. Los modelos que ves dependen de tu plan y de tu organización, y Claude Fable está en Max, Ultra y casi todos los asientos Team Premium. Los trabajos grandes, Fable y el esfuerzo alto gastan los límites más rápido (el [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html) explica los modelos).
 
 **Lo que todavía no hace**, según la página oficial:
 
@@ -4216,7 +4276,8 @@ Para elegir entre todos los caminos del curso, el [capítulo 32](https://aaramir
 
 ## Documentación oficial: Claude Duet y Duet para Mac
 
-- [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet): qué es, el resumen de la mañana, reglas, aprobaciones, planes, países, modelo, límites y lo que no hace.
+- [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet): qué es, el resumen de la mañana, reglas, aprobaciones, planes, países, modelo y esfuerzo, límites y lo que no hace.
+- [Guardar inicios de sesión para que Claude entre por ti](https://support.claude.com/en/articles/19073289): dónde funciona, los dos modos de permiso y qué se guarda.
 - [Instalar y usar Claude Duet para Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac): requisitos, ventana propia, voz, carpetas y uso de la computadora.
 - [Página de producto de Claude Duet](https://claude.com/product/claude-duet): presentación y enlaces para empezar.
 - [Duet sale de la vista previa de investigación](https://claude.com/changelog/claude-duet-out-of-research-preview): la entrada del registro de cambios.
@@ -4238,6 +4299,8 @@ La idea clave: **Un agente proactivo se configura con reglas claras de qué pued
   Respuesta: Porque en Enterprise Duet es una beta privada que se pide a ventas, y la página oficial no describe controles de administración para Enterprise. La decisión del piloto es de Irene; Germán es una de las 10 personas.
 - **¿Cuál es la diferencia entre Duet y una tarea programada de Cowork?**
   Respuesta: En la tarea programada el reloj da el primer paso y repite una instrucción fija. En Duet el agente decide qué mirar y cuándo avisarte, con reglas y aprobaciones. Es una inferencia del curso, no una afirmación oficial.
+- **¿Quién puede elegir el modelo y el esfuerzo de Duet, y a qué se aplica la elección?**
+  Respuesta: Pro, Max y Ultra, y Team y Enterprise si la organización lo permite. Se aplica al chat y a las tareas que tú inicias; el resumen, las revisiones y las tareas programadas usan los valores por defecto.
 - **¿Qué pasa con los límites de uso cuando Duet trabaja en segundo plano?**
   Respuesta: Ese trabajo (el resumen y las revisiones) cuenta para el límite semanal del plan, aunque no para el de 5 horas; los trabajos grandes, Fable y el esfuerzo alto gastan más.
 
@@ -4270,7 +4333,7 @@ La idea clave: **Un agente proactivo se configura con reglas claras de qué pued
 
 **Adrián Cuéllar** es desarrollador de backend de la empresa de servicios ficticia (800 empleados, 150.000 clientes). Trabaja en `portal-clientes`, un proyecto de TypeScript sobre Node.js. Esta mañana falló una prueba: la función `proximaFechaDeCobro`, en `src/facturacion/fechas.ts`, devuelve el 31 de febrero para un cliente que paga el día 31. Hasta ahora usaba Claude como asistente de conversación; hoy quiere que *trabaje dentro del proyecto*. Para eso existe **Claude Code**.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva fuente es una explicación propia del curso. Los datos de Adrián, del portal y de la empresa son ejemplos sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva fuente es una explicación propia del curso. Los datos de Adrián, del portal y de la empresa son ejemplos sintéticos.
 
 ## Un programador que lee el proyecto, propone, ejecuta y corrige: el bucle del agente
 
@@ -4310,6 +4373,8 @@ Elegir entre ellas es cuestión de hábito, no de capacidad: las tres primeras l
 Hay otra forma de trabajar: que la sesión **no corra en tu computadora**. En **Claude Code en la web** (claude.ai/code), la sesión corre en una máquina virtual de Anthropic: clona tu repositorio de GitHub, hace el trabajo y deja los cambios en una rama. Puedes cerrar la computadora y seguirla desde cualquier navegador. Una **sesión en la nube** (*cloud session*) cuenta contra los límites de tu plan.
 
 Hay dos tipos de **entorno en la nube** (*cloud environment*): el administrado por Anthropic y el **autoalojado** (*self-hosted*), que corre dentro de la infraestructura de tu organización y está pensado para Team y Enterprise, cuando el código no puede salir de la red de la empresa. En los dos, la cuenta debe ser de claude.ai: una clave de API (*Application Programming Interface*, la puerta para que un programa use a Claude) o una nube como Bedrock o Vertex no sirve para las sesiones en la nube (fuente: [Claude Code en la web](https://code.claude.com/docs/en/claude-code-on-the-web) y [entornos autoalojados](https://code.claude.com/docs/en/self-hosted-environments)).
+
+Para los entornos autoalojados hay dos novedades de diciembre. La primera es el **Agent Proxy autoalojado** (*self-hosted Agent Proxy*, un intermediario), en **beta** desde el 18 de diciembre de 2026: un programa de Linux que corre en tu red, entre las sesiones de tus **runners** (las máquinas que ejecutan las sesiones autoalojadas) y los servicios que ellas llaman; consulta cada pedido con los servidores de Anthropic y, a los permitidos, les agrega la credencial, de modo que la sesión usa tus herramientas internas sin recibir sus claves. Es para organizaciones Team y Enterprise que cumplan las condiciones y necesita Claude Tag (capítulo [16](https://aaramirez.github.io/funcionalidades-de-claude/16-meetings-y-tag.html)) configurado. Dos cuidados: parte de los datos de la sesión, que pueden incluir *cookies* o claves de API, llega a Anthropic, y sin reglas de red que obliguen a pasar por el intermediario, una sesión puede conectarse directo a otros equipos (fuente: [Agent Proxy autoalojado](https://code.claude.com/docs/en/self-hosted-agent-proxy)). La segunda: desde el 19 de diciembre, en Team y Enterprise, el propietario puede apagar los entornos personales en la nube, para que las sesiones nuevas solo arranquen en entornos compartidos con la organización (fuente: [novedades de la semana](https://claude.com/changelog/also-shipped-december-14-2026)).
 
 Un detalle del ejemplo: en la empresa de servicios, Claude Code solo está habilitado para dos grupos, «Desarrollo» (25 personas, entre ellas Adrián) y «Seguridad y TI» (TI es tecnología de la información; 8 personas, entre ellas Irene). Quien no esté en esos grupos no verá la pestaña Code. Esa decisión la toma la organización (capítulo [29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html)).
 
@@ -4447,7 +4512,7 @@ La idea clave: **Claude Code es el mismo agente en todas partes; la superficie d
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, ya vio en el capítulo [20](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.html) que Claude Code lee, edita y ejecuta. Hoy quiere dejar el proyecto `portal-clientes` listo para trabajar con él con tranquilidad: que Claude sepa cómo se prueba el proyecto, que no toque `src/legado/` y que no ejecute nada peligroso sin preguntar.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del proyecto y de la empresa son ejemplos sintéticos, y las cifras de gasto son ilustrativas.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del proyecto y de la empresa son ejemplos sintéticos, y las cifras de gasto son ilustrativas.
 
 ## El manual del proyecto: CLAUDE.md, las reglas por carpeta y la memoria automática
 
@@ -4497,22 +4562,17 @@ Las **worktrees** (*git worktrees*) son copias de trabajo del mismo repositorio 
 
 ## Modelos, esfuerzo, modo rápido, asesor y Code Mode
 
-Claude Code usa el modelo y el nivel de esfuerzo que elijas, y ambos se cambian con `/model` y `/effort`. Los alias son atajos: `opus`, `sonnet`, `haiku`, `fable`, y también `default`, `best`, `sonnet[1m]` y `opus[1m]` (ventana de 1 millón de tokens) y `opusplan` (Opus para planear y Sonnet para ejecutar). En la API de Anthropic, hoy `opus` es Opus 5.5, `sonnet` es Sonnet 5.5, `haiku` es Haiku 5.5 y `fable` es Fable 5.2, y `default` es Opus 5.5 en los planes de suscripción (fuente: [configuración de modelos](https://code.claude.com/docs/en/model-config)). Los modelos en sí se explican en el capítulo [3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html).
+Claude Code usa el modelo y el nivel de esfuerzo que elijas, y ambos se cambian con `/model` y `/effort`. Los alias son atajos: `opus`, `sonnet`, `haiku`, `fable`, y también `default`, `best`, `sonnet[1m]` y `opus[1m]` (ventana de 1 millón de tokens) y `opusplan` (Opus para planear y Sonnet para ejecutar). En la API de Anthropic, desde el 21 de diciembre de 2026 `opus` es Opus 5.6, `sonnet` es Sonnet 5.6, `haiku` es Haiku 5.5 y `fable` es Fable 5.2. `default` es Opus 5.6 en Pro, Max, Ultra, Team y la API; en Enterprise sigue en Opus 5.5 y Opus 5.6 se elige cuando la organización lo permite. Para usar los dos modelos 5.6 hace falta Claude Code **2.1.354** o posterior (`claude update`), y Opus 5.5 y Sonnet 5.5 siguen disponibles con su nombre completo (fuente: [configuración de modelos](https://code.claude.com/docs/en/model-config)). Los modelos en sí se explican en el capítulo [3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html).
 
-El **esfuerzo** (*effort*) tiene cinco niveles, de `low` a `max`, más `auto`; en esos modelos el nivel de partida es `medium`, y `max` solo vale para la sesión actual. **Ultracode** no es un nivel de esfuerzo sino un ajuste propio de Claude Code que organiza flujos de trabajo (`/effort ultracode`), y se ve en el capítulo 23. El **modo rápido** (*fast mode*, `/fast`) hace que algunos modelos respondan hasta 2,5 veces más rápido a un precio más alto: US$16 y US$80 por millón de tokens (entrada y salida) en Fable 5.2, y US$8 y US$40 en Opus 5.5; con suscripción se paga solo con créditos de uso.
+El **esfuerzo** (*effort*) tiene cinco niveles, de `low` a `max`, más `auto`; en esos modelos el nivel de partida es `medium`, y `max` solo vale para la sesión actual. **Ultracode** no es un nivel de esfuerzo sino un ajuste propio de Claude Code que organiza flujos de trabajo (`/effort ultracode`), y se ve en el capítulo 23. El **modo rápido** (*fast mode*, `/fast`) hace que algunos modelos respondan hasta 2,5 veces más rápido a un precio más alto: US$16 y US$80 por millón de tokens (entrada y salida) en Fable 5.2, y US$8 y US$40 en Opus 5.5; con suscripción se paga solo con créditos de uso. El modo rápido de Opus 5.6 existe solo en Claude en Google Cloud (*Claude Models on Google Cloud*): con la API de Anthropic y con las suscripciones, al usar `/fast` Claude Code trabaja con Opus 5.5 (fuente: [modo rápido](https://code.claude.com/docs/en/fast-mode)).
 
-Dos funciones están marcadas como **experimentales** y no deben formar parte de un flujo del que dependa la entrega: el **asesor** (*advisor*), que consulta a un segundo modelo, y **Code Mode**, apagado por defecto. Confirma su estado en la página de funciones por plan antes de usarlas.
+Dos funciones **experimentales** no deben formar parte de un flujo del que dependa la entrega. **Code Mode**, apagado por defecto, sigue así. El **asesor** (*advisor*), que consulta a un segundo modelo en momentos clave, además se retira: desde el **5 de enero de 2027** se apaga por defecto en la terminal, Claude Desktop y VS Code cuando usas Claude Code con la API y las aplicaciones de Anthropic (para Enterprise facturado por AWS Marketplace, el 20 de enero). Por ahora se puede volver a encender con la variable de entorno `CLAUDE_CODE_ENABLE_DEPRECATED_ADVISOR=1` (desde la versión 2.1.353) y sus consultas cuentan en tu uso o se cobran; la documentación recomienda elegir un solo modelo fuerte con `/model` (fuente: [asesor](https://code.claude.com/docs/en/advisor) y [anuncio](https://claude.com/changelog/claude-code-advisor-turns-off-by-default)).
 
 ## Los modos de permiso: manual, aceptar ediciones, modo plan, modo automático y omitir permisos
 
 Claude Code pide permiso antes de hacer algo que cambia cosas. Cuánto pide depende del **modo de permiso** (*permission mode*) (fuente: [modos de permiso](https://code.claude.com/docs/en/permission-modes)). Con Shift+Tab en la terminal recorres los modos:
 
-- **Manual** (`default`): pregunta por cada edición y cada comando. Lo más seguro y lo más lento.
-- **Aceptar ediciones** (`acceptEdits`): las ediciones y comandos comunes de archivos (`mkdir`, `mv`, `cp`, `rm`, `sed`) dentro de la carpeta del proyecto pasan solos; lo demás pregunta.
-- **Plan** (`plan`): Claude solo lee y propone un plan; hasta que lo apruebas no edita. Se entra con Shift+Tab o `/plan`.
-- **Automático** (`auto`): un **clasificador** revisa cada acción y bloquea las riesgosas (descargar y ejecutar con `curl | bash`, empujar con fuerza, desplegar a producción, borrar masivamente en la nube). Está en todos los planes con modelos recientes, es el modo de partida en la terminal y en VS Code desde la versión 2.1.283, y una organización puede deshabilitarlo con `permissions.disableAutoMode`. Si el clasificador bloquea tres veces seguidas, o veinte en total, el modo se pausa y vuelve a preguntar a una persona.
-- **No preguntar** (`dontAsk`): todo lo que preguntaría se niega; es para integración continua (*continuous integration*, CI) y no entra en el ciclo de Shift+Tab.
-- **Omitir permisos** (`bypassPermissions`, bandera `--dangerously-skip-permissions`): casi nada se revisa. Solo para contenedores o máquinas virtuales aisladas; rechaza ejecutarse como administrador (*root*) y la organización puede bloquearlo con `permissions.disableBypassPermissionsMode`.
+- **Manual** (`default`): pregunta por cada edición y cada comando. Lo más seguro y lo más lento. - **Aceptar ediciones** (`acceptEdits`): las ediciones y comandos comunes de archivos (`mkdir`, `mv`, `cp`, `rm`, `sed`) dentro de la carpeta del proyecto pasan solos; lo demás pregunta. - **Plan** (`plan`): Claude solo lee y propone un plan; hasta que lo apruebas no edita. Se entra con Shift+Tab o `/plan`. - **Automático** (`auto`): un **clasificador** revisa cada acción y bloquea las riesgosas (descargar y ejecutar con `curl | bash`, empujar con fuerza, desplegar a producción, borrar masivamente en la nube). Está en todos los planes con modelos recientes, es el modo de partida en la terminal y en VS Code desde la versión 2.1.283, y una organización puede deshabilitarlo con `permissions.disableAutoMode`. Si el clasificador bloquea tres veces seguidas, o veinte en total, el modo se pausa y vuelve a preguntar a una persona. Desde el **16 de febrero de 2027**, el modo automático exigirá que las revisiones de seguridad se hagan en los servidores de Anthropic y las revisiones en tu equipo dejarán de funcionar. Para conservarlo: Claude Code **2.1.345** y Claude Desktop **19.9903.1** o posteriores; si usas una puerta de enlace o un intermediario hacia el modelo (*gateway* o *proxy*), que deje pasar pedidos y respuestas sin cambios y los dirija a un modelo Claude; en scripts y en integración continua, actualizar Claude Code y el SDK (*software development kit*, kit para programar), y en los *runners* autoalojados quitar la variable `CLAUDE_CODE_AUTO_MODE_SERVER=0` (fuente: [cambios del modo automático](https://claude.com/changelog/auto-mode-changes-february-16)). - **No preguntar** (`dontAsk`): todo lo que preguntaría se niega; es para integración continua (*continuous integration*, CI) y no entra en el ciclo de Shift+Tab. - **Omitir permisos** (`bypassPermissions`, bandera `--dangerously-skip-permissions`): casi nada se revisa. Solo para contenedores o máquinas virtuales aisladas; rechaza ejecutarse como administrador (*root*) y la organización puede bloquearlo con `permissions.disableBypassPermissionsMode`.
 
 *Diagrama: **Los seis modos, del que más pregunta al que menos.** Seis tarjetas en dos filas. Manual: tú respondes en cada edición y comando, para trabajo delicado o código ajeno. Aceptar ediciones: tú respondes en los comandos que no son de archivos del proyecto. Plan: tú respondes al aprobar el plan; antes, Claude solo lee y propone. Auto: un clasificador revisa y bloquea lo riesgoso; para tareas largas. No preguntar: nadie, lo que preguntaría se niega solo (CI cerrado). Omitir permisos: nadie, casi todo corre; solo en contenedores o máquinas virtuales. Pie: en la CLI, Shift+Tab recorre los modos.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html#21-diagrama-3))
 
@@ -4615,7 +4675,7 @@ La idea clave: **El contexto dice qué saber; los permisos dicen qué se puede h
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, ya tiene su `portal-clientes` con un `CLAUDE.md` y reglas de permisos (capítulo [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html)). Ahora su equipo quiere más: dar formato a cada archivo que Claude edite, consultar el sistema de tickets, publicar versiones con un procedimiento fijo y compartir todo eso entre cinco repositorios. Hay una pieza para cada necesidad; la dificultad es no confundirlas.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del equipo son ejemplos sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del equipo son ejemplos sintéticos.
 
 ## Una caja de herramientas con piezas de distinto tamaño: el mapa de extensiones
 
@@ -4664,6 +4724,8 @@ Cuando las piezas deben viajar a otros repositorios o a otras personas, se empaq
 
 *Diagrama: **Anatomía del plugin `portal-equipo`.** Cinco filas, cada una con un archivo y lo que aporta: `.claude-plugin/plugin.json` (el nombre y los datos del plugin), `skills/publicar/SKILL.md` (el comando `/portal-equipo:publicar`), `agents/auditor.md` (un subagente), `hooks/hooks.json` (hooks en sus eventos) y `.mcp.json` (el servidor MCP de tickets). Debajo, tres pasos: un marketplace publica los plugins, `/plugin install portal-equipo@mi-organizacion` lo instala y el plugin activo carga sus piezas en cada sesión.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/22-extender-claude-code.html#22-diagrama-5))
 
+Desde el 19 de diciembre de 2026, un administrador puede llevar a las personas de un plugin a una copia revisada en un marketplace de la organización con el ajuste administrado **`pluginRedirects`** (redirección de plugins): se conservan el estado (encendido o apagado) y las opciones que no son secretas (fuente: [novedades de la semana](https://claude.com/changelog/also-shipped-december-14-2026)).
+
 Existen también **plugins de inteligencia de código** (*code intelligence*), que le dan a Claude información del lenguaje (tipos, referencias, errores de compilación) para que entienda el código como lo hace un editor. Y para quien escribe plugins, `claude plugin eval` (desde la versión 2.1.269) ejecuta una **evaluación**: pruebas definidas por ti para comprobar que las skills del plugin se activan y funcionan. Cuidado: la evaluación hace llamadas reales a un modelo y cuenta contra tu uso (fuente: [plugins](https://code.claude.com/docs/en/plugins) y [evaluación de plugins](https://code.claude.com/docs/en/plugin-evals)). Un plugin trae instrucciones y a veces scripts; instala solo los de fuentes que conoces.
 
 ## Hooks: automatizaciones fijas en cada evento
@@ -4710,7 +4772,7 @@ El menú `/hooks` muestra los hooks configurados. Otro hook típico es el de `Po
 
 Un **subagente** es una instancia de Claude con su propia ventana de contexto, sus herramientas y, si quieres, su propio modelo. Hace un trabajo ruidoso (leer cien archivos buscando claves escritas en el código) y devuelve solo un resumen, de modo que tu conversación queda limpia. Claude Code trae subagentes incluidos (Explore, Plan, un general) y tú defines otros en `.claude/agents/*.md`, con un encabezado de `name`, `description`, `tools` y `model`. Se usan solos, cuando la descripción encaja, o por pedido.
 
-Un **servidor MCP** (*Model Context Protocol*, el estándar con que Claude se conecta a otros sistemas; el capítulo [13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) lo explica para quien usa Claude) se agrega con un comando como `claude mcp add --transport http tickets https://…`, o con un archivo `.mcp.json` en el proyecto para que todo el equipo lo tenga. `/mcp` muestra sus estados. En la terminal es el equivalente de un conector. Dos funciones más nuevas están marcadas como no estables: los **eventos MCP** (beta pública, desde la versión 2.1.345 y para Pro, Max y Ultra) permiten que un servidor avise a Claude de algo que pasó, y los **canales** (*channels*, vista previa de investigación) empujan mensajes desde Telegram, Discord o iMessage a una sesión; en Team y Enterprise, la organización debe habilitarlos.
+Un **servidor MCP** (*Model Context Protocol*, el estándar con que Claude se conecta a otros sistemas; el capítulo [13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) lo explica para quien usa Claude) se agrega con un comando como `claude mcp add --transport http tickets https://…`, o con un archivo `.mcp.json` en el proyecto para que todo el equipo lo tenga. `/mcp` muestra sus estados. En la terminal es el equivalente de un conector. Además de herramientas, un servidor MCP puede entregar **skills** propias (disponibles de forma general desde el 18 de diciembre de 2026): el capítulo [14](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html) dice en qué planes vienen encendidas, y como pueden indicar a Claude que ejecute código, agrega solo servidores de confianza. Dos funciones más nuevas están marcadas como no estables: los **eventos MCP** (beta pública, desde la versión 2.1.345 y para Pro, Max y Ultra) permiten que un servidor avise a Claude de algo que pasó, y los **canales** (*channels*, vista previa de investigación) empujan mensajes desde Telegram, Discord o iMessage a una sesión; en Team y Enterprise, la organización debe habilitarlos.
 
 Lo que dice el [curso Agentes personales](https://aaramirez.github.io/agentes-personales/) sobre agentes con herramientas conectadas aplica aquí: cada servidor es una puerta, y lo que se conecta debe estar justificado.
 
@@ -4816,7 +4878,7 @@ La idea clave: **Lo que debe pasar siempre va en un hook; lo que Claude decide c
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, debe migrar 30 módulos de `portal-clientes` que usan `clienteHttpViejo` para que usen `fetch`, la función estándar del lenguaje. Cada módulo es un cambio pequeño y parecido. Hacerlo en una sola sesión tarda; repartirlo en varias parece obvio. Este capítulo muestra qué opciones hay, qué cuestan y cómo no perder el control.
 
-Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Varias funciones de este capítulo están en vista previa o son experimentales: se dice en cada una. Los datos del proyecto son ejemplos sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Varias funciones de este capítulo están en vista previa o son experimentales: se dice en cada una. Los datos del proyecto son ejemplos sintéticos.
 
 ## De un programador a un equipo: cuándo conviene repartir el trabajo
 
@@ -4872,7 +4934,7 @@ No todo es repartir: a veces hay que **repetir** o **programar**. Son tres opcio
 
 ## El modo sin interfaz, GitHub Actions, GitLab CI/CD y Claude Tag
 
-El **modo sin interfaz** (*headless*) usa Claude Code como un comando más: `claude -p "pedido"` imprime la respuesta y termina, sin conversación. Es lo que se mete en scripts y en integración continua (fuente: [modo sin interfaz](https://code.claude.com/docs/en/headless)). Banderas útiles: `--allowedTools` (qué herramientas se permiten), `--output-format` (por ejemplo JSON) y `--permission-mode dontAsk` (lo que no esté permitido se niega, ideal para CI). En `-p`, en el modo normal, las llamadas que necesitarían aprobación se deniegan. `--bare` arranca sin cargar nada extra, y requiere una clave de API (`ANTHROPIC_API_KEY`) o un `apiKeyHelper` (un script que entrega la clave).
+El **modo sin interfaz** (*headless*) usa Claude Code como un comando más: `claude -p "pedido"` imprime la respuesta y termina, sin conversación. Es lo que se mete en scripts y en integración continua (fuente: [modo sin interfaz](https://code.claude.com/docs/en/headless)). Banderas útiles: `--allowedTools` (qué herramientas se permiten), `--output-format` (por ejemplo JSON) y `--permission-mode dontAsk` (lo que no esté permitido se niega, ideal para CI). En `-p`, en el modo normal, las llamadas que necesitarían aprobación se deniegan. `--bare` arranca sin cargar nada extra, y requiere una clave de API (`ANTHROPIC_API_KEY`) o un `apiKeyHelper` (un script que entrega la clave). Si tus scripts usan el modo automático, actualiza Claude Code antes del 16 de febrero de 2027 o podrían fallar, a veces sin un error claro (el capítulo [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) lo detalla; en GitHub Actions, `@v1` o `v1.0.298` o posterior).
 
 - **GitHub Actions**: con `/install-github-app` se instala la aplicación; luego `@claude` en un pull request o una incidencia dispara una acción (`anthropics/claude-code-action`) que corre en los servidores de GitHub.
 - **GitLab CI/CD** (beta): una integración parecida para GitLab.
@@ -4969,7 +5031,7 @@ La idea clave: **El paralelismo ahorra tiempo pero gasta uso: se reparte lo inde
 
 **Adrián Cuéllar**, desarrollador de backend de la empresa de servicios ficticia, pasó la tarde con Claude Code, el agente de programación de Anthropic, armando el cambio **#128 «Descuento por pago anticipado»** del repositorio `portal-clientes`, la web de autogestión de los clientes. Un cliente que paga antes de la fecha de cobro recibe un 5 % de descuento. Corrió `npm test`, las pruebas pasaron y el código se ve limpio. Sin embargo, el cambio esconde tres errores, y el capítulo trata de cómo encontrarlos antes de que lleguen a los 150.000 clientes: quién revisa un cambio que escribió un agente, con qué herramienta, a qué costo y quién tiene la última palabra. Aquí **fusionar** (*merge*) es unir el cambio a la rama principal del código. Este capítulo continúa los anteriores de Claude Code: el [20](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.html) explica qué es y dónde corre, el [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) sus permisos y el [23](https://aaramirez.github.io/funcionalidades-de-claude/23-paralelo-y-automatizacion.html) el trabajo en paralelo.
 
-Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) dice qué es nuevo.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) dice qué es nuevo.
 
 ## El segundo par de ojos que no se cansa: por qué revisar el código que escribe un agente
 
@@ -5017,6 +5079,9 @@ Se le puede apuntar a otra cosa que la rama actual. Esto dice la documentación:
 | Una solicitud de cambios (*pull request*, PR) por número | `/code-review 128` |
 | Una carpeta o un archivo | `/code-review src/facturacion` |
 | Los últimos 15 *commits* (confirmaciones de cambios en Git) | `/code-review HEAD~15..HEAD` |
+| Tu rama y las ramas sobre las que está apilada | `/code-review --stack` |
+
+Desde el 19 de diciembre de 2026, `--stack` sirve para las **ramas apiladas** (*stacked branches*, ramas que parten una de otra, como una torre de cambios pequeños): revisa tu rama y las de abajo en una sola corrida, agrupa los hallazgos por rama y, con `--comment`, publica cada uno en el PR de su propia rama (fuente: [novedades de la semana](https://claude.com/changelog/also-shipped-december-14-2026)).
 
 Después del nivel y de las banderas va el objetivo. Las banderas más usadas son `--fix`, que además le pide a Claude aplicar los arreglos (sus ediciones pasan por tu [modo de permiso](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html)), y `--comment`, que publica los hallazgos en el PR como comentarios en las líneas afectadas. En una sesión de terminal, la revisión corre como un **subagente** (*subagent*, un ayudante con su propia ventana de contexto) en segundo plano, así que no llena tu conversación y puedes seguir trabajando; los hallazgos llegan cuando termina.
 
@@ -5211,7 +5276,7 @@ La idea clave: **Ningún cambio de un agente se fusiona sin revisión; el agente
 
 **Adrián Cuéllar**, desarrollador de backend de la empresa de servicios ficticia, tiene una propuesta para la directora de operaciones: un programa que cada mes lea los **40.000 contactos** del centro de atención (teléfono, chat y correo) y deje un resumen de cada uno para el tablero de la supervisión. Cada contacto, ya transcrito, pesa unos 2.500 *tokens* de entrada, y el resumen unos 500 *tokens* de salida. En el chat de Claude eso no se puede hacer: haría falta que una persona pegara 40.000 textos. Para eso existe la **Claude API**, la puerta por la que un programa le habla a Claude. Este capítulo sigue el camino de Adrián hasta una pregunta que debe responder antes de empezar: ¿cuánto cuesta? El que sigue, [el 26](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html), agrega las herramientas, y el [27](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html), los agentes.
 
-Una advertencia, una sola vez. Lo que aquí se dice del producto, incluidos los precios (de Estados Unidos, en dólares, leídos el 16 de diciembre de 2026), se verificó en la documentación oficial de Anthropic ese día. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) y las [notas de versión de la API](https://platform.claude.com/docs/en/release-notes/overview) dicen qué es nuevo.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto, incluidos los precios (de Estados Unidos, en dólares, vigentes al 21 de diciembre de 2026), se verificó en la documentación oficial de Anthropic ese día y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) y las [notas de versión de la API](https://platform.claude.com/docs/en/release-notes/overview) dicen qué es nuevo.
 
 ## La ventanilla: qué es una API
 
@@ -5240,6 +5305,8 @@ La regla de oro de las claves es la que el PR #128 del capítulo anterior rompi�
 *Diagrama: **La consola como cajas anidadas.** Una caja grande, la organización de la empresa ficticia, con su facturación y sus miembros. Dentro, tres espacios de trabajo: «predeterminado», «resumenes-prueba» (con un tope de gasto bajo, para el prototipo de Adrián) y «resumenes-produccion». Cada espacio tiene sus claves. Una flecha muestra que una clave solo abre el espacio donde se creó, y otra que los límites de gasto de un espacio no pasan al vecino. A un lado, el Playground: un lugar de la consola para probar pedidos sin escribir código.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-diagrama-2))
 
 El **Playground** (antes *Workbench*, renombrado el 18 de agosto de 2026) es el lugar de la consola donde se prueba un pedido a mano antes de escribir código. Lo que trae dentro cambia con frecuencia (las herramientas experimentales para generar y mejorar prompts se retiraron en agosto de 2026, según las notas de versión): abre la consola y mira qué hay hoy.
+
+Para ver qué pasa dentro de cada pedido existe además el trazado con **OpenTelemetry** (un estándar abierto para enviar registros y métricas a la herramienta de observabilidad que ya uses), estable en la Claude Platform desde el 16 de diciembre de 2026: cada [traza](https://platform.claude.com/docs/en/manage-claude/opentelemetry) muestra los pedidos (también los de lotes), las herramientas que usó Claude, incluidos los servidores MCP, y los *tokens* y errores, también por usuario final.
 
 ### Práctica (en la terminal): Llama a la ventanilla sin llave
 
@@ -5271,7 +5338,7 @@ curl https://api.anthropic.com/v1/messages \
   -H "anthropic-version: 2026-10-21" \
   -H "content-type: application/json" \
   -d '{
-    "model": "claude-sonnet-5-5",
+    "model": "claude-sonnet-5-6",
     "max_tokens": 500,
     "system": "Resume el contacto en tres líneas: motivo, qué se hizo y qué falta.",
     "messages": [
@@ -5280,7 +5347,7 @@ curl https://api.anthropic.com/v1/messages \
   }'
 ```
 
-Cada parte tiene su oficio. Las líneas `-H` son **cabeceras** (*headers*): la clave (`x-api-key`, que aquí sale de una variable de entorno), la versión de la API (`anthropic-version`, hoy `2026-10-21`; los **SDK** (*Software Development Kit*, kits de desarrollo: bibliotecas oficiales que arman el pedido por ti) recientes la envían solos) y el formato. El **cuerpo** es un JSON (*JavaScript Object Notation*, un formato de texto con campos y valores) con cuatro campos básicos: `model` (quién responde, por su identificador, como `claude-sonnet-5-5`), `max_tokens` (tope de la respuesta, no una meta), `system` (las instrucciones fijas) y `messages` (la conversación, con turnos `user` y `assistant`). La respuesta vuelve con la misma disciplina:
+Cada parte tiene su oficio. Las líneas `-H` son **cabeceras** (*headers*): la clave (`x-api-key`, que aquí sale de una variable de entorno), la versión de la API (`anthropic-version`, hoy `2026-10-21`; los **SDK** (*Software Development Kit*, kits de desarrollo: bibliotecas oficiales que arman el pedido por ti) recientes la envían solos) y el formato. El **cuerpo** es un JSON (*JavaScript Object Notation*, un formato de texto con campos y valores) con cuatro campos básicos: `model` (quién responde, por su identificador, como `claude-sonnet-5-6`), `max_tokens` (tope de la respuesta, no una meta), `system` (las instrucciones fijas) y `messages` (la conversación, con turnos `user` y `assistant`). La respuesta vuelve con la misma disciplina:
 
 ```
 {
@@ -5288,13 +5355,15 @@ Cada parte tiene su oficio. Las líneas `-H` son **cabeceras** (*headers*): la c
   "type": "message",
   "role": "assistant",
   "content": [{ "type": "text", "text": "Motivo: cobro duplicado de noviembre. …" }],
-  "model": "claude-sonnet-5-5",
+  "model": "claude-sonnet-5-6",
   "stop_reason": "end_turn",
   "usage": { "input_tokens": 2480, "output_tokens": 112 }
 }
 ```
 
-`content` es una lista de **bloques** (texto, y más adelante, llamadas a herramientas). `usage` dice cuántos *tokens* se cobran. Y `stop_reason` dice **por qué paró** Claude: `end_turn` (terminó su respuesta), `max_tokens` (llegó a tu tope y la respuesta quedó cortada: se sube el tope o se continúa), `stop_sequence` (apareció un texto que pediste como señal de alto), `tool_use` (quiere usar una herramienta, capítulo 26), `pause_turn` (una herramienta del servidor llegó a su límite de vueltas: se reenvía para continuar), `refusal` (rehusó responder) y `model_context_window_exceeded` (llenó la ventana de contexto). Un programa serio siempre mira `stop_reason`: una respuesta cortada que se trata como completa es un error silencioso.
+`content` es una lista de **bloques** (texto, y más adelante, llamadas a herramientas). `usage` dice cuántos *tokens* se cobran. Y `stop_reason` dice **por qué paró** Claude: `end_turn` (terminó su respuesta), `max_tokens` (llegó a tu tope y la respuesta quedó cortada: se sube el tope o se continúa), `stop_sequence` (apareció un texto que pediste como señal de alto), `tool_use` (quiere usar una herramienta, capítulo 26), `pause_turn` (una herramienta del servidor llegó a su límite de vueltas: se reenvía para continuar), `refusal` (rehusó responder), `model_context_window_exceeded` (llenó la ventana de contexto) y, en los modelos posteriores a la familia 5.5, `schema_enforcement_failed` (la respuesta no pudo cumplir el esquema que pediste, se explica más abajo). Un programa serio siempre mira `stop_reason`: una respuesta cortada que se trata como completa es un error silencioso.
+
+Hay dos detalles que importan en los modelos que **siempre piensan** antes de responder, como Sonnet 5.6 y Opus 5.6. Primero, `content` puede empezar con bloques `thinking` (pensamiento), así que el programa debe leer cada bloque por su `type` y dejar margen en `max_tokens`, porque pensar también cuenta. Segundo, por defecto la API devuelve un error 400 si reenvías esos bloques después de haber editado el sistema, las herramientas o los mensajes anteriores: conviene reenviar la historia tal como llegó. Aparte, desde el 18 de diciembre de 2026 la API está cambiando sus certificados de seguridad a claves P-384: un programa o *proxy* (intermediario de red) viejo que use TLS 1.2 (*Transport Layer Security*, el cifrado de las conexiones) sin P-384 debe activar TLS 1.3 ([errores de TLS](https://platform.claude.com/docs/en/api/errors#tls-handshake-errors)).
 
 *Diagrama: **Anatomía de un pedido y su respuesta.** A la izquierda, el pedido: cabeceras (clave, versión, formato) y cuerpo con `model`, `max_tokens`, `system` y `messages`. En el centro, la ventanilla con el modelo. A la derecha, la respuesta: `content` (los bloques de texto), `stop_reason` (por qué paró) y `usage` (tokens de entrada y de salida). Debajo, tres campos opcionales que cambian el comportamiento: `output_config.effort` (el esfuerzo), `stream` (respuesta por partes) y `cache_control` (el caché).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-diagrama-3))
 
@@ -5334,13 +5403,13 @@ Alrededor de ese núcleo hay funciones que se agregan al pedido, casi todas esta
 
 - **Streaming** (*streaming*): la respuesta llega por partes, a medida que se escribe, en lugar de esperar al final. Es lo que hace que un chat «escriba».
 - **Imágenes y PDF**: Claude lee fotos, gráficos y documentos enteros (texto, imágenes, tablas), no solo texto.
-- **Pensamiento adaptativo** (*adaptive thinking*): Claude decide si piensa y cuánto antes de responder. En los modelos Fable 5 y posteriores es el único modo: los pedidos que intentan apagar el pensamiento o fijar un presupuesto manual de *tokens* devuelven error 400. El pensamiento se ve resumido solo si lo pides (`thinking.display`).
-- **Esfuerzo** (*effort*): `output_config.effort`, de `low` a `max`, controla cuántos *tokens* gasta Claude. Es la misma perilla del selector del chat, capítulo [3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html).
-- **Salidas estructuradas** (*structured outputs*): la respuesta sale como un JSON que cumple un esquema que defines, estable desde enero de 2026. Para el tablero de Adrián, un esquema con `motivo`, `resuelto` y `pendiente` evita tener que «leer» un párrafo.
+- **Pensamiento adaptativo** (*adaptive thinking*): Claude decide si piensa y cuánto antes de responder. En Fable 5 y posteriores, en Opus 5.5 y 5.6 y en Sonnet 5.6 está siempre activo: los pedidos que intentan apagarlo o fijar un presupuesto manual de *tokens* devuelven error 400 (en Sonnet 5.6 también el ajuste `between_tools`, que en Sonnet 5.5 quitaba el pensamiento inicial). El pensamiento se ve resumido solo si lo pides (`thinking.display`), y en Opus 5.6 y Sonnet 5.6 cada resumen llega de una sola vez, al terminar de razonar, mientras la respuesta sigue llegando por partes. Para mostrar avance, existen en beta los [títulos de pensamiento](https://platform.claude.com/docs/en/build-with-claude/thinking/titles) (`display: "titles"`), frases cortas sobre lo que Claude está haciendo.
+- **Esfuerzo** (*effort*): `output_config.effort`, de `low` a `max`, controla cuántos *tokens* gasta Claude. Por defecto es `medium` en Opus 5.6, Sonnet 5.6 y Haiku 5.5, y `high` en Fable 5.2. Es la misma perilla del selector del chat, capítulo [3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html).
+- **Salidas estructuradas** (*structured outputs*): la respuesta sale como un JSON que sigue un esquema que defines, estables desde enero de 2026. En Opus 5.6 y Sonnet 5.6 la API **ya no garantiza** que cumpla el esquema: en casos raros la respuesta termina con `stop_reason: "schema_enforcement_failed"` (en Amazon Bedrock llega, por ahora, un error 400), y el programa debe descartarla y manejar ese caso ([qué hacer](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting)). Para el tablero de Adrián, un esquema con `motivo`, `resuelto` y `pendiente` evita tener que «leer» un párrafo.
 - **Citas** (*citations*): Claude señala los pasajes exactos del documento en que se apoya.
 - **Conteo de *tokens***: un servicio gratuito (`/v1/messages/count_tokens`) calcula cuántos *tokens* tendrá un pedido antes de enviarlo.
 
-Hay dos cambios recientes que rompen programas viejos. Los parámetros de muestreo `temperature`, `top_p` y `top_k` devuelven error 400 con valores no predeterminados en Claude 4.7 y posteriores, y la versión de API `2026-10-21` los elimina. Y rellenar de antemano el principio de la respuesta del asistente (*prefill*) tampoco se admite en Fable 5 y posteriores.
+Hay dos cambios recientes que rompen programas viejos. Los parámetros de muestreo `temperature`, `top_p` y `top_k` devuelven error 400 con valores no predeterminados en Claude 4.7 y posteriores, y la versión de API `2026-10-21` los elimina. Y rellenar de antemano el principio de la respuesta del asistente (*prefill*) tampoco se admite en Fable 5 y posteriores ni en Opus 5.6 y Sonnet 5.6.
 
 ## Contexto largo: un millón de *tokens*, compactación, edición de contexto e hilos de mensajes
 
@@ -5356,23 +5425,25 @@ Para los 40.000 contactos de Adrián nada de esto hace falta: cada pedido es ind
 
 ## Costos: precio por millón de *tokens*, caché, lotes, Files API, modo rápido y residencia
 
-Se paga por **millón de *tokens*** (MTok), con un precio para los de entrada y otro, más alto, para los de salida. Estos son los precios de los cuatro modelos vigentes, leídos el 16-12-2026 en la [página de precios](https://platform.claude.com/docs/en/about-claude/pricing):
+Se paga por **millón de *tokens*** (MTok), con un precio para los de entrada y otro, más alto, para los de salida. Estos son los precios de los cuatro modelos vigentes, vigentes el 21-12-2026 según la [página de precios](https://platform.claude.com/docs/en/about-claude/pricing):
 
 | Modelo | Entrada | Salida | Costo de los 40.000 contactos al mes |
 |---|---|---|---|
 | Haiku 5.5 | US$0,10 por millón (hasta 100.000 *tokens* por pedido) | US$0,50 por millón | US$20 |
-| Sonnet 5.5 | US$2 por millón | US$10 por millón | US$400 |
-| Opus 5.5 | US$4 por millón | US$20 por millón | US$800 |
+| Sonnet 5.6 | US$2 por millón | US$10 por millón | US$400 |
+| Opus 5.6 | US$4 por millón | US$20 por millón | US$800 |
 | Fable 5.2 | US$8 por millón | US$40 por millón | US$1.600 |
 
-La cuenta de Adrián: 40.000 pedidos × 2.500 *tokens* de entrada = 100 millones de *tokens* de entrada, y 40.000 × 500 = 20 millones de salida. Con Sonnet 5.5: 100 × US$2 + 20 × US$10 = US$200 + US$200 = **US$400 al mes**. La diferencia entre modelos es enorme: de US$20 a US$1.600 para el mismo trabajo. Elegir el modelo es la primera decisión de costo, y la regla del capítulo 3 sigue valiendo: el modelo más barato que cumple la tarea. Una nota de datos: para el prototipo, Adrián usa contactos sintéticos; llevar contactos reales de clientes a la API es una decisión de datos personales que trata el capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html).
+La cuenta de Adrián: 40.000 pedidos × 2.500 *tokens* de entrada = 100 millones de *tokens* de entrada, y 40.000 × 500 = 20 millones de salida. Con Sonnet 5.6: 100 × US$2 + 20 × US$10 = US$200 + US$200 = **US$400 al mes**. La diferencia entre modelos es enorme: de US$20 a US$1.600 para el mismo trabajo. Elegir el modelo es la primera decisión de costo, y la regla del capítulo 3 sigue valiendo: el modelo más barato que cumple la tarea. Una nota de datos: para el prototipo, Adrián usa contactos sintéticos; llevar contactos reales de clientes a la API es una decisión de datos personales que trata el capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html).
+
+Opus 5.6 y Sonnet 5.6 salieron el 21 de diciembre de 2026 al mismo precio que los 5.5, que siguen activos, y no se retirarán antes del 21 de diciembre de 2027. Un requisito aparte: Opus 5.6 exige que la organización guarde los datos 30 días, salvo que califique para retención cero de datos (*ZDR*, *Zero Data Retention*); si no se cumple, la API directa responde error 400 (capítulo 30).
 
 Cuatro recursos más bajan la cuenta o la cambian:
 
-- **Caché de prompts** (*prompt caching*): si cada pedido empieza con el mismo texto (las instrucciones, un manual, la lista de reglas), Claude puede guardar ese **prefijo** ya procesado y reusarlo. Escribir el prefijo en el caché cuesta un poco más que leerlo normal (1,25 veces el precio de entrada, para un caché de 5 minutos; 2 veces para uno de 1 hora), pero **leerlo** cuesta una fracción: 0,1 veces en la mayoría de los modelos, 0,05 veces en Opus 5.5 y Sonnet 5.5, y 0,025 veces en Fable 5.2. Se activa con un campo `cache_control` en el pedido, y con uno solo a nivel superior el sistema mueve el punto de caché solo. El prefijo debe tener un mínimo de 512 *tokens* en estos modelos; si es más corto, no se guarda y no avisa. Con un solo acierto de lectura, el caché de 5 minutos ya se paga.
-- **La Batch API** (la API de lotes): envías hasta 100.000 pedidos juntos (o 256 MB) y a cambio recibes un **50 % de descuento** en entrada y salida. Se procesan de forma asíncrona: la mayoría de los lotes termina en menos de una hora, y siempre antes de 24. Los descuentos se acumulan con el caché. Para un resumen mensual que nadie espera en vivo, es la opción natural: con Sonnet 5.5, US$200 al mes.
+- **Caché de prompts** (*prompt caching*): si cada pedido empieza con el mismo texto (las instrucciones, un manual, la lista de reglas), Claude puede guardar ese **prefijo** ya procesado y reusarlo. Escribir el prefijo en el caché cuesta un poco más que leerlo normal (1,25 veces el precio de entrada, para un caché de 5 minutos; 2 veces para uno de 1 hora), pero **leerlo** cuesta una fracción: 0,1 veces en la mayoría de los modelos, 0,05 veces en Opus 5.6, Sonnet 5.6 y los 5.5, y 0,025 veces en Fable 5.2. Se activa con un campo `cache_control` en el pedido, y con uno solo a nivel superior el sistema mueve el punto de caché solo. El prefijo debe tener un mínimo de 512 *tokens* en estos modelos; si es más corto, no se guarda y no avisa. Con un solo acierto de lectura, el caché de 5 minutos ya se paga.
+- **La Batch API** (la API de lotes): envías hasta 100.000 pedidos juntos (o 256 MB) y a cambio recibes un **50 % de descuento** en entrada y salida. Se procesan de forma asíncrona: la mayoría de los lotes termina en menos de una hora, y siempre antes de 24. Los descuentos se acumulan con el caché. Para un resumen mensual que nadie espera en vivo, es la opción natural: con Sonnet 5.6, US$200 al mes.
 - **La Files API**: subes un archivo una vez y lo refieres por su identificador (`file_id`) en los pedidos, en lugar de reenviarlo.
-- **El modo rápido** (*fast mode*) hace lo contrario de ahorrar: hasta 2,5 veces más *tokens* por segundo, a precio premium (US$16 y US$80 por millón en Fable 5.2; US$8 y US$40 en Opus 5.5). No se combina con los lotes. Y la **residencia de datos** (`inference_geo: "us"`) obliga a que el procesamiento ocurra solo en Estados Unidos, con un recargo de 1,1 veces en todas las categorías.
+- **El modo rápido** (*fast mode*) hace lo contrario de ahorrar: hasta 2,5 veces más *tokens* por segundo, a precio premium (US$16 y US$80 por millón en Fable 5.2; US$8 y US$40 en Opus 5.5 y en Opus 5.6). En la API directa lo tienen Fable 5.2 y Opus 5.5; Opus 5.6, por ahora, solo en Google Cloud. No se combina con los lotes. Y la **residencia de datos** (`inference_geo: "us"`) obliga a que el procesamiento ocurra solo en Estados Unidos, con un recargo de 1,1 veces en todas las categorías.
 
 *Diagrama: **El caché de prompts.** Dos pedidos seguidos, uno arriba del otro. En cada uno, una barra: a la izquierda, el prefijo fijo (las instrucciones, 2.000 *tokens*) y a la derecha la parte nueva (el contacto, 500 *tokens*). Primer pedido: el prefijo se escribe en el caché (cuesta 1,25 veces). Segundo pedido: el mismo prefijo se lee del caché (cuesta 0,1 veces, o menos según el modelo) y solo la parte nueva se cobra completa. A un lado, una cuenta: el caché solo ayuda si el prefijo se repite y está al principio.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-diagrama-4))
 
@@ -5384,22 +5455,22 @@ Con estos recursos, la calculadora muestra qué pasa con la cuenta de Adrián.
 
 > **Laboratorio interactivo: Calculadora de costo de la API**
 >
-> Elige el modelo, el número de pedidos, los *tokens* de entrada y de salida por pedido, y activa el caché, los lotes, el modo rápido o la residencia en Estados Unidos. La calculadora muestra el costo, lo que cuesta cada pedido, una comparación de los cuatro modelos con tus mismos datos y si el total cabe en el tope mensual de cada nivel de uso. Los valores de partida son los de Adrián: 40.000 pedidos de 2.500 *tokens* de entrada y 500 de salida. Precios del 16-12-2026.
+> Elige el modelo, el número de pedidos, los *tokens* de entrada y de salida por pedido, y activa el caché, los lotes, el modo rápido o la residencia en Estados Unidos. La calculadora muestra el costo, lo que cuesta cada pedido, una comparación de los cuatro modelos con tus mismos datos y si el total cabe en el tope mensual de cada nivel de uso. Los valores de partida son los de Adrián: 40.000 pedidos de 2.500 *tokens* de entrada y 500 de salida. Precios del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-lab-1
 
-Fíjate en el orden de impacto: el modelo cambia el costo por un factor de 80, los lotes lo parten por la mitad y el caché ahorra una parte de la entrada, que en este caso pesa la mitad de la cuenta. Con Sonnet 5.5, un prefijo fijo de 2.000 *tokens* (el 80 % de la entrada) y un 95 % de aciertos del caché, la entrada baja de US$200 a US$57,60 y el total, de US$400 a US$257,60; con el lote, US$128,80.
+Fíjate en el orden de impacto: el modelo cambia el costo por un factor de 80, los lotes lo parten por la mitad y el caché ahorra una parte de la entrada, que en este caso pesa la mitad de la cuenta. Con Sonnet 5.6, un prefijo fijo de 2.000 *tokens* (el 80 % de la entrada) y un 95 % de aciertos del caché, la entrada baja de US$200 a US$57,60 y el total, de US$400 a US$257,60; con el lote, US$128,80.
 
 ### Práctica (en el navegador): Lee los precios y repite la cuenta de Adrián
 
 No necesitas cuenta. Abre la [página de precios de la plataforma](https://platform.claude.com/docs/en/about-claude/pricing) y, en otra pestaña, la calculadora del laboratorio de este capítulo (el laboratorio de arriba trae los precios ya cargados: no tiene campos donde escribirlos).
 
-1. En la tabla «Model pricing», anota la entrada y la salida por millón de *tokens* de Sonnet 5.5 y de Haiku 5.5, y la nota sobre los pedidos de más de 100.000 *tokens*.
-2. Busca en la sección de lotes (*Batch processing*) el precio de Sonnet 5.5 por lotes y verifica que es la mitad.
-3. En la calculadora, selecciona Sonnet 5.5 y luego Haiku 5.5 (con los valores de partida: 40.000 pedidos, 2.500 *tokens* de entrada y 500 de salida) y compara con lo que leíste: deben dar US$400 y US$20 al mes.
+1. En la tabla «Model pricing», anota la entrada y la salida por millón de *tokens* de Sonnet 5.6 y de Haiku 5.5, y la nota sobre los pedidos de más de 100.000 *tokens*.
+2. Busca en la sección de lotes (*Batch processing*) el precio de Sonnet 5.6 por lotes y verifica que es la mitad.
+3. En la calculadora, selecciona Sonnet 5.6 y luego Haiku 5.5 (con los valores de partida: 40.000 pedidos, 2.500 *tokens* de entrada y 500 de salida) y compara con lo que leíste: deben dar US$400 y US$20 al mes.
 4. Sube los *tokens* de entrada a 150.000 por pedido con Haiku 5.5 y anota qué pasa con el costo.
 
-**Qué observar:** que el costo sale de multiplicar *tokens* por precio, sin trucos, y que Haiku 5.5 cambia de tarifa cuando el pedido supera los 100.000 *tokens*. Observa también la fecha de la página: si el precio cambió desde el 16 de diciembre de 2026, manda la página.
+**Qué observar:** que el costo sale de multiplicar *tokens* por precio, sin trucos, y que Haiku 5.5 cambia de tarifa cuando el pedido supera los 100.000 *tokens*. Observa también la fecha de la página: si el precio cambió desde el 21 de diciembre de 2026, manda la página.
 
 ## Límites de tasa, niveles de uso, límites de gasto, rechazos y respaldo, y la versión de la API
 
@@ -5408,9 +5479,9 @@ Una API compartida necesita reglas para que nadie sature a los demás. Hay dos t
 - **Los límites de tasa** (*rate limits*) frenan cuánto puedes pedir **por minuto**: pedidos por minuto (RPM), *tokens* de entrada por minuto (ITPM) y *tokens* de salida por minuto (OTPM), por clase de modelo. Si te pasas, recibes un error **429** con la cabecera `retry-after`, que dice cuántos segundos esperar. Se aplican con el algoritmo del «cubo de fichas» (*token bucket*): la capacidad se repone de a poco, sin reinicios fijos. Una subida brusca de uso también puede dar 429 (*ramp limits*). Hay una ventaja del caché: en el ITPM, los *tokens* leídos del caché **no cuentan**, así que el caché también sube tu capacidad.
 - **Los límites de gasto** (*spend limits*) frenan cuánto puedes gastar **por mes**. Cada **nivel de uso** (*usage tier*) trae un tope: Start, US$500; Build, US$1.000; Scale, US$200.000; y Custom (a medida), sin tope. Las organizaciones nuevas pueden empezar en un nivel de evaluación con límites menores, y suben solas con el historial de uso. Puedes fijar un límite propio por debajo del tope, también por espacio de trabajo. Al llegar al tope del nivel, la API deja de responder hasta las 00:00 UTC (hora universal coordinada, la misma en todo el mundo) del primer día del mes siguiente, y reintentar no sirve.
 
-El segundo límite pega en el ejemplo de Adrián: Fable 5.2 con los 40.000 contactos son US$1.600, más que el tope del nivel Build, y Opus 5.5 (US$800) no cabe en Start. Es la razón por la que la calculadora los compara. (Los topes reales de una organización los muestra su consola, y el nivel Custom se acuerda con el equipo de cuentas de Anthropic.)
+El segundo límite pega en el ejemplo de Adrián: Fable 5.2 con los 40.000 contactos son US$1.600, más que el tope del nivel Build, y Opus 5.6 (US$800) no cabe en Start. Es la razón por la que la calculadora los compara. (Los topes reales de una organización los muestra su consola, y el nivel Custom se acuerda con el equipo de cuentas de Anthropic.)
 
-Dos cosas más completan el cuadro. Los **rechazos** (*refusals*): los modelos Fable tienen clasificadores de seguridad, y cuando uno salta la respuesta trae `stop_reason: "refusal"` y un campo `stop_details.category`; una respuesta rehusada sin texto no se cobra. Para esos casos hay **respaldo** (*fallback*): reintentar con otro modelo, ya sea desde tu código (una función de los SDK) o, en beta, desde el servidor. Y la **versión de la API** (`2026-10-21`) fija el comportamiento del formato: un cambio que rompe algo llega como una versión nueva, no de golpe.
+Dos cosas más completan el cuadro. Los **rechazos** (*refusals*): los modelos Fable, Opus y Sonnet recientes tienen clasificadores de seguridad, y cuando uno salta la respuesta trae `stop_reason: "refusal"` y un campo `stop_details.category`; una respuesta rehusada sin texto no se cobra. Para esos casos hay **respaldo** (*fallback*): reintentar con otro modelo, ya sea desde tu código (una función de los SDK) o, en beta, desde el servidor. Y la **versión de la API** (`2026-10-21`) fija el comportamiento del formato: un cambio que rompe algo llega como una versión nueva, no de golpe.
 
 *Diagrama: **¿Cómo bajo la cuenta de la API?** Un árbol de decisión de arriba abajo. Primera pregunta: ¿alguien espera la respuesta en vivo? Si no, usa la Batch API (la mitad del precio). Segunda: ¿los pedidos empiezan con el mismo texto de al menos 512 *tokens*? Si sí, activa el caché de prompts. Tercera: ¿un modelo más barato cumple la tarea con una muestra de prueba? Si sí, cámbiate (Haiku o Sonnet antes que Opus o Fable). Cuarta: ¿necesitas más velocidad que ahorro? Solo entonces, modo rápido. Al final, un recordatorio: antes de lanzar todo, calcula y fija un límite de gasto propio.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-diagrama-6))
 
@@ -5420,7 +5491,7 @@ Hay una regla simple que Adrián copia: con una muestra de 200 contactos y los t
 
 Para los mismos 40.000 contactos de 2.500 *tokens* de entrada y 500 de salida, esto cuesta cada combinación al mes, modelo por modelo:
 
-| Forma de llamar | Cuándo conviene | Haiku 5.5 | Sonnet 5.5 | Opus 5.5 | Fable 5.2 |
+| Forma de llamar | Cuándo conviene | Haiku 5.5 | Sonnet 5.6 | Opus 5.6 | Fable 5.2 |
 |---|---|---|---|---|---|
 | Tiempo real, sin caché | Una persona espera la respuesta | US$20 | US$400 | US$800 | US$1.600 |
 | Por lotes (Batch API), sin caché | Nadie espera: resumen mensual | US$10 | US$200 | US$400 | US$800 |
@@ -5444,10 +5515,10 @@ La idea clave: **En la API se paga por *token*: el caché y los lotes son la for
 
 ### Pruébate
 
-- **¿Cuánto cuesta resumir los 40.000 contactos con Sonnet 5.5, y cuánto por lotes?**
+- **¿Cuánto cuesta resumir los 40.000 contactos con Sonnet 5.6, y cuánto por lotes?**
   Respuesta: US$400 al mes en tiempo real: 100 millones de tokens de entrada a US$2 por millón son US$200, y 20 millones de salida a US$10 por millón son otros US$200. Con la Batch API, que da 50 % de descuento, US$200.
 - **¿Para qué sirve `stop_reason` y qué pasa si un programa lo ignora?**
-  Respuesta: Dice por qué paró Claude: `end_turn` si terminó, `max_tokens` si llegó al tope y la respuesta quedó cortada, `tool_use` si quiere una herramienta, `refusal` si rehusó, entre otros. Ignorarlo puede hacer que el programa trate como completa una respuesta cortada.
+  Respuesta: Dice por qué paró Claude: `end_turn` si terminó, `max_tokens` si llegó al tope y la respuesta quedó cortada, `tool_use` si quiere una herramienta, `refusal` si rehusó, `schema_enforcement_failed` si no pudo cumplir el esquema, entre otros. Ignorarlo puede hacer que el programa trate como completa una respuesta cortada.
 - **¿Cuándo conviene el caché de prompts y cuándo no?**
   Respuesta: Cuando muchos pedidos empiezan con el mismo texto de al menos 512 tokens (en estos modelos): escribirlo cuesta 1,25 veces, pero leerlo cuesta una fracción. No ayuda si el texto cambia en cada pedido o si es más corto que el mínimo, porque entonces no se guarda y no avisa.
 - **¿Cuál es la diferencia entre un límite de tasa y un límite de gasto?**
@@ -5488,7 +5559,7 @@ La idea clave: **En la API se paga por *token*: el caché y los lotes son la for
 
 **Adrián Cuéllar** pasó del resumen de contactos a una petición más ambiciosa: un asistente que, ante la pregunta de un cliente, **consulte el estado de su orden de servicio** en el sistema de la empresa ficticia. Un modelo de lenguaje solo produce texto: no sabe qué hay en la base de datos de órdenes. Para eso existe el **uso de herramientas** (*tool use*, también llamado *function calling*, llamada a funciones). Es la base de todo lo que viene después, los agentes del [capítulo 27](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html) y los conectores que en la app se ven como botones ([capítulo 13](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html)).
 
-Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: consulta el [registro de cambios](https://claude.com/changelog). Marcaré en cada pieza si es estable (*GA*, *generally available*), beta o vista previa.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: consulta el [registro de cambios](https://claude.com/changelog). Marcaré en cada pieza si es estable (*GA*, *generally available*), beta o vista previa.
 
 ## Darle a Claude un teléfono con números guardados: el uso de herramientas
 
@@ -5533,11 +5604,11 @@ Hay una **frontera de seguridad** que conviene tener presente desde ya. Claude n
 
 *Diagrama: **Las tres cubetas de herramientas.** Tres columnas según quién ejecuta. Primera: herramientas del cliente definidas por ti, como `estado_orden`; tu código las ejecuta. Segunda: herramientas del cliente con esquema de Anthropic (bash, editor de texto, memoria, computadora, navegador); tu código las ejecuta. Tercera: herramientas del servidor (búsqueda web, lectura de páginas, ejecución de código); Anthropic las ejecuta y el resultado vuelve en la misma respuesta. Debajo, una nota: la frontera de seguridad cae donde tu código ejecuta.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html#26-diagrama-2))
 
-El costo: las herramientas suman *tokens*. Cada pedido con `tools` agrega al *prompt* un texto de sistema fijo (286 *tokens* en Opus 5.5, Sonnet 5.5 y Haiku 5.5 con `tool_choice` en `auto` o `none`, que se explica abajo; 406 con `any` o `tool`) más la definición de cada herramienta, y cada `tool_use` y `tool_result` cuentan como entrada y salida, a la tarifa del [capítulo 25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html).
+El costo: las herramientas suman *tokens*. Cada pedido con `tools` agrega al *prompt* un texto de sistema fijo (285 *tokens* en Opus 5.6 y Sonnet 5.6 y 286 en Haiku 5.5 con `tool_choice` en `auto` o `none`, que se explica abajo; en Haiku 5.5, 406 con `any` o `tool`) más la definición de cada herramienta, y cada `tool_use` y `tool_result` cuentan como entrada y salida, a la tarifa del [capítulo 25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html).
 
 ## Herramientas propias, uso en paralelo, el ejecutor de herramientas, herramientas asíncronas y llamadas desde código
 
-**Herramientas propias.** La calidad de una herramienta depende, sobre todo, de su descripción: dice **cuándo** usarla, **qué** devuelve y **qué no** hace. Una descripción de una línea («consulta órdenes») funciona peor que tres frases claras con un ejemplo, y `input_examples` permite agregar ejemplos de datos de entrada. Con `tool_choice` se controla si Claude puede elegir libremente (`auto`), debe usar alguna herramienta (`any`), una concreta (`tool`) o ninguna (`none`). Una excepción reciente: en Fable 5.1 y Mythos 5.1, `any` y `tool` devuelven error 400.
+**Herramientas propias.** La calidad de una herramienta depende, sobre todo, de su descripción: dice **cuándo** usarla, **qué** devuelve y **qué no** hace. Una descripción de una línea («consulta órdenes») funciona peor que tres frases claras con un ejemplo, y `input_examples` permite agregar ejemplos de datos de entrada. Con `tool_choice` se controla si Claude puede elegir libremente (`auto`), debe usar alguna herramienta (`any`), una concreta (`tool`) o ninguna (`none`). Una excepción importante: en Fable y Mythos 5.1 y 5.2, y en Opus y Sonnet 5.5 y 5.6, `any` y `tool` devuelven error 400: a esos modelos la llamada se les pide en las instrucciones. Además, con `strict: true` una herramienta pide que los datos sigan su esquema, pero en Opus 5.6 y Sonnet 5.6 eso **ya no está garantizado**: antes de ejecutar la herramienta, el programa revisa si la respuesta terminó con `schema_enforcement_failed` (en Amazon Bedrock llega un error 400).
 
 **Uso en paralelo.** Por defecto, Claude puede pedir **varias herramientas en una misma respuesta** cuando son independientes: el clima de tres ciudades, tres órdenes distintas. Tú decides cómo ejecutarlas (a la vez o una tras otra), pero debes devolver **un `tool_result` por cada `tool_use`, todos juntos en el siguiente mensaje de usuario**, con su `tool_use_id`, y antes que cualquier texto. Si pides las tres ciudades por separado, con una herramienta por turno, cada una cuesta una vuelta completa a la API; en paralelo, las tres caben en una. Es la diferencia que viste en el laboratorio.
 
@@ -5554,7 +5625,7 @@ def estado_orden(numero: str) -> str:
     return "OS-1042: técnico asignado para mañana"
 
 runner = client.beta.messages.tool_runner(
-    model="claude-sonnet-5-5", max_tokens=1024,
+    model="claude-sonnet-5-6", max_tokens=1024,
     tools=[estado_orden],
     messages=[{"role": "user", "content": "¿Cómo va la orden OS-1042?"}],
 )
@@ -5581,7 +5652,7 @@ No necesitas cuenta. Abre la [descripción del uso de herramientas](https://plat
 
 Un asistente de empresa puede llegar a tener cientos de herramientas (órdenes, facturas, inventario, tickets…). Cargar todas las definiciones en cada pedido tiene dos problemas: se come el contexto (un conjunto típico de varios servidores puede pesar unos 55.000 *tokens* antes de empezar) y Claude se equivoca más al elegir cuando hay más de 30 a 50 herramientas. La **búsqueda de herramientas** (*tool search*, estable) lo resuelve así: Claude recibe solo una herramienta de búsqueda y, cuando la necesita, **busca** en el catálogo por nombre y descripción y carga únicamente las 3 a 5 relevantes. La documentación habla de una reducción de más del 85 % en las definiciones cargadas. En el catálogo, cada herramienta se marca para carga diferida (`defer_loading`).
 
-La **herramienta asesora** (*advisor tool*, `advisor_20260301`, **beta**) hace algo distinto: un modelo rápido y barato (el *ejecutor*) puede, a mitad de la tarea, **consultar a un modelo más capaz** (el *asesor*), que lee toda la conversación y le devuelve un plan o una corrección. El ejecutor sigue, ya orientado. Sirve para trabajos largos en que la mayoría de los pasos son mecánicos pero un buen plan importa: casi toda la generación se paga a la tarifa del ejecutor. Se declara en `tools` y corre del lado del servidor.
+La **herramienta asesora** (*advisor tool*, `advisor_20260301`, **beta**) hace algo distinto: un modelo rápido y barato (el *ejecutor*) puede, a mitad de la tarea, **consultar a un modelo más capaz** (el *asesor*), que lee toda la conversación y le devuelve un plan o una corrección. El ejecutor sigue, ya orientado. Sirve para trabajos largos en que la mayoría de los pasos son mecánicos pero un buen plan importa: casi toda la generación se paga a la tarifa del ejecutor. Se declara en `tools` y corre del lado del servidor. No cualquier pareja vale: con Sonnet 5.6 de ejecutor, el asesor puede ser Sonnet 5.6, Opus 5 o posterior, Fable o Mythos, pero ya no Sonnet 5.5, y con Opus 5.6 el asesor debe ser Opus 5 o posterior, Fable o Mythos ([compatibilidad](https://platform.claude.com/docs/en/agents-and-tools/tool-use/advisor-tool#model-compatibility)).
 
 *Diagrama: **Sin y con búsqueda de herramientas.** Dos columnas. A la izquierda: un pedido con 300 definiciones de herramientas cargadas de golpe (una barra enorme que ocupa casi todo el contexto) y Claude dudando entre muchas casi iguales. A la derecha: un pedido con solo la herramienta de búsqueda (una barra corta); Claude busca «estado de orden», el catálogo devuelve tres herramientas y solo esas tres entran al contexto. Debajo, la regla práctica: pocas herramientas, cárgalas todas; cientos, usa búsqueda.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html#26-diagrama-3))
 
@@ -5632,13 +5703,13 @@ Cuatro herramientas con esquema de Anthropic permiten que Claude **actúe como u
 
 Con estas piezas se construye lo que Claude Code ya trae hecho (capítulo [20](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.html)): un agente que lee y modifica archivos y corre comandos. La diferencia es de dónde corre: aquí, en **tu** entorno. Y por eso aquí también importa lo que los capítulos de seguridad repiten: un agente con acceso a una terminal o a un navegador con sesiones abiertas puede hacer daño si alguien le esconde instrucciones en una página. Se le da un entorno aislado, solo lo que necesita y confirmación humana para lo irreversible. El curso [«Arneses»](https://aaramirez.github.io/arneses/) explica cómo se construyen esos entornos.
 
-## El conector MCP (beta), los túneles MCP (vista previa) y las Agent Skills con su API
+## El conector MCP (beta), los túneles MCP y las Agent Skills con su API
 
-**El conector MCP** (*MCP connector*, **beta**). El **Protocolo de Contexto de Modelo** (*Model Context Protocol*, MCP) es el estándar abierto con el que un programa expone herramientas a un modelo (el capítulo [28](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html) explica cómo se construye un servidor). Normalmente, para usar uno, tu programa necesita un **cliente MCP**: una pieza de código que se conecta al servidor, pide su lista de herramientas y reenvía las llamadas. El conector MCP de la Messages API **se salta ese paso**: le pasas la dirección del servidor remoto en `mcp_servers` y declaras un `mcp_toolset` en `tools`; Anthropic se conecta al servidor, expone sus herramientas a Claude y ejecuta las llamadas. Se puede permitir o prohibir herramientas individuales del servidor, y requiere una cabecera beta. Dos límites: el servidor debe ser **público en Internet** y alcanzable desde las direcciones de Anthropic, y no es elegible para retención cero de datos (*ZDR*, *Zero Data Retention*).
+**El conector MCP** (*MCP connector*, **beta**). El **Protocolo de Contexto de Modelo** (*Model Context Protocol*, MCP) es el estándar abierto con el que un programa expone herramientas a un modelo (el capítulo [28](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html) explica cómo se construye un servidor). Normalmente, para usar uno, tu programa necesita un **cliente MCP**: una pieza de código que se conecta al servidor, pide su lista de herramientas y reenvía las llamadas. El conector MCP de la Messages API **se salta ese paso**: le pasas la dirección del servidor remoto en `mcp_servers` y declaras un `mcp_toolset` en `tools`; Anthropic se conecta al servidor, expone sus herramientas a Claude y ejecuta las llamadas. Se puede permitir o prohibir herramientas individuales del servidor, y requiere una cabecera beta. Desde el 18 de diciembre de 2026, también en beta, Claude **ve las imágenes** que devuelve una herramienta del servidor (un gráfico, una captura) en vez de una línea de texto que solo avisaba: se activa con `mcp-client-2026-11-21` como única cabecera de MCP ([cómo se piden](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector#mcp-tool-images)). Como una imagen puede traer instrucciones escondidas, se conectan solo servidores de confianza. En Opus 5.6 y Sonnet 5.6, además, algunos nombres de servidor dan error 400 (por ejemplo, `localhost:8080`, por los dos puntos). Dos límites: el servidor debe ser **público en Internet** y alcanzable desde las direcciones de Anthropic, y no es elegible para retención cero de datos (*ZDR*, *Zero Data Retention*).
 
 *Diagrama: **El conector MCP, paso a paso.** El tiempo corre hacia abajo, entre cuatro participantes: el programa de Adrián, Claude, el conector MCP (una pieza de Anthropic) y el servidor MCP remoto. El programa envía un solo pedido con la dirección del servidor (paso 1). Claude pide una herramienta (2) y el conector llama al servidor (3), que devuelve el resultado (4). El conector se lo pasa a Claude (5) y Claude entrega la respuesta final (6). El programa nunca habló con el servidor: por eso no necesita su propio cliente MCP. A la derecha, las fases.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html#26-diagrama-4))
 
-**Los túneles MCP** (*MCP tunnels*, **vista previa de investigación** en Claude Platform; en Claude Enterprise se pide al equipo de cuentas) resuelven el caso contrario: el servidor MCP es **privado**, dentro de la red de la empresa, sin entrada abierta en el **cortafuegos** (*firewall*, el filtro que decide qué conexiones entran y salen de una red). Un componente dentro de tu red abre conexiones **hacia afuera**, y por ese túnel Claude llega al servidor. Es una pieza de TI y de seguridad; la decisión de abrirlo la toma quien responde por la red, como Irene Castaño.
+**Los túneles MCP** (*MCP tunnels*) son **estables en Claude Enterprise** desde el 16 de diciembre de 2026 (el acceso se pide al equipo de cuentas y no está disponible para organizaciones preparadas para HIPAA, la ley estadounidense de datos de salud) y siguen en **vista previa de investigación** en Claude Platform ([documentación](https://platform.claude.com/docs/en/agents-and-tools/mcp-tunnels/overview)). Resuelven el caso contrario: el servidor MCP es **privado**, dentro de la red de la empresa, sin entrada abierta en el **cortafuegos** (*firewall*, el filtro que decide qué conexiones entran y salen de una red). Un componente dentro de tu red abre conexiones **hacia afuera**, y por ese túnel Claude llega al servidor. Es una pieza de TI y de seguridad; la decisión de abrirlo la toma quien responde por la red, como Irene Castaño.
 
 **Las Agent Skills con su API** (estables desde el 19 de agosto de 2026). Una *skill* es una carpeta con un archivo `SKILL.md` (instrucciones) y, si hace falta, *scripts* y plantillas, que Claude carga solo cuando la tarea lo pide (los capítulos [14](https://aaramirez.github.io/funcionalidades-de-claude/14-skills-y-plugins.html) y [22](https://aaramirez.github.io/funcionalidades-de-claude/22-extender-claude-code.html) las explican para quien usa las apps y Claude Code). En la API se usan así:
 
@@ -5657,7 +5728,7 @@ Una diferencia importante respecto a Claude Code: en la API, las skills **no son
 | Herramienta del servidor | Anthropic | Búsqueda web, lectura de páginas, ejecución de código | Estable | Información pública o cálculo, sin escribir la herramienta |
 | Herramienta del cliente con esquema de Anthropic | Tu código | Bash, editor, memoria, computadora, navegador | Estable | Un agente que actúa sobre archivos o pantallas, en tu entorno |
 | Servidor MCP (conector) | Anthropic llama al servidor remoto | Herramientas de un servidor ya hecho, sin cliente propio | Beta | Un servicio que ya publica un servidor MCP |
-| Túnel MCP | Anthropic, por un túnel hacia tu red | Lo mismo, con el servidor privado | Vista previa | El servidor no puede estar en Internet |
+| Túnel MCP | Anthropic, por un túnel hacia tu red | Lo mismo, con el servidor privado | Estable en Enterprise; vista previa en Platform | El servidor no puede estar en Internet |
 | Agent Skill | El contenedor de ejecución de código | Instrucciones y *scripts* que Claude carga a demanda | Estable | Una forma de trabajo repetible (un informe en Excel con tu formato) |
 
 La regla de decisión de Adrián: lo que **solo tu sistema sabe**, herramienta propia; lo **público**, herramienta del servidor; lo que ya **existe como servidor MCP**, conector; un **procedimiento** que se repite, skill. Y en todos los casos, el costo y la seguridad se miden en dos lugares: los *tokens* que se suman y lo que el código de la herramienta puede hacer.
@@ -5721,7 +5792,7 @@ La idea clave: **Claude decide qué herramienta usar; tu código decide qué hac
 
 **Adrián Cuéllar** tiene hoy un programa que, cada mes, llama a la API y resume 40.000 contactos ([capítulo 25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html)), y otro que consulta órdenes con herramientas ([capítulo 26](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html)). Ahora la directora de operaciones pide algo distinto: un **agente** que cada noche revise los contactos del día, detecte reclamos repetidos, los cruce con las órdenes, deje un informe y abra tickets, y que **si algo sale mal, se detenga solo**. Un agente es, en una frase, un modelo que trabaja en un bucle: decide, usa herramientas, mira el resultado y decide de nuevo, hasta terminar (el curso [«Arneses»](https://aaramirez.github.io/arneses/) explica el bucle y el entorno que lo rodea). La pregunta de este capítulo es **quién opera ese bucle**: Adrián, o Anthropic.
 
-Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: consulta el [registro de cambios](https://claude.com/changelog). Marco en cada pieza si es estable, **beta** o **vista previa**.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: consulta el [registro de cambios](https://claude.com/changelog). Marco en cada pieza si es estable, **beta** o **vista previa**.
 
 ## Armar el auto, comprar uno o alquilarlo con chofer: cliente de la API, Agent SDK, Claude Code y Managed Agents
 
@@ -5762,7 +5833,7 @@ async def main():
 anyio.run(main)
 ```
 
-Lo que vale la pena leer en ese fragmento: `query` es el punto de entrada y entrega un flujo de mensajes (lo que Claude piensa, las herramientas que usa y el resultado); `allowed_tools` lista lo que el agente puede usar sin preguntar; `permission_mode` es el mismo vocabulario de Claude Code (`default`, `acceptEdits`, `plan`, `dontAsk`, `bypassPermissions`, `auto`); `max_turns` y `max_budget_usd` ponen tope a las vueltas y al gasto en dólares. Para conversaciones de varios turnos hay un cliente con estado (`ClaudeSDKClient`), y para dar herramientas propias a un agente, un decorador `@tool` y un servidor MCP dentro del propio proceso.
+Lo que vale la pena leer en ese fragmento: `query` es el punto de entrada y entrega un flujo de mensajes (lo que Claude piensa, las herramientas que usa y el resultado); `allowed_tools` lista lo que el agente puede usar sin preguntar; `permission_mode` es el mismo vocabulario de Claude Code (`default`, `acceptEdits`, `plan`, `dontAsk`, `bypassPermissions`, `auto`); `max_turns` y `max_budget_usd` ponen tope a las vueltas y al gasto en dólares. Un aviso sobre el modo `auto`: desde el 16 de febrero de 2027 exigirá comprobaciones de seguridad del lado del servidor, y para seguir usándolo hará falta el Agent SDK 0.3.345 o posterior en TypeScript y 0.2.192 o posterior en Python. Para conversaciones de varios turnos hay un cliente con estado (`ClaudeSDKClient`), y para dar herramientas propias a un agente, un decorador `@tool` y un servidor MCP dentro del propio proceso.
 
 Tres precisiones que importan. Primera: el SDK corre **en tu infraestructura**, así que **tú operas el entorno**: el aislamiento, los secretos y la vigilancia son tuyos, como los de cualquier programa. Segunda: se autentica con una **clave de API** (o por una de las nubes de los capítulos siguientes): un tercero **no** puede pedir a sus usuarios que inicien sesión con su cuenta de claude.ai. Y tercera: lo gobiernan los **términos comerciales** de Anthropic, no los de un plan de consumo. Además, el paquete de Python incluye el binario de Claude Code, por eso pesa unos 300 MB.
 
@@ -5797,7 +5868,7 @@ npm view @anthropic-ai/claude-agent-sdk time.modified
 
 *Diagrama: **Una sesión de Managed Agents, de abrirla a cerrarla.** El tiempo corre hacia abajo, entre tres participantes: tu aplicación, la sesión y el entorno (el contenedor). Se abre la sesión con el agente, el entorno y la tarea (pasos 1 y 2). Luego viajan eventos de ida y vuelta: tú envías la tarea, el agente usa herramientas en el entorno, y recibes sus eventos en tiempo real (3 a 6; los pasos 3 a 5 se repiten). Puedes intervenir con otro evento, una respuesta o una interrupción (7). Al terminar (8), el historial queda guardado: la sesión se puede reanudar o revisar. A la derecha, las cuatro fases.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html#27-diagrama-3))
 
-El costo de una sesión tiene dos partes: los *tokens*, a la tarifa normal del modelo (la de la tabla del [capítulo 25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html)), **más US$0,08 por hora de sesión mientras está en estado `running`** (ejecutando; si espera una respuesta tuya, no corre el reloj). No hay descuento de lotes. Un ejemplo de la documentación: una hora con Opus 5.5, 50.000 *tokens* de entrada y 15.000 de salida suman 0,20 + 0,30 de tokens más 0,08 de hora de sesión, esto es US$0,58. Para el agente nocturno de Adrián, que corre una hora, la hora de sesión es una fracción: lo que pesa son los *tokens*, como siempre.
+El costo de una sesión tiene dos partes: los *tokens*, a la tarifa normal del modelo (la de la tabla del [capítulo 25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html)), **más US$0,08 por hora de sesión mientras está en estado `running`** (ejecutando; si espera una respuesta tuya, no corre el reloj). No hay descuento de lotes. Un ejemplo de la documentación: una hora con Opus 5.6, 50.000 *tokens* de entrada y 15.000 de salida suman 0,20 + 0,30 de tokens más 0,08 de hora de sesión, esto es US$0,58. Para el agente nocturno de Adrián, que corre una hora, la hora de sesión es una fracción: lo que pesa son los *tokens*, como siempre. Y para vigilarlo, el trazado con [OpenTelemetry](https://platform.claude.com/docs/en/manage-claude/opentelemetry) (un estándar abierto para enviar registros y métricas), estable desde el 16 de diciembre de 2026, cubre también las sesiones de Managed Agents.
 
 ### Práctica (en la terminal): Mapa de la API de Managed Agents en el SDK
 
@@ -5948,7 +6019,7 @@ La idea clave: **Cuanto más opera Anthropic por ti, menos controlas y menos man
 
 **Adrián Cuéllar** es desarrollador de backend de la empresa de servicios ficticia, la que vende un servicio por suscripción a hogares y pequeños comercios. Después de usar Claude Code y la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude) directa (capítulos 20 a 27), le llega una pregunta de compras y de seguridad: «¿Podemos contratar Claude dentro de la nube donde ya tenemos factura, usuarios y permisos, en lugar de abrir otra cuenta con otro proveedor?». La respuesta corta es que sí, por varias puertas. La respuesta útil es una tabla de qué funcionalidades llegan por cada una, y de eso trata este capítulo. Es un capítulo para quien desarrolla: hay nombres de bibliotecas, un par de fragmentos de código y comandos de terminal, todos explicados.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
 
 ## Comprar en la tienda de la marca o en el supermercado: por qué existen las nubes
 
@@ -5969,12 +6040,12 @@ Una regla de oro para todo el capítulo: **quien opera decide qué funciones hay
 AWS tiene tres formas de dar Claude, y los nombres se parecen tanto que conviene separarlas desde el principio.
 
 - **Claude in Amazon Bedrock**, o `bedrock-mantle` por el nombre de su punto de acceso (*endpoint*). Es la versión nueva: la opera AWS en su infraestructura y, según la documentación, el personal de Anthropic no tiene acceso a esa infraestructura de inferencia. Usa la **Messages API** (la misma forma de pedido de la API directa) en la ruta `/anthropic/v1/messages`. Se abrió a todos los clientes el 16 de abril de 2026. Te identificas con permisos de AWS: un rol de servicio de Bedrock, un rol asumido con **IAM** (*Identity and Access Management*, gestión de identidades y accesos) o una clave de Bedrock como último recurso.
-- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2 y Claude Mythos 5.2 se sirven solo aquí.
+- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2, Claude Mythos 5.2 y, al 21 de diciembre de 2026, Claude Opus 5.6 y Claude Sonnet 5.6 se sirven en Bedrock solo aquí, con identificadores como `global.anthropic.claude-opus-5-6`.
 - **Claude Platform on AWS**, lanzada el 11 de mayo de 2026. Aquí **Anthropic opera la plataforma completa dentro de AWS**: te identificas con AWS o con una clave, y se factura por AWS Marketplace. Es la puerta de «quiero lo de la tienda de la marca, pero pagando por mi cuenta de AWS».
 
 La diferencia entre la primera y la tercera es la pregunta que más se repite. La nueva de Bedrock es la que da más aislamiento (AWS opera, nadie de Anthropic entra), y a cambio pierde funciones. Claude Platform on AWS trae casi todo, porque la opera Anthropic, y a cambio la operación es de Anthropic, aunque la factura sea de AWS.
 
-*Diagrama: **Tres formas de usar Claude en AWS.** Tres columnas: Claude in Amazon Bedrock (la opera AWS, ruta `/anthropic/v1/messages`, identidad de AWS, factura de AWS, le faltan archivos, herramientas del servidor, Skills, conector MCP y lotes), Amazon Bedrock heredada (`InvokeModel` y `Converse`, la única con Fable 5.2 y Mythos 5.2) y Claude Platform on AWS (la opera Anthropic, factura por AWS Marketplace, plataforma completa salvo el modo rápido y los límites por espacio de trabajo).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-diagrama-2))
+*Diagrama: **Tres formas de usar Claude en AWS.** Tres columnas: Claude in Amazon Bedrock (la opera AWS, ruta `/anthropic/v1/messages`, identidad de AWS, factura de AWS, le faltan archivos, herramientas del servidor, Skills, conector MCP y lotes), Amazon Bedrock heredada (`InvokeModel` y `Converse`, la única de Bedrock con Fable 5.2, Mythos 5.2, Opus 5.6 y Sonnet 5.6) y Claude Platform on AWS (la opera Anthropic, factura por AWS Marketplace, plataforma completa salvo el modo rápido, los túneles MCP y partes de la API de administración).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-diagrama-2))
 
 Las dos ofertas de Bedrock traen una ventaja de calendario que se nota en una empresa lenta para migrar: según las notas de retiro, algunos modelos que ya salieron de la API directa siguen en Bedrock heredada (por ejemplo, Claude Sonnet 4.5, retirado de la API directa el 30 de noviembre de 2026). Eso ayuda a una migración con calma, pero no es una razón para elegir la nube.
 
@@ -5998,20 +6069,23 @@ Esa idea, que cada nube deja fuera algo distinto, es lo central. La tabla siguie
 | Funcionalidad | API directa | Bedrock (nueva) | Platform on AWS | Google (Anthropic) | Google (Google) | Foundry |
 |---|---|---|---|---|---|---|
 | Messages API (mensajes de texto) | Sí | Sí | Sí | Sí | Sí | Sí |
-| Caché de *prompts* y pensamiento | Sí | Sí | Sí | Sí | Consultar | Sí |
-| API de archivos | Sí | No | Sí | Sí | Consultar | No (en Azure) |
-| Lotes (Batch API) | Sí | No | Sí | Sí | Consultar | No |
-| Herramientas del servidor | Sí | No | Sí | Sí | Consultar | Parcial |
-| Agent Skills | Sí | No | Sí | Sí | Consultar | No (en Azure) |
-| Conector MCP | Sí (beta) | No | Sí | Sí | Consultar | Consultar |
-| Managed Agents (beta) | Sí | Sí (beta) | Sí | Sí | Consultar | No |
+| Caché de *prompts* y pensamiento | Sí | Sí | Sí | Sí | Sí | Sí |
+| API de archivos | Sí | No | Sí | Sí | No | No (en Azure) |
+| Lotes (Batch API) | Sí | No | Sí | Sí | No | No |
+| Herramientas del servidor | Sí | No | Sí | Sí | Parcial (solo búsqueda web) | Parcial |
+| Agent Skills | Sí | No | Sí | Sí | No | No (en Azure) |
+| Conector MCP | Sí (beta) | No | Sí | Sí | No | Consultar |
+| Managed Agents (beta) | Sí | Sí (beta) | Sí | Sí | No | No |
 | Claude Fable 5.2 | Sí | No | Consultar | Sí | Sí | Consultar |
+| Claude Opus 5.6 y Sonnet 5.6 | Sí | No (solo en la heredada) | Sí | Sí | Sí | Sí |
+
+Dos avisos sobre los modelos 5.6 en las nubes. Opus 5.6 pide guardar los datos 30 días, salvo que la organización califique para retención cero: en Bedrock y en Google «operada por Google» hay que activarlo antes de usarlo, o la petición se rechaza (capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html)); y en Foundry, Opus 5.6 existe solo alojado en Anthropic.
 
 El laboratorio de este capítulo parte de esta misma tabla. Escribe lo que tu proyecto necesita y mira qué puertas lo cubren.
 
 > **Laboratorio interactivo: ¿Qué nube?**
 >
-> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 16-12-2026.
+> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-lab-1
 
@@ -6028,7 +6102,7 @@ Un **SDK** (*Software Development Kit*, kit de desarrollo de software) es una bi
 | Java | `com.anthropic:anthropic-java` | 3.24.0 |
 | PHP | `anthropic-ai/sdk` | 1.22.0 |
 | Ruby | `anthropic` (RubyGems) | 2.22.0 |
-| Rust | crate `anthropic` | beta pública desde el 16-12-2026 |
+| Rust | crate `anthropic` (crates.io) | [beta pública](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) desde el 16-12-2026 |
 
 Cada SDK trae el cliente para las nubes: en Python, `pip install "anthropic[bedrock]"` agrega lo necesario para Bedrock, y para TypeScript hay **un paquete por nube** (`@anthropic-ai/bedrock-sdk`, `@anthropic-ai/vertex-sdk`, `@anthropic-ai/foundry-sdk`, entre otros), de modo que, al cambiar de nube, se instala el paquete de la nube nueva. Esto es lo que hace razonable cambiar de puerta: si tu programa usa el cliente de la biblioteca, cambiar de nube suele ser cambiar el nombre del cliente y de la identidad, no reescribir el programa. Como un fragmento ejemplo, esta es la diferencia entre la API directa y Bedrock (nueva) en Python, adaptada de la [página oficial de Claude in Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock):
 
@@ -6039,7 +6113,7 @@ directo = Anthropic()                                  # lee ANTHROPIC_API_KEY
 en_aws = AnthropicBedrockMantle(aws_region="us-east-1")  # usa tus credenciales de AWS
 
 # el pedido es igual; cambia el cliente y el identificador del modelo
-# (en Bedrock lleva el prefijo «anthropic.»: anthropic.claude-opus-5-5)
+# (en Bedrock nueva lleva «anthropic.»: anthropic.claude-opus-5-5; Opus 5.6 va en la heredada)
 ```
 
 Alrededor de los SDKs hay más piezas oficiales:
@@ -6134,14 +6208,14 @@ curl -s -o /dev/null -w "%{http_code}" -L https://modelcontextprotocol.io/specif
 
 ## Comparación: la API directa frente a cada nube
 
-Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial del 16 de diciembre de 2026 sobre quién opera, cómo se factura y qué se pierde.
+Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial, al 21 de diciembre de 2026, sobre quién opera, cómo se factura y qué se pierde.
 
 | Puerta | Quién la opera | Cómo te identificas | Cómo se factura | Qué cambia o falta |
 |---|---|---|---|---|
 | **API directa** | Anthropic | Clave de API, federación de identidad de cargas de trabajo (*WIF*, *Workload Identity Federation*: un programa que corre en una nube se identifica con la identidad que ya tiene allí, sin guardar una clave de API) o inicio de sesión de la CLI `ant` | Anthropic, por consumo | Nada: es el catálogo completo y estrena primero |
-| **Claude in Amazon Bedrock** (`bedrock-mantle`) | AWS | Credenciales y roles de IAM | AWS | Sin archivos, herramientas del servidor, Skills, conector MCP ni lotes; sin Fable 5.2; cuota por defecto de 2 millones de *tokens* de entrada por minuto |
-| **Amazon Bedrock heredada** (`bedrock-runtime`) | AWS | IAM | AWS | Forma antigua de pedir; Fable 5.2 y Mythos 5.2 solo aquí |
-| **Claude Platform on AWS** | Anthropic, dentro de AWS | AWS o clave de API | AWS Marketplace, en CCU (*Claude Consumption Unit*, US$0,01 cada una) | Sin modo rápido ni límites por espacio de trabajo |
+| **Claude in Amazon Bedrock** (`bedrock-mantle`) | AWS | Credenciales y roles de IAM | AWS | Sin archivos, herramientas del servidor, Skills, conector MCP ni lotes; sin Fable 5.2, Opus 5.6 ni Sonnet 5.6; cuota por defecto de 2 millones de *tokens* de entrada por minuto |
+| **Amazon Bedrock heredada** (`bedrock-runtime`) | AWS | IAM | AWS | Forma antigua de pedir; Fable 5.2, Mythos 5.2, Opus 5.6 y Sonnet 5.6 solo aquí |
+| **Claude Platform on AWS** | Anthropic, dentro de AWS | AWS o clave de API | AWS Marketplace, en CCU (*Claude Consumption Unit*, US$0,01 cada una) | Sin modo rápido, túneles MCP ni partes de la API de administración |
 | **Google Cloud (operada por Anthropic)** | Anthropic | Credenciales de Google Cloud | Google Cloud Marketplace, en CCU | API completa; se crea una organización de Anthropic |
 | **Google Cloud (operada por Google)** | Google | Credenciales y roles de Google | Google Cloud | Otro formato de pedido; el regional cuesta 10 % más |
 | **Microsoft Foundry** | Anthropic, alojado en Azure o en Anthropic | Clave o Microsoft Entra ID | Azure Marketplace, en CCU | Sin administración, cumplimiento, lotes ni agentes gestionados; alojado en Azure, tampoco archivos ni Skills |
@@ -6167,11 +6241,11 @@ La idea clave: **La misma familia de modelos llega por varias nubes, pero no tod
 ### Pruébate
 
 - **¿Qué diferencia hay entre Claude in Amazon Bedrock y Claude Platform on AWS?**
-  Respuesta: La primera la opera AWS (sin acceso del personal de Anthropic) y le faltan funciones como archivos, lotes, Skills y conector MCP. La segunda la opera Anthropic dentro de AWS, se factura por AWS Marketplace y trae la plataforma completa salvo el modo rápido y los límites por espacio de trabajo.
+  Respuesta: La primera la opera AWS (sin acceso del personal de Anthropic) y le faltan funciones como archivos, lotes, Skills y conector MCP. La segunda la opera Anthropic dentro de AWS, se factura por AWS Marketplace y trae la plataforma completa salvo el modo rápido, los túneles MCP y partes de la API de administración.
 - **Un programa tiene el cliente `AnthropicVertex`. ¿Qué oferta usa?**
   Respuesta: La de Google Cloud «operada por Google» (antes Vertex AI). La operada por Anthropic usa el cliente `AnthropicGoogleCloud`.
 - **Adrián necesita la API de lotes para ahorrar la mitad del costo. ¿Qué puertas descarta la tabla de este capítulo?**
-  Respuesta: Claude in Amazon Bedrock (`bedrock-mantle`) y Microsoft Foundry, que no tienen lotes. La de Google operada por Google queda por confirmar en su página.
+  Respuesta: Claude in Amazon Bedrock (`bedrock-mantle`), la de Google operada por Google y Microsoft Foundry, que no tienen la Batch API.
 - **¿Cuáles son los tres participantes de MCP y qué hace cada uno?**
   Respuesta: El anfitrión (la aplicación de IA), el cliente (la pieza que mantiene una conexión con un servidor; hay uno por servidor) y el servidor (el programa que ofrece herramientas, recursos e indicaciones).
 - **¿Qué dos cosas de la especificación MCP `2026-07-28` conviene saber?**
@@ -6205,13 +6279,13 @@ La idea clave: **La misma familia de modelos llega por varias nubes, pero no tod
 
 # Administrar Claude en una organización
 
-*Irene Castaño, de seguridad y gobierno, es quien decide qué se enciende y qué no cuando 800 personas reciben Claude. Este capítulo recorre su consola de administración: los roles, el inicio de sesión único y los grupos, las políticas que activan o apagan cada funcionalidad, el despliegue de las aplicaciones, Claude Code administrado y las analíticas de gasto. Harás un laboratorio en el que enciendes y apagas funcionalidades por grupo y ves qué le aparece a cada empleado, y dos prácticas de lectura en la documentación oficial.*
+*Irene Castaño, de seguridad y gobierno, es quien decide qué se enciende y qué no cuando 800 personas reciben Claude. Este capítulo recorre su consola de administración: los roles, el inicio de sesión único y los grupos, las políticas que activan o apagan cada funcionalidad, el despliegue de las aplicaciones, Claude Code administrado y las analíticas de gasto. Harás dos laboratorios, uno en el que enciendes y apagas funcionalidades por grupo y otro en el que ves qué tope de gasto se aplica, y dos prácticas de lectura en la documentación oficial.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html.
 
 **Irene Castaño** trabaja en seguridad y gobierno de la empresa de servicios ficticia. El 1 de diciembre de 2026 la empresa pasó de un piloto de tres meses con el plan **Team** (40 personas, con asientos Standard y cinco Premium para el equipo de desarrollo) al plan **Enterprise** con **800 asientos**, contratado con ventas, a US$20 por asiento al mes con contrato anual más el uso a tarifas de la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude). Ahora Irene tiene una consola con decenas de interruptores y una pregunta de la directora de operaciones: «¿qué le damos a quién?». Este capítulo es el recorrido por esa consola. Está escrito para quien administra, pero también para quien quiere entender por qué en su organización «eso no está activado»: casi siempre fue una decisión, no un error.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la consola de administración más que nada (cada mes aparecen interruptores nuevos). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de administración como «Admin controls». Los datos del ejemplo (800 personas, grupos y límites de gasto) son sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la consola de administración más que nada (cada mes aparecen interruptores nuevos). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de administración como «Admin controls». Los datos del ejemplo (800 personas, grupos y límites de gasto) son sintéticos.
 
 ## El tablero de interruptores de un edificio: la consola de administración
 
@@ -6260,9 +6334,10 @@ Aquí está el centro de la consola. Casi toda funcionalidad que el curso explic
 - **Claude Tag**: quién puede usarlo (en Team, los miembros de la organización; en Enterprise, los roles con acceso), el permiso «Claude Tag Admin», el límite de gasto de la organización y por canal, con alertas al 75 % y al 90 %.
 - **Claude Meetings** (beta): se apaga solo si la organización usa retención cero de datos, HIPAA (la ley estadounidense de privacidad de datos de salud) o claves propias de cifrado.
 - **Claude en Chrome**, el **navegador integrado** de Cowork y el **uso de la computadora** (beta): cada uno con su propia configuración para Team y Enterprise.
-- **Modelos**: en Enterprise se puede activar o apagar cada modelo y el tope de esfuerzo, por organización y por rol, y elegir el modelo por defecto. Haiku siempre está disponible.
+- **Modelos**: en Enterprise se puede activar o apagar cada modelo y el tope de esfuerzo, por organización y por rol, y elegir el modelo por defecto. Haiku siempre está disponible. Un ejemplo reciente: **Opus 5.6 y Sonnet 5.6**, lanzados el 21 de diciembre de 2026, llegaron apagados a Enterprise, y un propietario los enciende en «Organization settings > Models». El 5 de enero de 2027 el acceso y los valores por defecto se actualizan según la configuración de cada organización, salvo que un propietario lo rechace antes ([anuncio](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)).
+- **Novedades de la semana del 16 al 21 de diciembre de 2026** que piden una decisión de Irene: la [transferencia de archivos con conectores](https://claude.com/changelog/files-now-work-with-connectors) (estable) está apagada en Team y Enterprise hasta que un propietario la encienda; las [skills que entregan los servidores MCP](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available) (estables) también están apagadas, pero se encenderán por defecto el 21 de enero de 2027 en las organizaciones elegibles; y Claude Sheets, Whiteboards y Motion se encienden por defecto el 6 de enero de 2027 en las organizaciones Enterprise elegibles que no hayan elegido otra cosa. No decidir también es decidir.
 
-Dos advertencias de honestidad sobre lo que la documentación oficial **no** confirma. **Duet** no tiene un artículo oficial de administración: la documentación pública no describe controles de organización, y en Enterprise solo existe como beta privada, por solicitud a ventas. Y el «**acceso completo**» de las aplicaciones de escritorio instaladas desde artefactos (uno de los cinco permisos del capítulo 9) no figura con ese nombre exacto en las páginas de administración que se leyeron: en tu consola puede llamarse distinto, estar dentro de la política de artefactos o no estar. En el ejemplo, Irene lo deja bloqueado, y tú lo confirmas en tu propia consola.
+Dos advertencias de honestidad sobre lo que la documentación oficial **no** confirma. **Duet** tiene controles documentados solo para Team: un propietario lo enciende o apaga en «Organization settings > Products > Claude Duet» y decide a qué puede acceder ([ayuda oficial](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)). En Enterprise existe solo como beta privada, por solicitud a ventas, y la documentación pública no describe sus controles. Y el «**acceso completo**» de las aplicaciones de escritorio instaladas desde artefactos (uno de los cinco permisos del capítulo 9) no figura con ese nombre exacto en las páginas de administración que se leyeron: en tu consola puede llamarse distinto, estar dentro de la política de artefactos o no estar. En el ejemplo, Irene lo deja bloqueado, y tú lo confirmas en tu propia consola.
 
 Estas son las decisiones de Irene, con las que trabaja el laboratorio:
 
@@ -6301,17 +6376,49 @@ El **centro de seguridad** (*security center*) es la página más útil para qui
 
 - **Configuración administrada** (*managed settings*): un archivo de políticas (`managed-settings.json`) que el equipo de TI coloca en cada computadora, o **configuración administrada desde el servidor** (*server-managed settings*), que se define en la consola y llega sola (para Team y Enterprise). Fija, por ejemplo, el modo de permisos permitido y cuáles comandos se bloquean; el capítulo [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) explica cómo gana la configuración administrada sobre las de usuario y proyecto.
 - **Listas de permitidos y de denegados** para los servidores MCP, los plugins y los **mods** (plugins con código que cambian la interfaz de Claude Code, capítulo 22), y un **sandbox** obligatorio (la caja aislada donde corren los comandos).
-- **Pasarelas** (*gateways*): para que todas las llamadas al modelo pasen por un punto de control de la empresa (por ejemplo, un servidor LiteLLM) o por la pasarela de aplicaciones de Claude que se autoaloja, con inicio de sesión único, modelos por grupo y límites de gasto.
+- **Pasarelas** (*gateways*): para que todas las llamadas al modelo pasen por un punto de control de la empresa (por ejemplo, un servidor LiteLLM). Anthropic tiene la suya, **Claude apps gateway**, que se explica en la sección siguiente.
 - **Proveedores de nube**: Claude Code puede usar los modelos por Amazon Bedrock, Claude Platform on AWS, Google Cloud o Microsoft Foundry (capítulo 28), con asistentes de configuración.
 - **Analíticas y costos**: un panel (Team y Enterprise) y una API de analíticas (Enterprise), el comando `/usage`, los límites de gasto y la telemetría **OpenTelemetry** (un estándar abierto con el que los programas envían registros y métricas a las herramientas de monitoreo de la empresa).
 
 *Diagrama: **Quién controla Claude Code.** Arriba, la consola de administración con su configuración administrada desde el servidor, las listas de permitidos y denegados (MCP, plugins, mods) y el sandbox obligatorio. En el medio, el Claude Code de cada desarrollador, donde la configuración administrada tiene más peso que la de usuario, de proyecto y local. Abajo, el camino hacia el modelo: directo con la cuenta de la empresa, a través de una pasarela con límites de gasto, o por una nube (Bedrock, Platform on AWS, Google Cloud o Foundry).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-diagrama-3))
 
+## Claude apps gateway: la pasarela propia de Anthropic para Claude Code
+
+El nombre confunde: *Claude apps* suele querer decir «las apps de Claude» (web, escritorio y móvil), pero **Claude apps gateway** (pasarela de aplicaciones de Claude) no es una app ni sirve para crear apps. Es un **servicio que la empresa instala en su propia red**, entre el Claude Code de cada desarrollador y el proveedor del modelo.
+
+> **Imagínalo así.** La recepción de un edificio de oficinas. Los visitantes no tienen llave: muestran su identificación, reciben un pase que vence pronto y suben solo a los pisos permitidos. La llave maestra nunca sale de la recepción, y en el libro queda anotado quién subió y cuánto tiempo estuvo.
+
+**¿Para quién es?** Para organizaciones que deben o prefieren usar los modelos a través de su propio proveedor de nube (Amazon Bedrock, Claude Platform on AWS, Google Cloud o Microsoft Foundry), por ejemplo por exigencias sobre dónde residen los datos. Si no es tu caso, la propia documentación dice que **Claude Enterprise** puede convenir más. La pasarela resuelve cuatro cosas:
+
+- **Credenciales**: la clave de la nube vive solo en la pasarela. Cada desarrollador entra con la cuenta de la empresa por OpenID Connect (SAML y LDAP, otros dos sistemas de inicio de sesión, no sirven aquí) y recibe un pase temporal.
+- **Modelos y reglas por grupo**: los grupos del directorio deciden qué modelos se pueden usar y qué configuración administrada recibe cada equipo.
+- **Límites de gasto**: topes por día, semana o mes para una persona, un grupo o toda la organización. Quien pasa su tope recibe un error (el código 429) hasta que el período se reinicia o alguien lo sube.
+- **Medición y rutas**: envía el consumo a las herramientas de monitoreo de la empresa con OpenTelemetry y, si un proveedor falla, puede pasar a otro sin que nadie cambie nada en su computadora.
+
+*Diagrama: **El camino de un pedido por Claude apps gateway.** De arriba hacia abajo: ① Adrián, que ya entró con la cuenta de la empresa, hace un pedido desde Claude Code; ② la pasarela, dentro de la red de la empresa, revisa su pase temporal, que dice quién es y a qué grupo pertenece (esos datos se leen del directorio al iniciar sesión y cada vez que el pase se renueva); ③ revisa si el modelo está permitido y si queda presupuesto; ④ reenvía el pedido a la nube con la clave que solo ella guarda; ⑤ anota el consumo en el monitoreo de la empresa.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-diagrama-6))
+
+También tiene costos. Alguien debe instalarla y mantenerla: corre en un servidor **Linux**, necesita una base de datos **PostgreSQL** y una dirección privada con HTTPS. Viene dentro del mismo programa `claude`, y se arranca con `claude gateway --config gateway.yaml`. Además, en las sesiones que pasan por ella no funcionan la búsqueda web de Claude Code ni el control remoto, y no llega la configuración que se define en la consola de claude.ai: esa se entrega desde la pasarela. Los [requisitos y las limitaciones](https://code.claude.com/docs/en/claude-apps-gateway) están en la página oficial.
+
+| Pregunta | Claude Enterprise | Claude apps gateway | Otra pasarela (por ejemplo, LiteLLM) |
+|---|---|---|---|
+| ¿Quién la opera? | Anthropic | Tu empresa | Tu empresa |
+| ¿Por dónde va el modelo? | La cuenta de Claude | Tu nube, o la API de Anthropic | Lo que la pasarela soporte |
+| ¿Qué cubre? | Las apps de Claude y Claude Code | Claude Code y, si se habilita, Claude Desktop | Lo que se conecte a ella |
+| ¿Cuándo conviene? | Quieres todo Claude con poca infraestructura | Debes pasar por tu nube y quieres control por grupo | Ya tienes una y cumple |
+
+La empresa de Irene tiene Enterprise y no la necesita. En el laboratorio, Irene hace un ejercicio: ¿qué tope tendría Adrián si Desarrollo pasara por la pasarela?
+
+> **Laboratorio interactivo: ¿Qué tope de gasto se aplica?**
+>
+> Antes de mover nada, apuesta: si Adrián está en dos grupos con topes distintos, ¿vale el más alto o el más bajo? Después cambia los topes de la persona, de sus grupos y de la organización, y mueve lo que ya gastó. Mira cuál tope manda y si el siguiente pedido pasa. Los montos son sintéticos.
+>
+> Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-lab-2
+
 ## Analíticas, límites de gasto, centros de costo y OpenTelemetry
 
 Administrar también es mirar. Las **analíticas de uso** (*usage analytics*) de Team y Enterprise muestran la adopción, el costo por modelo y vistas separadas de Chat, Claude Code, Design, Cowork y encuestas. Se exportan a CSV (*Comma-Separated Values*, un archivo de texto que abre Excel) por usuario y modelo, con un día de retraso. En Team solo las ven los propietarios; en Enterprise, los propietarios y los administradores (sin la parte de gasto). Los datos también salen por una **API de analíticas** (solo Enterprise) con claves de lectura que crea únicamente el propietario principal. El **OpenTelemetry** de Cowork envía los eventos de actividad a las herramientas de seguridad y observabilidad de la empresa.
 
-La documentación oficial también lista **informes inteligentes** (*smart reports*), **etiquetas de proyecto** y **centros de costo** (para repartir el gasto por código), y un chat de analíticas para preguntarle a Claude por el uso. El curso no verificó el detalle de estas funciones: están en el índice oficial, y su plan y estado se confirman en la consola.
+Para repartir el gasto y entender el uso hay tres piezas más, todas de Enterprise y para organizaciones elegibles. Las **etiquetas de proyecto** (*project tags*), estables desde el 18 de diciembre de 2026, marcan proyectos, chats y sesiones con un código que la empresa ya usa, como un centro de costo, y muestran la mayor parte del gasto por etiqueta ([guía](https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags)). **Smart Reports MCP** (informes inteligentes, beta y apagado por defecto) deja que quien administra le pregunte a Claude, en un chat, cómo usa Claude la organización ([anuncio](https://claude.com/changelog/smart-reports-mcp)). Y la **API de administración** (*Admin API*) entrega desde el 21 de diciembre las inscripciones y los cursos terminados de Claude Academy ([documentación](https://platform.claude.com/docs/en/manage-claude/academy-enrollments)).
 
 Lo que sí está verificado es la **guía de consumo de Enterprise** (*consumption guide*): los límites de gasto se fijan por organización, por grupo y por persona, hay presupuestos agrupados por grupo, las **alertas** saltan al 75 % y al 90 %, el consumo **se reinicia el día 1 de cada mes a las 00:00 UTC** (hora universal coordinada, la misma en todo el mundo) y, si hay un límite individual, **prevalece sobre el del grupo**. Los límites del ejemplo (ilustrativos, del curso) son estos:
 
@@ -6352,7 +6459,7 @@ Abre la [guía de consumo de Enterprise](https://support.claude.com/en/articles/
 | Analíticas | Los propietarios | Propietarios y administradores, más la API de analíticas |
 | Escaneo de seguridad de skills, asignación por grupos | No | Sí |
 | Cowork en la nube | Activo por defecto | Apagado por defecto |
-| Duet | Incluido (sin controles de organización documentados) | Beta privada, por solicitud a ventas |
+| Duet | Incluido; un propietario lo enciende o apaga y decide a qué accede | Beta privada, por solicitud a ventas |
 
 Los precios de Team difieren entre la página de precios y los artículos de ayuda, y cambian: la página de precios en `claude.com/pricing` manda, y el capítulo [2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html) es el dueño de los planes y los límites.
 
@@ -6372,12 +6479,15 @@ Los precios de Team difieren entre la página de precios y los artículos de ayu
 - [Centro de seguridad](https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center): cómo se compara tu configuración con la recomendada.
 - [Claude para Intune](https://support.claude.com/en/articles/17203415-set-up-claude-for-intune): la app de iOS gestionada.
 - [Claude Code con Team o Enterprise](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan): qué incluye cada plan y cómo se administra.
+- [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway), su [configuración](https://code.claude.com/docs/en/claude-apps-gateway-config), sus [límites de gasto](https://code.claude.com/docs/en/claude-apps-gateway-spend-limits) y su [despliegue](https://code.claude.com/docs/en/claude-apps-gateway-deploy): la pasarela propia.
 - [Guía del administrador de Enterprise (despliegue, configuración y adopción)](https://claude.com/resources/tutorials/claude-enterprise-administrator-guide): el manual oficial de despliegue.
 
 La idea clave: **Se activa por grupos y con propósito: cada interruptor encendido es una capacidad y también un riesgo.**
 
 ### Pruébate
 
+- **¿Claude apps gateway sirve para crear o instalar apps?**
+  Respuesta: No. Es un servicio que la empresa instala en su red para que Claude Code llegue al modelo por su propia nube, con inicio de sesión de la empresa, modelos por grupo y límites de gasto.
 - **¿Cuál es el único rol que puede pedir la exportación de los datos de la organización?**
   Respuesta: El propietario principal (*Primary Owner*): hay uno por organización.
 - **Irene verifica el dominio de la empresa. ¿Esto obliga ya a todos a usar el inicio de sesión único?**
@@ -6387,7 +6497,7 @@ La idea clave: **Se activa por grupos y con propósito: cada interruptor encendi
 - **¿Cuál es el techo mensual del grupo Desarrollo y qué significa?**
   Respuesta: US$5.000 (25 personas por US$200). Es lo máximo que podría gastar en uso a tarifa de API si todas llegaran a su límite, no lo que se espera que gasten.
 - **¿Qué dos cosas no pudo confirmar el curso sobre la administración de Duet y del acceso completo de las apps de escritorio?**
-  Respuesta: Que Duet no tiene un artículo oficial de administración (en Enterprise es beta privada), y que no se encontró una política con el nombre exacto «acceso completo»; se confirma en la propia consola.
+  Respuesta: Qué controles tiene Duet en Enterprise, donde es beta privada (los de Team sí están documentados), y que no se encontró una política con el nombre exacto «acceso completo»; se confirma en la propia consola.
 
 ### Para investigar
 
@@ -6421,7 +6531,7 @@ La idea clave: **Se activa por grupos y con propósito: cada interruptor encendi
 
 **Irene Castaño**, de seguridad y gobierno en la empresa de servicios ficticia, prepara una página de una hoja que se va a enviar a las 800 personas con Claude: «Antes de pegar un dato, pregúntate en qué cuenta estás». Detrás de esa frase hay decisiones de contrato, de configuración y de política que este capítulo desarma. No necesitas saber de seguridad informática para seguirlo; si quieres la teoría de fondo, está en los cursos hermanos «Protección de datos» y «Seguridad informática».
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto y de las políticas se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana y las políticas se actualizan (por ejemplo, la política de uso cambió el 8 de diciembre de 2026). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de seguridad y cumplimiento. Este capítulo explica, no da asesoría legal: las decisiones de cumplimiento se toman con quien corresponda en tu empresa.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto y de las políticas se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana y las políticas se actualizan (por ejemplo, la política de uso cambió el 8 de diciembre de 2026). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de seguridad y cumplimiento. Este capítulo explica, no da asesoría legal: las decisiones de cumplimiento se toman con quien corresponda en tu empresa.
 
 ## Términos de consumidor y términos comerciales: por qué tu cuenta personal y la de la empresa no son lo mismo
 
@@ -6463,11 +6573,15 @@ La **retención** (*retention*) es cuánto tiempo se guardan los datos en los si
 
 - **Retención estándar.** Hay una política de retención para los clientes comerciales, que la documentación explica en un artículo propio de privacidad. En Enterprise, la retención por defecto es **indefinida** (hasta que se borre).
 - **Retención personalizada** (*custom data retention*, solo Enterprise). Se fija un mínimo de **30 días**, con períodos separados para los chats, los proyectos y los artefactos, o uno solo. **Acortar el período borra los datos de forma permanente.** No cubre Claude Design independiente, Claude Tag, Managed Agents ni las rutinas de Claude Code.
-- **Retención cero** (*ZDR*, *Zero Data Retention*). Es un acuerdo por contrato. Deja fuera algunas funciones: la experiencia unificada de chat y Cowork, el enrutador de modelos y Claude Meetings no están disponibles con ella, y los modelos Fable 5.x requieren una retención de 30 días, de modo que no entran en la retención cero clásica. Managed Agents tampoco es elegible.
+- **Retención cero** (*ZDR*, *Zero Data Retention*). Es un acuerdo por contrato. Deja fuera algunas funciones: la experiencia unificada de chat y Cowork, el enrutador de modelos y Claude Meetings no están disponibles con ella. Algunos modelos piden guardar los datos 30 días: Fable 5.x (con la retención cero clásica solo si Anthropic lo autoriza) y Opus 5.6 (salvo que la organización califique, apartado siguiente). Managed Agents no es elegible.
 - **Claves propias** (*CMEK*, *Customer-Managed Encryption Keys*, claves de cifrado gestionadas por el cliente). La empresa guarda la llave que cifra sus chats, proyectos y archivos, en el servicio de claves de Amazon Web Services (AWS, *KMS*), de Google Cloud o de Azure (*Key Vault*). Es para clientes Enterprise elegibles.
 - **Inferencia solo en Estados Unidos** (*US-only inference*). El modelo procesa los pedidos solo en Estados Unidos. Cuesta 1,1 veces la tarifa de la API en los modelos Opus 4.6 y Sonnet 4.6 y posteriores, y **no** cubre dónde se almacenan los datos (son cosas distintas: procesar y guardar).
 
 Hay una lección de ingeniería escondida: estos controles **se estorban entre sí**. Quien elige retención cero pierde la experiencia unificada y Meetings; quien elige claves propias pierde el enrutador y también Meetings, según la documentación de cada función. Cada interruptor de seguridad que se enciende puede apagar una funcionalidad, y Irene lo anota antes de prometerle a nadie una combinación.
+
+**Opus 5.6 y la retención.** Desde su lanzamiento, el 21 de diciembre de 2026, los clientes que contratan la Claude Platform por su cuenta usan Opus 5.6 con datos guardados **30 días** por Anthropic o por su proveedor de nube; después se borran, salvo en casos limitados. Los clientes empresariales que califiquen pueden usarlo con retención cero, en la Claude Platform o en las nubes; quien no tiene un equipo de cuentas puede pedirlo en el [portal de verificación](https://portal.anthropic.com/programs/efs-application), y no todas las solicitudes se aprueban. Si la configuración no cumple, la API responde con un error. Para los planes Free, Pro, Max y Ultra, también en Claude Code, **no cambia nada** ([requisitos por modelo](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention#model-specific-data-retention-requirements)).
+
+**Enterprise Frontier Safeguards** (*EFS*, salvaguardas empresariales para los modelos de frontera, **beta**) es la forma de tener retención cero con los modelos más capaces. Anthropic no conserva los pedidos ni las respuestas: unos datos de seguridad sellados (cifrados) se escriben en un *bucket* (un contenedor de almacenamiento) de la nube del propio cliente, y cuando el monitoreo automático señala un posible abuso, **lo revisa el equipo del cliente**, no personal de Anthropic. Anthropic no cobra por EFS, pero el almacenamiento sí se paga a la nube. Hay que calificar, se aplica a un espacio de trabajo entero, no sirve para datos de salud protegidos y no cubre lo que otras funciones guardan por su cuenta (archivos subidos, resultados de lotes, contenedores de código, sesiones de Managed Agents). Desde el 17 de diciembre de 2026, las empresas aprobadas que venden productos sobre Claude también pueden ofrecerlo a sus clientes elegibles (beta), en la Claude Platform, en AWS y en Google Cloud; en Microsoft Foundry llegará después ([EFS](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview)).
 
 *Diagrama: **Las capas de control de Enterprise.** Cinco capas concéntricas, de afuera hacia adentro: la lista de IP (direcciones de red) permitidas (quién entra a Claude), el inicio de sesión único y los registros de auditoría (quién hizo qué), la retención (cuánto se guarda: indefinida, personalizada o cero), las claves propias de cifrado (quién tiene la llave) y la inferencia solo en Estados Unidos (dónde se procesa). Una nota indica que cada capa que se enciende puede apagar funciones, como Meetings o el enrutador de modelos.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html#30-diagrama-3))
 
@@ -6515,7 +6629,7 @@ También existe la colección de **Salvaguardas** (*Safeguards*) del centro de a
 | Términos | De consumidor | Comerciales | Comerciales | Comerciales |
 | ¿Se entrena con tus datos? | Solo si activas el ajuste, si se marca para revisión de seguridad o si estás en un programa de prueba | No, por defecto | No, por defecto | No, por defecto |
 | ¿Chats incógnito? | Sí; no se usan para mejorar el modelo | No documentado | No documentado | No aplica |
-| Retención | La del consumidor (confirma las cifras en el centro de privacidad) | Estándar de la organización | Indefinida por defecto; personalizable desde 30 días; retención cero por contrato | Estándar comercial; retención cero por contrato |
+| Retención | La del consumidor (confirma las cifras en el centro de privacidad) | Estándar de la organización | Indefinida por defecto; personalizable desde 30 días; retención cero por contrato | Estándar comercial; retención cero por contrato o EFS (beta); Opus 5.6 pide 30 días salvo que califiques |
 | Quién ve el contenido | Tú | Tú; el propietario principal puede pedir la exportación de datos de la organización | Tú; la organización mediante la API de cumplimiento; auditoría por identificadores | Tu propia aplicación |
 | Auditoría y cumplimiento | No | No | Registros de auditoría, API de cumplimiento, IP permitidas | La API de administración y de cumplimiento (Enterprise y Platform) |
 | Certificaciones | No cubren estas cuentas | Sí (comercial) | Sí (comercial) | Sí (comercial) |
@@ -6527,7 +6641,7 @@ También existe la colección de **Salvaguardas** (*Safeguards*) del centro de a
 
 > **Laboratorio interactivo: ¿Adónde va lo que escribo?**
 >
-> Elige el plan, el tipo de conversación y, donde corresponda, el ajuste o el acuerdo de retención, y mira cuatro respuestas: si se guarda y por cuánto tiempo, quién puede verla, si puede usarse para entrenar y cuál es la regla de la empresa ficticia para pegar un dato de un cliente. Solo se muestran las opciones que existen en el plan elegido. Los datos son los de la documentación oficial del 16-12-2026 y no incluyen cifras de retención del consumidor, que no se pudieron confirmar.
+> Elige el plan, el tipo de conversación y, donde corresponda, el ajuste o el acuerdo de retención, y mira cuatro respuestas: si se guarda y por cuánto tiempo, quién puede verla, si puede usarse para entrenar y cuál es la regla de la empresa ficticia para pegar un dato de un cliente. Solo se muestran las opciones que existen en el plan elegido. Los datos son los de la documentación oficial del 21-12-2026 y no incluyen cifras de retención del consumidor, que no se pudieron confirmar.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html#30-lab-1
 
@@ -6539,6 +6653,7 @@ También existe la colección de **Salvaguardas** (*Safeguards*) del centro de a
 - [Centro de privacidad: clientes comerciales](https://privacy.claude.com/en/collections/10663361-commercial-customers): 30 artículos sobre Team, Enterprise y la API.
 - [Cuánto tiempo se guardan los datos de una organización](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data): la política de retención comercial.
 - [Retención personalizada en Enterprise](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans): períodos, qué cubre y qué no.
+- [Enterprise Frontier Safeguards](https://platform.claude.com/docs/en/manage-claude/enterprise-frontier-safeguards/overview): retención cero con los modelos más capaces, en beta.
 - [Claves de cifrado gestionadas por el cliente](https://support.claude.com/en/articles/15505325-what-are-customer-managed-encryption-keys-cmek): CMEK en AWS, Google Cloud y Azure.
 - [Registros de auditoría](https://support.claude.com/en/articles/9970975-access-audit-logs): qué se registra y cómo se exporta.
 - [API de cumplimiento](https://support.claude.com/en/articles/13015708-access-the-compliance-api): eventos, chats y archivos.
@@ -6594,7 +6709,7 @@ La idea clave: **Antes de pegar un dato en Claude se pregunta en qué cuenta est
 
 El primer lunes de cada mes, **Irene Castaño** reúne durante quince minutos a quienes en la empresa de servicios ficticia más usan Claude. **Celia Bastidas** trae lo que leyó en el centro de ayuda; **Óscar Lizarazo**, lo que vio en el registro de cambios sobre Claude para Excel; **Germán Toledo**, la página de estado, porque una mañana la aplicación no respondía en plena visita; y **Adrián Cuéllar**, las notas de versión de la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude). La regla es una sola: lo que alguien dice que «Claude hace» se anota con la fuente y la fecha, y se descarta si la fuente no es oficial. Este capítulo es la lista de esas fuentes y el método para usarlas.
 
-Una advertencia que en este capítulo es el tema: todo lo que dice el curso sobre el producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y cuando leas esto algo ya habrá cambiado. La [documentación vigente y el registro de cambios](https://claude.com/changelog) mandan sobre cualquier texto, incluido este.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que en este capítulo es el tema: todo lo que dice el curso sobre el producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y cuando leas esto algo ya habrá cambiado. La [documentación vigente y el registro de cambios](https://claude.com/changelog) mandan sobre cualquier texto, incluido este.
 
 ## Un producto que cambia cada semana: cómo no quedarse con información vieja
 
@@ -6602,9 +6717,9 @@ Un mapa de papel de una ciudad en obras sirve para el primer día. A la semana y
 
 > **Imagínalo así.** El mapa de papel y el navegador con tránsito en vivo. Un video, una publicación o un capítulo de curso (este incluido) son el mapa de papel: útiles para entender el barrio, pero con fecha. La documentación oficial y el registro de cambios son el tránsito en vivo: dicen qué está cerrado hoy.
 
-El mes de este curso lo muestra. Entre el 8 y el 16 de diciembre de 2026, solo en las páginas oficiales que se revisaron para este curso, ocurrió esto: la política de uso de Anthropic se actualizó (8 de diciembre); Duet salió de la vista previa de investigación (10 de diciembre) y el asistente de Claude dentro de los cursos de Academy se activó por defecto (10 de diciembre); Dispatch se retiró (11 de diciembre); el sitio independiente de Claude Design cerró y su función pasó a Claude (14 de diciembre); y el 16 de diciembre, los túneles **MCP** (*Model Context Protocol*) pasaron a estar disponibles en Enterprise, la telemetría OpenTelemetry de la API salió de beta y llegó una versión beta pública del **SDK** (*Software Development Kit*, kit de desarrollo) de Rust. Cada uno invalida una frase que alguien habrá aprendido en un video de la semana anterior.
+El mes de este curso lo muestra. Entre el 8 y el 21 de diciembre de 2026, solo en las páginas oficiales que se revisaron para este curso, ocurrió esto: la política de uso de Anthropic se actualizó (8 de diciembre); Duet salió de la vista previa de investigación (10 de diciembre) y el asistente de Claude dentro de los cursos de Academy se activó por defecto (10 de diciembre); Dispatch se retiró (11 de diciembre); el sitio independiente de Claude Design cerró y su función pasó a Claude (14 de diciembre); y el 16 de diciembre, los túneles **MCP** (*Model Context Protocol*) pasaron a estar disponibles en Enterprise, la telemetría OpenTelemetry de la API salió de beta y llegó una versión beta pública del **SDK** (*Software Development Kit*, kit de desarrollo) de Rust; el 17, Claude Sheets, Whiteboards y Motion pasaron a estar disponibles en general; el 18, también la transferencia de archivos con conectores y las skills que entregan los servidores MCP; y el 21 llegaron los modelos Claude Opus 5.6 y Sonnet 5.6. Cada uno invalida una frase que alguien habrá aprendido en un video de la semana anterior.
 
-*Diagrama: **Diciembre de 2026 en una línea de tiempo.** Una línea del 7 al 17 de diciembre con seis marcas: el 8, la política de uso; el 10, Duet fuera de la vista previa y el asistente de Academy activo por defecto; el 11, Dispatch retirado; el 14, el sitio aparte de Claude Design cerrado; el 16, túneles MCP en Enterprise, OpenTelemetry de la API fuera de beta y SDK de Rust en beta pública; y el 17, hoy, con la pregunta «¿qué habrá cambiado ya?».* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/31-aprender-y-seguir-los-cambios.html#31-diagrama-1))
+*Diagrama: **Diciembre de 2026 en una línea de tiempo.** Una línea que va del 8 al 21 de diciembre y termina en el día en que lees esto, con nueve marcas: el 8, la política de uso; el 10, Duet fuera de la vista previa y el asistente de Academy activo por defecto; el 11, Dispatch retirado; el 14, el sitio aparte de Claude Design cerrado; el 16, túneles MCP en Enterprise, OpenTelemetry de la API fuera de beta y SDK de Rust en beta pública; el 17, Sheets, Whiteboards y Motion estables; el 18, archivos por conectores y skills de servidores MCP estables; el 21, Opus 5.6 y Sonnet 5.6; y hoy, con la pregunta «¿qué habrá cambiado ya?».* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/31-aprender-y-seguir-los-cambios.html#31-diagrama-1))
 
 Por eso el método de la revisión mensual de Irene tiene tres hábitos: toda afirmación sobre el producto se anota con su **fuente y su fecha**; se prefiere la **fuente oficial más cercana a la función** (la página de la función antes que un resumen); y se asume que lo que no se revisó en el último mes **puede haber cambiado**. En una fuente de terceros, incluso bien intencionada, esa fecha casi nunca se ve: durante la preparación de este curso, un sitio de terceros todavía decía que Duet estaba en vista previa con lista de espera, cuando la documentación oficial dice que salió de ella el 10 de diciembre.
 
@@ -6619,7 +6734,7 @@ Por eso el método de la revisión mensual de Irene tiene tres hábitos: toda af
 
 La página no menciona certificados; sí hay insignias (*badges*) en los informes de los administradores. El curso hermano «IA generativa» (`/ia-generativa/`) explica cómo funciona un modelo de lenguaje; Academy enseña a usar los productos de Anthropic. Se complementan, no se repiten.
 
-**Claude in Academy** es un asistente dentro de los cursos que responde dudas sobre el contenido que estás viendo. Para las organizaciones de Team y Enterprise está activo por defecto desde el 10 de diciembre de 2026, salvo con claves propias de cifrado (*CMEK*, *Customer-Managed Encryption Keys*) o con la ley estadounidense de privacidad escolar (*FERPA*, *Family Educational Rights and Privacy Act*) para escuelas K-12, y queda bloqueado con HIPAA (la ley estadounidense de privacidad de datos de salud). La organización puede gestionarlo con una política (capítulo 29).
+**Claude in Academy** es un asistente dentro de los cursos que responde dudas sobre el contenido que estás viendo. Para las organizaciones de Team y Enterprise está activo por defecto desde el 10 de diciembre de 2026, salvo con claves propias de cifrado (*CMEK*, *Customer-Managed Encryption Keys*) o con la ley estadounidense de privacidad escolar (*FERPA*, *Family Educational Rights and Privacy Act*) para escuelas K-12, y queda bloqueado con HIPAA (la ley estadounidense de privacidad de datos de salud). La organización puede gestionarlo con una política (capítulo 29). Desde el 21 de diciembre de 2026, además, las organizaciones Enterprise que cumplan las condiciones pueden leer con la **Admin API** (la API de administración) quién tomó y quién completó los cursos (fuente: [inscripciones de Academy](https://platform.claude.com/docs/en/manage-claude/academy-enrollments)).
 
 ## El centro de ayuda y las cuatro documentaciones: cuál abrir para qué
 
@@ -6691,7 +6806,7 @@ Cada capítulo de este curso trae al final una lista de **documentación oficial
 
 1. **Identifica la afirmación** («Duet está en vista previa», «Pro cuesta US$20 al mes»).
 2. **Elige la fuente que corresponde** a lo que afirmas: el precio, en la página de precios; el estado de una función, en el registro de cambios o en su artículo; un modelo, en la documentación de la plataforma; que el servicio funcione, en la página de estado.
-3. **Lee la fecha de la fuente** y compárala con la del curso (16 de diciembre de 2026).
+3. **Lee la fecha de la fuente** y compárala con la del curso (21 de diciembre de 2026).
 4. **Busca el nombre de la función en el registro de cambios**: si hubo una entrada después de esa fecha, esa entrada manda.
 5. **Si sigue la duda, pruébalo** en tu propia cuenta con datos de ejemplo, y anota el plan que tienes: una función puede existir y no estar en tu plan.
 
@@ -6699,7 +6814,7 @@ Cada capítulo de este curso trae al final una lista de **documentación oficial
 
 > **Laboratorio interactivo: Detective de novedades**
 >
-> Hay cinco afirmaciones sobre Claude, algunas ya no vigentes. Para cada una, elige en qué fuente oficial la comprobarías y si sigue vigente, y pulsa «Comprobar». El laboratorio dice si elegiste la fuente adecuada, qué decía la fuente el 16-12-2026 y por qué las demás fuentes no responden esa pregunta. Al final cuenta tus aciertos.
+> Hay seis afirmaciones sobre Claude, algunas ya no vigentes. Para cada una, elige en qué fuente oficial la comprobarías y si sigue vigente, y pulsa «Comprobar». El laboratorio dice si elegiste la fuente adecuada, qué decía la fuente el 21-12-2026 y por qué las demás fuentes no responden esa pregunta. Al final cuenta tus aciertos.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/31-aprender-y-seguir-los-cambios.html#31-lab-1
 
@@ -6765,13 +6880,13 @@ La idea clave: **Ante la duda, la fuente es la documentación oficial con fecha,
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html.
 
-Quien llega al final de este curso tiene un problema agradable: hay más de sesenta funcionalidades y casi todas parecen servir para casi todo. Este capítulo no explica nada nuevo; las ordena. Cada funcionalidad ya tuvo su capítulo, y aquí se compara con las demás por lo que más importa al elegir: qué hace, en qué plan está, en qué estado está y dónde se lee su documentación. Los datos salen de la documentación oficial de Anthropic, leída el 16 de diciembre de 2026.
+Quien llega al final de este curso tiene un problema agradable: hay más de sesenta funcionalidades y casi todas parecen servir para casi todo. Este capítulo no explica nada nuevo; las ordena. Cada funcionalidad ya tuvo su capítulo, y aquí se compara con las demás por lo que más importa al elegir: qué hace, en qué plan está, en qué estado está y dónde se lee su documentación. Los datos salen de la documentación oficial de Anthropic y reflejan el estado al 21 de diciembre de 2026.
 
-Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Las reglas del árbol de decisión y los casos son una explicación del curso, no una recomendación oficial de Anthropic.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Las reglas del árbol de decisión y los casos son una explicación del curso, no una recomendación oficial de Anthropic.
 
 ## El mapa completo: cada funcionalidad del curso en una sola tabla con su plan, su estado y su documentación
 
-El orden de la tabla sigue cinco verbos, más una fila de base y otra de gobierno: **guardar** contexto, **crear**, **conectar**, **delegar** y **construir**. «Estado» usa las etiquetas que Anthropic pone: *estable* (disponible en general, sin etiqueta de beta en su documentación; «estable, con cautela» quiere decir que las páginas oficiales no coinciden entre sí), *beta* (funciona pero puede cambiar), *vista previa* (*research preview*, más experimental) y *retirado*. La columna «Planes» resume lo que dicen las páginas oficiales; el detalle de cada plan está en el [capítulo 2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html). Siglas que aparecen en la tabla: **API** (*application programming interface*, la puerta para que un programa use a Claude), **SDK** (*software development kit*, un kit para programar con ella), **MCP** (*Model Context Protocol*, el protocolo de los conectores), **IDE** (*integrated development environment*, el editor donde se programa), **PR** (*pull request*, una propuesta de cambio de código) y **TI** (tecnologías de la información). Y los nombres de funciones que quizá no conozcas todavía: **Whiteboards** (pizarras compartidas donde Claude arma esquemas con formas y flechas), **Meetings** (Claude entra a una reunión de Google Meet y toma notas), **Remote Control** (*control remoto*: dirigir desde otro aparato una sesión de Claude Code que corre en tu computadora), **Code Review** (revisión automática de cada propuesta de cambio de código), **PR Steward** (*mayordomo de propuestas*: empuja arreglos cuando una propuesta falla sus pruebas o tiene conflictos), **GitHub Actions** (el sistema de automatización de GitHub, que lanza a Claude Code cuando ocurre algo en el repositorio), **CLAUDE.md** (el archivo de instrucciones que Claude Code lee al empezar), **caché de prompts** (*prompt caching*: pagar menos por la parte repetida de un pedido) y **Agent Skills** (las skills del capítulo 14, usadas desde la API). Que una función esté «estable» en la documentación no significa que tu organización la haya activado: en Team y Enterprise, el propietario decide.
+El orden de la tabla sigue cinco verbos, más una fila de base y otra de gobierno: **guardar** contexto, **crear**, **conectar**, **delegar** y **construir**. «Estado» usa las etiquetas que Anthropic pone: *estable* (disponible en general, sin etiqueta de beta en su documentación; «estable, con cautela» quiere decir que las páginas oficiales no coinciden entre sí), *beta* (funciona pero puede cambiar), *vista previa* (*research preview*, más experimental) y *retirado*. La columna «Planes» resume lo que dicen las páginas oficiales; el detalle de cada plan está en el [capítulo 2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html). Siglas que aparecen en la tabla: **API** (*application programming interface*, la puerta para que un programa use a Claude), **SDK** (*software development kit*, un kit para programar con ella), **MCP** (*Model Context Protocol*, el protocolo de los conectores), **IDE** (*integrated development environment*, el editor donde se programa), **PR** (*pull request*, una propuesta de cambio de código) y **TI** (tecnologías de la información). Y los nombres de funciones que quizá no conozcas todavía: **Whiteboards** (pizarras compartidas donde Claude arma esquemas con formas y flechas), **Meetings** (Claude entra a una reunión de Google Meet y toma notas), **Remote Control** (*control remoto*: dirigir desde otro aparato una sesión de Claude Code que corre en tu computadora), **Code Review** (revisión automática de cada propuesta de cambio de código), **3D Builds** (*construcciones en 3D*: Claude diseña un objeto físico como un modelo que puedes probar y exportar para imprimirlo), **Claude apps gateway** (*puerta de enlace*: un servicio que tu organización aloja entre Claude Code y su nube), **PR Steward** (*mayordomo de propuestas*: empuja arreglos cuando una propuesta falla sus pruebas o tiene conflictos), **GitHub Actions** (el sistema de automatización de GitHub, que lanza a Claude Code cuando ocurre algo en el repositorio), **CLAUDE.md** (el archivo de instrucciones que Claude Code lee al empezar), **caché de prompts** (*prompt caching*: pagar menos por la parte repetida de un pedido) y **Agent Skills** (las skills del capítulo 14, usadas desde la API). Que una función esté «estable» en la documentación no significa que tu organización la haya activado: en Team y Enterprise, el propietario decide.
 
 | Tipo | Funcionalidad | Planes | Estado | Documentación |
 |---|---|---|---|---|
@@ -6792,12 +6907,13 @@ El orden de la tabla sigue cinco verbos, más una fila de base y otra de gobiern
 | Crear | [Modo voz](https://aaramirez.github.io/funcionalidades-de-claude/12-voz-movil-y-escritorio.html) | Todos | estable | [oficial](https://support.claude.com/en/articles/11101966-use-voice-mode) |
 | Crear | [Artefactos](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html) | Todos | estable | [oficial](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) |
 | Crear | [Claude Docs](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Todos | estable (con cautela) | [oficial](https://support.claude.com/en/articles/16923645-get-started-with-claude-docs) |
-| Crear | [Claude Sheets](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Pro/Max/Ultra, Team, Enterprise | beta | [oficial](https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets) |
+| Crear | [Claude Sheets](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Todos, incluido Free (en la mayoría de las Enterprise, activada por defecto desde el 6-ene-2027) | estable | [oficial](https://support.claude.com/en/articles/18324300-get-started-with-claude-sheets) |
 | Crear | [Claude Slides](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Todos | estable (con cautela) | [oficial](https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them) |
-| Crear | [Claude Whiteboards](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Pro/Max/Ultra, Team, Enterprise (en Enterprise, activada por defecto desde el 6-ene-2027) | beta | [oficial](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards) |
+| Crear | [Claude Whiteboards](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) | Todos (en Free no se comparten; en la mayoría de las Enterprise, activada por defecto desde el 6-ene-2027) | estable | [oficial](https://support.claude.com/en/articles/18324319-get-started-with-claude-whiteboards) |
 | Crear | [Claude Design](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) | Todos | estable (con cautela) | [oficial](https://support.claude.com/en/articles/14604416-get-started-with-claude-design) |
-| Crear | [Claude Motion](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) | Team, Enterprise | beta | [oficial](https://support.claude.com/en/articles/17454997) |
+| Crear | [Claude Motion](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) | Team, Enterprise | estable | [oficial](https://support.claude.com/en/articles/17454997) |
 | Crear | [Claude Data](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) | Pro/Max/Ultra, Team, Enterprise | estable | [oficial](https://support.claude.com/en/articles/17454700-get-started-with-claude-data) |
+| Crear | [Claude 3D Builds](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) | Pro, Max, Ultra | beta | [oficial](https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds) |
 | Conectar | [Conectores (directorio)](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) | Todos | estable | [oficial](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) |
 | Conectar | [Conectores personalizados (MCP remoto por URL)](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) | Todos | estable | [oficial](https://claude.com/docs/connectors/custom/add-unlisted) |
 | Conectar | [Extensiones de escritorio y servidores MCP locales](https://aaramirez.github.io/funcionalidades-de-claude/13-conectores.html) | Todos | estable | [oficial](https://support.claude.com/en/articles/10949351-getting-started-with-local-mcp-servers-on-claude-desktop) |
@@ -6831,7 +6947,7 @@ El orden de la tabla sigue cinco verbos, más una fila de base y otra de gobiern
 | Construir | [Modelos y precios de la API](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) | API | estable | [oficial](https://platform.claude.com/docs/en/about-claude/pricing) |
 | Construir | [API de lotes (Batch) y caché de prompts](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) | API | estable | [oficial](https://platform.claude.com/docs/en/build-with-claude/batch-processing) |
 | Construir | [Uso de herramientas (tool use)](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html) | API | estable | [oficial](https://platform.claude.com/docs/en/agents-and-tools/tool-use/overview) |
-| Construir | [Conector MCP de la API](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html) | API | estable | [oficial](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) |
+| Construir | [Conector MCP de la API](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html) | API | beta | [oficial](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) |
 | Construir | [Agent Skills en la API](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html) | API | estable | [oficial](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | Construir | [Claude Agent SDK](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html) | API | estable | [oficial](https://code.claude.com/docs/en/agent-sdk/overview) |
 | Construir | [Claude Managed Agents](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html) | API | beta | [oficial](https://platform.claude.com/docs/en/managed-agents/overview) |
@@ -6840,6 +6956,7 @@ El orden de la tabla sigue cinco verbos, más una fila de base y otra de gobiern
 | Gobernar | [Consola de administración (Team y Enterprise)](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) | Team, Enterprise | estable | [oficial](https://support.claude.com/en/articles/18926031-find-your-way-around-organization-settings) |
 | Gobernar | [Grupos y límites de gasto (Enterprise)](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) | Enterprise | estable | [oficial](https://support.claude.com/en/articles/13799932-manage-groups-and-group-spend-limits-on-enterprise-plans) |
 | Gobernar | [Retención de datos y exportación de la organización](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html) | Enterprise (retención personalizada); exportación en Team y Enterprise | estable | [oficial](https://support.claude.com/en/articles/10440198-configure-custom-data-retention-controls-for-enterprise-plans) |
+| Gobernar | [Claude apps gateway](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) | Organizaciones que usan Claude Code por una nube | estable | [oficial](https://code.claude.com/docs/en/claude-apps-gateway) |
 
 **Sobre «estable (con cautela)».** Docs, Slides y Design aparecen así porque las páginas oficiales no coinciden: el artículo de Docs todavía dice «beta», y Slides y Design figuran como beta en una nota de noviembre y como disponibles en general en una de diciembre. El curso las trata como estables y en todos los planes, pero conviene mirar la etiqueta vigente antes de depender de ellas. Claude Data, en cambio, es de Pro hacia arriba. **Uso de la computadora** y **Duet** cambian de estado según el plan: por eso su fila tiene dos etiquetas.
 
@@ -6879,14 +6996,15 @@ Crear se distingue por **qué le queda en las manos a quien lo pidió**.
 | Archivo (Excel, Word, PowerPoint, PDF) | Un archivo que descargas | Tú, en tu programa | Estable | El informe semanal de Celia |
 | Artefacto | Una mini-aplicación o documento junto al chat | Tú y quien lo comparta | Estable | Un tablero de reclamos |
 | Claude Docs | Un documento vivo con pestañas | El equipo, con Claude | Estable (con cautela) | Un procedimiento compartido |
-| Claude Sheets | Una hoja de cálculo nativa | El equipo | Beta | Cuentas simples en equipo |
+| Claude Sheets | Una hoja de cálculo nativa | El equipo | Estable | Cuentas simples en equipo |
 | Claude Slides | Una presentación editable | Tú | Estable (con cautela) | La reunión de cierre |
-| Claude Whiteboards | Una pizarra compartida | El equipo | Beta | Un flujo dibujado en equipo |
+| Claude Whiteboards | Una pizarra compartida | El equipo | Estable | Un flujo dibujado en equipo |
 | Claude Design | Prototipos y una página | Tú | Estable (con cautela) | Un prototipo de pantalla |
-| Claude Motion | Una animación corta exportable | El equipo | Beta | Un explicador de dos minutos |
-| Claude Data | Tableros y preguntas sobre datos | El equipo de datos | Estable (parte beta) | Las cifras de Finanzas |
+| Claude Motion | Una animación corta exportable | El equipo | Estable | Un explicador de dos minutos |
+| Claude Data | Tableros y preguntas sobre datos | El equipo de datos | Estable | Las cifras de Finanzas |
+| Claude 3D Builds | Un modelo 3D de un objeto, con piezas y pasos | Tú | Beta | Un soporte a medida para un equipo |
 
-Para elegir: si solo necesitas **una respuesta**, queda en el chat; si necesitas **un archivo** para mandarlo o imprimirlo, pide un archivo; si necesitas **algo que se use** (que se pueda tocar, filtrar o compartir), un artefacto; y si necesitas **que el equipo lo escriba junto**, Docs, Sheets o Whiteboards. Los capítulos [8](https://aaramirez.github.io/funcionalidades-de-claude/08-archivos-y-datos.html), [9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html), [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) (Docs, Sheets, Slides y Whiteboards) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) (Design, Motion y Data) lo explican.
+Para elegir: si solo necesitas **una respuesta**, queda en el chat; si necesitas **un archivo** para mandarlo o imprimirlo, pide un archivo; si necesitas **algo que se use** (que se pueda tocar, filtrar o compartir), un artefacto; y si necesitas **que el equipo lo escriba junto**, Docs, Sheets o Whiteboards. Los capítulos [8](https://aaramirez.github.io/funcionalidades-de-claude/08-archivos-y-datos.html), [9](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html), [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) (Docs, Sheets, Slides y Whiteboards) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) (Design, Motion, Data y 3D Builds) lo explican.
 
 ## Conectar: conector, extensión, complemento de Office, Google, Chrome, navegador y uso de la computadora
 
@@ -6941,17 +7059,17 @@ La decisión de fondo es si necesitas **una persona usando Claude** (las apps y 
 
 > **Laboratorio interactivo: El árbol de decisión**
 >
-> Responde cuatro preguntas: qué quieres lograr, dónde están los datos (incluida la opción «en Slack»), para quién es y qué plan tienes. Con «que se adelante y me avise» sale Duet, y Claude Tag solo si la pregunta viene de un canal de Slack. El laboratorio busca la primera regla que coincide y muestra la funcionalidad recomendada, la alternativa, el estado de cada una, el enlace al capítulo y a la documentación oficial. Si la recomendada no está en tu plan, el resultado pasa a la alternativa y te avisa. Las reglas son una explicación del curso y los planes y estados son del 16-12-2026.
+> Responde cuatro preguntas: qué quieres lograr, dónde están los datos (incluida la opción «en Slack»), para quién es y qué plan tienes. Con «que se adelante y me avise» sale Duet, y Claude Tag solo si la pregunta viene de un canal de Slack. El laboratorio busca la primera regla que coincide y muestra la funcionalidad recomendada, la alternativa, el estado de cada una, el enlace al capítulo y a la documentación oficial. Si la recomendada no está en tu plan, el resultado pasa a la alternativa y te avisa. Las reglas son una explicación del curso y los planes y estados son del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-lab-1
 
 > **Laboratorio interactivo: La tabla completa filtrable**
 >
-> Filtra las funcionalidades por plan, superficie, estado, tipo o grupo de la empresa ficticia, y mira cuántas quedan. Con el filtro de grupo solo aparece lo que Irene decidió: lo que no se menciona en el ejemplo figura como «no definido», no como prohibido. Prueba, por ejemplo, el grupo «Técnicos» y compara con «Desarrollo»: la lectura te recuerda que Germán está en el piloto de Duet y en Técnicos, y que por eso tiene Duet aunque Técnicos no tenga Cowork. Los datos son del 16-12-2026.
+> Filtra las funcionalidades por plan, superficie, estado, tipo o grupo de la empresa ficticia, y mira cuántas quedan. Con el filtro de grupo solo aparece lo que Irene decidió: lo que no se menciona en el ejemplo figura como «no definido», no como prohibido. Prueba, por ejemplo, el grupo «Técnicos» y compara con «Desarrollo»: la lectura te recuerda que Germán está en el piloto de Duet y en Técnicos, y que por eso tiene Duet aunque Técnicos no tenga Cowork. Los datos son del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-lab-2
 
-*Diagrama: **Las cuatro etiquetas.** Cuatro columnas: estable (disponible en general, por ejemplo la memoria o los artefactos), beta (puede cambiar, por ejemplo Sheets, Whiteboards, Motion y el navegador en la nube), vista previa (más experimental, por ejemplo la vista de agentes de Claude Code) y retirado (por ejemplo Dispatch, desde el 11 de diciembre de 2026). Debajo de cada una, qué conviene hacer: usarla, probarla sin depender de ella, mirarla de lejos y migrar.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-diagrama-4))
+*Diagrama: **Las cuatro etiquetas.** Cuatro columnas: estable (disponible en general, por ejemplo la memoria, los artefactos o Sheets), beta (puede cambiar, por ejemplo 3D Builds, Meetings y el navegador en la nube), vista previa (más experimental, por ejemplo la vista de agentes de Claude Code) y retirado (por ejemplo Dispatch, desde el 11 de diciembre de 2026). Debajo de cada una, qué conviene hacer: usarla, probarla sin depender de ella, mirarla de lejos y migrar.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-diagrama-4))
 
 ## Diez casos de la empresa ficticia resueltos de punta a punta, de un área a otra
 
@@ -6973,7 +7091,7 @@ Los diez casos usan a las cinco personas del curso. Cada uno dice qué se eligi�
 
 **Caso 8. Adrián corrige un error y revisa un PR.** Adrián Cuéllar, desarrollador backend, tiene un error en `proximaFechaDeCobro`, en `src/facturacion/fechas.ts` del repositorio `portal-clientes`. Usa **Claude Code**, que lee el repositorio, reproduce el error y propone la corrección con pruebas. La revisión del PR #128, «Descuento por pago anticipado», que tiene 3 errores, se pide con `/code-review`. La migración de 30 módulos de `clienteHttpViejo` a `fetch` se reparte en paralelo. Ninguna de las apps de chat sirve para esto.
 
-**Caso 9. Adrián calcula el costo de una API.** Para resumir los 40.000 contactos al mes, con unos 2.500 **tokens** de entrada y 500 de salida cada uno (un *token* es un trozo de texto, más o menos una palabra corta, en que el modelo cuenta lo que lee y escribe), hacen 100 M de entrada y 20 M de salida. El costo mensual sería de US$20 con Haiku 5.5, US$400 con Sonnet 5.5, US$800 con Opus 5.5 y US$1.600 con Fable 5.2; con la **API de lotes** (*Batch*), la mitad. Eligió la **API**, porque es un programa que usa Claude, no una persona.
+**Caso 9. Adrián calcula el costo de una API.** Para resumir los 40.000 contactos al mes, con unos 2.500 **tokens** de entrada y 500 de salida cada uno (un *token* es un trozo de texto, más o menos una palabra corta, en que el modelo cuenta lo que lee y escribe), hacen 100 M de entrada y 20 M de salida. El costo mensual sería de US$20 con Haiku 5.5, US$400 con Sonnet 5.6, US$800 con Opus 5.6 y US$1.600 con Fable 5.2; con la **API de lotes** (*Batch*), la mitad. Eligió la **API**, porque es un programa que usa Claude, no una persona.
 
 **Caso 10. Irene decide qué activar.** Irene Castaño, de seguridad y gobierno, tiene 800 asientos Enterprise a US$20 por asiento al mes, más el uso a tarifa de API. Activó para todos la búsqueda web, la memoria, los artefactos, Docs, Sheets, Slides, los conectores de Microsoft 365 y Slack y los complementos de Office. Cowork, Research y Claude en Chrome, solo para Finanzas, Desarrollo, Seguridad y TI y los supervisores de Atención. Claude Code, solo para Desarrollo y Seguridad y TI; el uso de la computadora, solo para Desarrollo; Tag, en canales de Atención y Desarrollo, con un tope de US$500 al mes; y Meetings, para Finanzas y Seguridad y TI. Duet, en un piloto de 10 personas. Los límites mensuales por persona van de US$15 (Técnicos) a US$200 (Desarrollo), con avisos al 75 % y al 90 %.
 

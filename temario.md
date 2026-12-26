@@ -14,11 +14,11 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 ## Parte 1 · El mapa de Claude
 
-Antes de usar cualquier funcionalidad conviene saber qué es Claude, por qué puertas se entra, qué plan se tiene y qué modelo responde.
+Antes de usar cualquier funcionalidad conviene saber qué es Claude, por qué puertas se entra (las apps de Claude, Claude Code, la API y otras herramientas), qué plan se tiene y qué modelo responde.
 
 ### 01. El mapa: un modelo y muchas puertas
 
-La diferencia entre el modelo, las apps, Claude Code y la plataforma para desarrolladores, y todas las superficies donde aparece Claude.
+La diferencia entre el modelo, las apps de Claude (Claude apps), Claude Code y la plataforma para desarrolladores, y todas las superficies donde aparece Claude.
 
 - Un motor y muchos vehículos: el modelo (Claude) frente a los productos que lo usan
 - Las cuatro familias de productos: las apps de Claude, Claude Code, la plataforma para desarrolladores (*Claude Platform*) y Claude en otras herramientas
@@ -31,7 +31,7 @@ La diferencia entre el modelo, las apps, Claude Code y la plataforma para desarr
 **Laboratorios**
 
 - El mapa interactivo: haz clic en una superficie (web, escritorio, móvil, Excel, Slack, terminal, API) y mira qué funcionalidades tiene y cuáles no
-- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 16 de diciembre de 2026
+- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 21 de diciembre de 2026
 
 **La idea clave:** Claude es un modelo; lo que cambia de una puerta a otra es lo que el producto le deja hacer.
 
@@ -59,7 +59,7 @@ Free, Pro, Max, Ultra, Team, Enterprise, Educación y Gobierno: qué incluye cad
 
 La familia Claude 5, el esfuerzo y el pensamiento, la ventana de contexto y cómo elegir modelo para cada tarea.
 
-- Cuatro cocineros con distinta experiencia y distinta velocidad: Fable 5.2, Opus 5.5, Sonnet 5.5 y Haiku 5.5
+- Cuatro cocineros con distinta experiencia y distinta velocidad: Fable 5.2, Opus 5.6, Sonnet 5.6 y Haiku 5.5
 - Los modelos anteriores que siguen disponibles, los retirados, Mythos (de acceso limitado) y cómo se anuncia un retiro (*deprecation*)
 - El selector de modelos y el cambio automático de modelo en una conversación
 - El esfuerzo (*effort*: bajo, medio, alto, extra alto y máximo) y el pensamiento (*thinking*) que se ve en una sección desplegable
@@ -75,9 +75,9 @@ La familia Claude 5, el esfuerzo y el pensamiento, la ventana de contexto y cóm
 
 **La idea clave:** Más modelo y más esfuerzo no siempre es mejor: se elige por la tarea.
 
-## Parte 2 · Conversar, recordar y crear
+## Parte 2 · Las apps de Claude: conversar, recordar y crear
 
-Lo que se hace dentro de Claude, sin conectar nada: conversar, buscar, recordar, organizar en proyectos y crear archivos, artefactos, documentos, hojas, presentaciones, diseños y tableros.
+Lo que se hace dentro de las apps de Claude (Claude apps: web, escritorio y móvil), sin conectar nada: conversar, buscar, recordar, organizar en proyectos y crear archivos, artefactos, documentos, hojas, presentaciones, diseños y tableros.
 
 ### 04. La conversación: pedir, adjuntar y personalizar
 
@@ -201,9 +201,9 @@ Los documentos vivos, las hojas de cálculo, las presentaciones y las pizarras q
 
 - Escribir a cuatro manos con un colega que nunca se cansa: las plantillas de artefacto
 - Claude Docs: documentos vivos con pestañas, comentarios, colaboración en tiempo real y exportación a Word, PDF, Markdown y Google Docs
-- Claude Sheets (beta): fórmulas, gráficos, historial, importar y exportar
+- Claude Sheets: fórmulas, gráficos, historial, importar y exportar
 - Claude Slides: presentaciones que se editan, se presentan y se exportan a PowerPoint y PDF
-- Claude Whiteboards (beta): hablar, escribir y dibujar mientras Claude arma el diagrama
+- Claude Whiteboards: hablar, escribir y dibujar mientras Claude arma el diagrama
 - Comparación: Claude Docs frente a Word o Google Docs, Sheets frente a Excel y Slides frente a PowerPoint con Claude
 - Documentación oficial: Claude Docs, Sheets, Whiteboards y Slides
 
@@ -214,17 +214,18 @@ Los documentos vivos, las hojas de cálculo, las presentaciones y las pizarras q
 
 **La idea clave:** Cuando el trabajo es de varios, se hace en un documento vivo y no en archivos que van y vienen.
 
-### 11. Claude Design, Motion y Claude Data
+### 11. Claude Design, Motion, 3D Builds y Claude Data
 
-Diseños y prototipos con el sistema de diseño de tu organización, animaciones cortas y tableros y relatos con datos, con consultas certificadas.
+Diseños y prototipos con el sistema de diseño de tu organización, animaciones cortas, objetos en 3D para imprimir y tableros y relatos con datos, con consultas certificadas.
 
 - Claude Design: diseños, prototipos interactivos y piezas de una página, con edición en lienzo y exportación a PDF, PowerPoint, HTML, Canva y Google Slides
 - El sistema de diseño de la organización y el fin del sitio independiente de Claude Design
-- Claude Motion (beta): explicadores y gráficos animados que salen como video MP4
+- Claude Motion: explicadores y gráficos animados que salen como video MP4
+- Claude 3D Builds (beta): describir un objeto y obtener un modelo para probar e imprimir
 - Claude Data: preguntas en lenguaje natural sobre un almacén de datos, tableros y relatos con datos
-- Las consultas certificadas y el compartir en vivo (beta): cuando el equipo de datos garantiza la cifra
+- Las consultas certificadas y el compartir en vivo: cuando el equipo de datos garantiza la cifra
 - Comparación: un tablero en Claude Data, un artefacto hecho a mano y un tablero en una herramienta de inteligencia de negocios
-- Documentación oficial: Claude Design, Motion y Claude Data
+- Documentación oficial: Claude Design, Motion, 3D Builds y Claude Data
 
 **Laboratorios**
 
@@ -233,9 +234,9 @@ Diseños y prototipos con el sistema de diseño de tu organización, animaciones
 
 **La idea clave:** Un número que va a decidir algo tiene que salir de una consulta que alguien responsable aprobó.
 
-### 12. Voz, móvil y escritorio: Claude en todas partes
+### 12. Las apps de Claude: voz, móvil y escritorio
 
-El modo voz, el dictado, la escritura rápida, los atajos, los widgets y el reloj, y lo que solo hace la app de escritorio.
+Las apps de Claude (Claude apps) fuera del navegador: el modo voz, el dictado, la escritura rápida, los atajos, los widgets y el reloj, y lo que solo hace la app de escritorio.
 
 - Hablarle a Claude mientras manejas o caminas: el modo voz, sus voces, sus conectores y sus idiomas
 - Dictado en el móvil, entrada rápida en Mac (*Quick entry*) y escritura rápida en cualquier aplicación (*Quick write*, beta)
@@ -382,7 +383,7 @@ El agente proactivo con su propia computadora en la nube: el resumen de la maña
 - El resumen de la mañana (*morning brief*) y la revisión de tus apps cada pocas horas
 - El hilo principal, los canales por tema y las pestañas de tareas y de trabajos terminados
 - Su computadora y su navegador en la nube, las reglas permanentes y lo que siempre pregunta antes (enviar, pagar, borrar)
-- Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (Estados Unidos)
+- Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (en algunos países)
 - Disponibilidad: planes, países y Enterprise en beta privada; lo que todavía no hace
 - Comparación: Duet frente a Cowork y a las tareas programadas
 - Documentación oficial: Claude Duet y Duet para Mac
@@ -527,7 +528,7 @@ Cómo Claude llama a tus funciones, las herramientas que ejecuta Anthropic, el c
 - La búsqueda de herramientas en catálogos grandes y la herramienta asesora (beta)
 - Las herramientas del servidor: búsqueda web, lectura de páginas, ejecución de código y memoria
 - Uso de la computadora y del navegador, editor de texto y Bash
-- El conector MCP (beta), los túneles MCP (vista previa) y las Agent Skills con su API
+- El conector MCP (beta), los túneles MCP y las Agent Skills con su API
 - Comparación: herramienta propia, herramienta del servidor, servidor MCP y skill
 - Documentación oficial: uso de herramientas, referencia de herramientas, conector MCP y Agent Skills
 
@@ -581,13 +582,14 @@ Lo que necesita quien administra Claude en una organización, lo que todos deben
 
 ### 29. Administrar Claude en una organización
 
-Roles, identidad, las políticas que activan o apagan cada funcionalidad, el despliegue en equipos y celulares, Claude Code administrado y las analíticas de uso.
+Roles, identidad, las políticas que activan o apagan cada funcionalidad, el despliegue en equipos y celulares, Claude Code administrado, la pasarela Claude apps gateway y las analíticas de uso.
 
 - El tablero de interruptores de un edificio: la consola de administración de Team y Enterprise
 - Miembros, roles y grupos; inicio de sesión único (*SSO*, *Single Sign-On*), aprovisionamiento automático (*SCIM*) y dominios verificados
 - Las políticas por funcionalidad: modelos, búsqueda web, memoria, conectores, skills, plugins, artefactos y Explore, la experiencia unificada, Cowork, Duet, Tag, Meetings, Chrome, navegador, uso de la computadora y el acceso completo de las apps de escritorio
 - Desplegar la app de escritorio, Claude para Intune, restringir las apps móviles y el centro de seguridad
 - Claude Code en la organización: configuración administrada, MCP y plugins permitidos, pasarelas y proveedores de nube
+- Claude apps gateway: la pasarela propia de Anthropic para Claude Code, con inicio de sesión único, modelos por grupo y límites de gasto
 - Analíticas de uso, informes inteligentes, etiquetas de proyecto, centros de costo y OpenTelemetry
 - Comparación: qué controla un administrador en Team y qué solo en Enterprise
 - Documentación oficial: la colección de Team y Enterprise, la guía de despliegue y la administración de Claude Code
@@ -595,6 +597,7 @@ Roles, identidad, las políticas que activan o apagan cada funcionalidad, el des
 **Laboratorios**
 
 - La consola de Irene: activa y apaga funcionalidades por rol y mira qué ve y qué no ve cada empleado de la empresa ficticia, y qué error le aparece
+- ¿Qué tope de gasto se aplica?: cambia los topes de la persona, de sus grupos y de la organización en Claude apps gateway y mira cuál manda y si el siguiente pedido pasa
 
 **La idea clave:** Se activa por grupos y con propósito: cada interruptor encendido es una capacidad y también un riesgo.
 

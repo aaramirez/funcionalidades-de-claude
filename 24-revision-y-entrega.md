@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar**, desarrollador de backend de la empresa de servicios ficticia, pasó la tarde con Claude Code, el agente de programación de Anthropic, armando el cambio **#128 «Descuento por pago anticipado»** del repositorio `portal-clientes`, la web de autogestión de los clientes. Un cliente que paga antes de la fecha de cobro recibe un 5 % de descuento. Corrió `npm test`, las pruebas pasaron y el código se ve limpio. Sin embargo, el cambio esconde tres errores, y el capítulo trata de cómo encontrarlos antes de que lleguen a los 150.000 clientes: quién revisa un cambio que escribió un agente, con qué herramienta, a qué costo y quién tiene la última palabra. Aquí **fusionar** (*merge*) es unir el cambio a la rama principal del código. Este capítulo continúa los anteriores de Claude Code: el [20](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.html) explica qué es y dónde corre, el [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) sus permisos y el [23](https://aaramirez.github.io/funcionalidades-de-claude/23-paralelo-y-automatizacion.html) el trabajo en paralelo.
 
-Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) dice qué es nuevo.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) dice qué es nuevo.
 
 ## El segundo par de ojos que no se cansa: por qué revisar el código que escribe un agente
 
@@ -63,6 +63,9 @@ Se le puede apuntar a otra cosa que la rama actual. Esto dice la documentación:
 | Una solicitud de cambios (*pull request*, PR) por número | `/code-review 128` |
 | Una carpeta o un archivo | `/code-review src/facturacion` |
 | Los últimos 15 *commits* (confirmaciones de cambios en Git) | `/code-review HEAD~15..HEAD` |
+| Tu rama y las ramas sobre las que está apilada | `/code-review --stack` |
+
+Desde el 19 de diciembre de 2026, `--stack` sirve para las **ramas apiladas** (*stacked branches*, ramas que parten una de otra, como una torre de cambios pequeños): revisa tu rama y las de abajo en una sola corrida, agrupa los hallazgos por rama y, con `--comment`, publica cada uno en el PR de su propia rama (fuente: [novedades de la semana](https://claude.com/changelog/also-shipped-december-14-2026)).
 
 Después del nivel y de las banderas va el objetivo. Las banderas más usadas son `--fix`, que además le pide a Claude aplicar los arreglos (sus ediciones pasan por tu [modo de permiso](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html)), y `--comment`, que publica los hallazgos en el PR como comentarios en las líneas afectadas. En una sesión de terminal, la revisión corre como un **subagente** (*subagent*, un ayudante con su propia ventana de contexto) en segundo plano, así que no llena tu conversación y puedes seguir trabajando; los hallazgos llegan cuando termina.
 

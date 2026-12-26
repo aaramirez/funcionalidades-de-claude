@@ -19,7 +19,13 @@ if(document.fonts&&document.fonts.ready)document.fonts.ready.then(rerenderAll);
 
 function niceStep(range){const raw=range/8;const m=Math.pow(10,Math.floor(Math.log10(raw)));const n=raw/m;return (n<1.5?1:n<3?2:n<7?5:10)*m;}
 function frame(ctx,w,h,v){
-  const p={l:34,r:10,t:10,b:22};const pw=w-p.l-p.r,ph=h-p.t-p.b;
+  const p={l:34,r:10,t:10,b:22};
+  // v.etiqueta: formato de las marcas de los ejes (coma decimal, múltiplos de π, potencias de 10…); sin ella, short
+  const et=v.etiqueta||short;
+  ctx.font='11px '+tok('--f-mono');
+  // Si una marca vertical no cabe (10⁻¹², 0,00001), el margen izquierdo crece lo justo, hasta un cuarto del ancho
+  if(!v.equal&&ctx.measureText){const s=v.sy||niceStep(v.y1-v.y0);let m=0;for(let y=Math.ceil(v.y0/s)*s;y<=v.y1+1e-9;y+=s)m=Math.max(m,(ctx.measureText(et(y))||{}).width||0);p.l=Math.max(p.l,Math.min(Math.ceil(m)+7,Math.round(w/4)));}
+  const pw=w-p.l-p.r,ph=h-p.t-p.b;
   let x0=v.x0,x1=v.x1,y0=v.y0,y1=v.y1;
   if(v.equal){const s=(x1-x0)/pw;const half=ph*s/2;const cy=v.cy||0;y0=cy-half;y1=cy+half;}
   const X=x=>p.l+(x-x0)/(x1-x0)*pw,Y=y=>p.t+(y1-y)/(y1-y0)*ph;
@@ -32,9 +38,7 @@ function frame(ctx,w,h,v){
   ctx.strokeStyle=tok('--muted');ctx.lineWidth=1.2;
   if(y0<=0&&y1>=0){ctx.beginPath();ctx.moveTo(p.l,Y(0));ctx.lineTo(p.l+pw,Y(0));ctx.stroke();}
   if(x0<=0&&x1>=0){ctx.beginPath();ctx.moveTo(X(0),p.t);ctx.lineTo(X(0),p.t+ph);ctx.stroke();}
-  // v.etiqueta: formato de las marcas de los ejes (coma decimal, múltiplos de π…); sin ella, short
-  const et=v.etiqueta||short;
-  ctx.font='11px '+tok('--f-mono');ctx.fillStyle=tok('--muted');
+  ctx.fillStyle=tok('--muted');
   ctx.textAlign='center';ctx.textBaseline='top';
   for(let x=Math.ceil(x0/sx)*sx;x<=x1+1e-9;x+=sx)ctx.fillText(et(x),X(x),p.t+ph+5);
   ctx.textAlign='right';ctx.textBaseline='middle';
@@ -73,7 +77,7 @@ function ring(ctx,x,y,color,fill){ctx.beginPath();ctx.arc(x,y,6,0,Math.PI*2);ctx
 // Datos del curso: los escribe el motor al generar el sitio
 const CURSO={"prefijo": "fclaude-"};
 const PAGES=[["index", "index.html", "", "Inicio", 0, 0], ["temario", "temario.html", "", "Tabla de contenido", 0, "temario"], ["el-mapa", "01-el-mapa.html", "01", "El mapa", 0, 1], ["planes-y-limites", "02-planes-y-limites.html", "02", "Planes y límites", 0, 1], ["los-modelos", "03-los-modelos.html", "03", "Los modelos", 0, 1], ["la-conversacion", "04-la-conversacion.html", "04", "La conversación", 0, 2], ["buscar-e-investigar", "05-buscar-e-investigar.html", "05", "Buscar e investigar", 0, 2], ["memoria-e-historial", "06-memoria-e-historial.html", "06", "Memoria e historial", 0, 2], ["proyectos", "07-proyectos.html", "07", "Proyectos", 0, 2], ["archivos-y-datos", "08-archivos-y-datos.html", "08", "Archivos y datos", 0, 2], ["artefactos", "09-artefactos.html", "09", "Artefactos", 0, 2], ["documentos-hojas-y-presentaciones", "10-documentos-hojas-y-presentaciones.html", "10", "Docs, Sheets, Slides y pizarras", 0, 2], ["design-motion-y-data", "11-design-motion-y-data.html", "11", "Design, Motion y Data", 0, 2], ["voz-movil-y-escritorio", "12-voz-movil-y-escritorio.html", "12", "Voz, móvil y escritorio", 0, 2], ["conectores", "13-conectores.html", "13", "Conectores", 0, 3], ["skills-y-plugins", "14-skills-y-plugins.html", "14", "Skills y plugins", 0, 3], ["claude-en-tus-aplicaciones", "15-claude-en-tus-aplicaciones.html", "15", "Claude en tus aplicaciones", 0, 3], ["meetings-y-tag", "16-meetings-y-tag.html", "16", "Meetings y Claude Tag", 0, 3], ["cowork", "17-cowork.html", "17", "Cowork", 0, 4], ["navegador-y-computadora", "18-navegador-y-computadora.html", "18", "Navegador y computadora", 0, 4], ["duet", "19-duet.html", "19", "Duet", 0, 4], ["claude-code-y-sus-superficies", "20-claude-code-y-sus-superficies.html", "20", "Claude Code y sus superficies", 0, 5], ["contexto-permisos-y-seguridad", "21-contexto-permisos-y-seguridad.html", "21", "Contexto y permisos", 0, 5], ["extender-claude-code", "22-extender-claude-code.html", "22", "Extender Claude Code", 0, 5], ["paralelo-y-automatizacion", "23-paralelo-y-automatizacion.html", "23", "Paralelo y automatización", 0, 5], ["revision-y-entrega", "24-revision-y-entrega.html", "24", "Revisión y entrega", 0, 5], ["la-api", "25-la-api.html", "25", "La API", 0, 6], ["herramientas-mcp-y-skills-en-la-api", "26-herramientas-mcp-y-skills-en-la-api.html", "26", "Herramientas en la API", 0, 6], ["agentes-sdk-y-managed-agents", "27-agentes-sdk-y-managed-agents.html", "27", "Agent SDK y Managed Agents", 0, 6], ["nubes-sdks-y-mcp", "28-nubes-sdks-y-mcp.html", "28", "Nubes, SDKs y MCP", 0, 6], ["administrar-la-organizacion", "29-administrar-la-organizacion.html", "29", "Administrar la organización", 0, 7], ["datos-privacidad-y-seguridad", "30-datos-privacidad-y-seguridad.html", "30", "Datos, privacidad y seguridad", 0, 7], ["aprender-y-seguir-los-cambios", "31-aprender-y-seguir-los-cambios.html", "31", "Aprender y seguir los cambios", 0, 7], ["que-uso-para-que", "32-que-uso-para-que.html", "32", "¿Qué uso para qué?", 0, 7]];
-const ETAPAS=[["temario", "Tabla de contenido"], [1, "Parte 1 · El mapa de Claude"], [2, "Parte 2 · Conversar, recordar y crear"], [3, "Parte 3 · Conectar Claude con tu trabajo"], [4, "Parte 4 · Delegar: Claude que trabaja solo"], [5, "Parte 5 · Claude Code: construir software con agentes"], [6, "Parte 6 · La plataforma para desarrolladores"], [7, "Parte 7 · Administrar, gobernar y decidir"]];
+const ETAPAS=[["temario", "Tabla de contenido"], [1, "Parte 1 · El mapa de Claude"], [2, "Parte 2 · Las apps de Claude: conversar, recordar y crear"], [3, "Parte 3 · Conectar Claude con tu trabajo"], [4, "Parte 4 · Delegar: Claude que trabaja solo"], [5, "Parte 5 · Claude Code: construir software con agentes"], [6, "Parte 6 · La plataforma para desarrolladores"], [7, "Parte 7 · Administrar, gobernar y decidir"]];
 const PREF=CURSO.prefijo;
 const store={get(k){try{return localStorage.getItem(k);}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
 const holder=document.querySelector('[data-page]');
@@ -189,10 +193,44 @@ function renderMath(raiz){
       destino=document.createElement('span');destino.className='formula';
       const n=document.createElement('span');n.className='eq-num';n.textContent='('+m[1]+')';
       el.append(destino,n);}
-    try{katex.render(m?tex.slice(0,m.index):tex,destino,{displayMode:display,throwOnError:false,output:'htmlAndMathml'});}
-    catch(err){destino.textContent=tex;}
+    const cuerpo=m?tex.slice(0,m.index):tex;
+    try{pintar(destino,cuerpo,display);}
+    catch(err){destino.textContent=tex;return;}
+    if(display){destino._tex=cuerpo;if(ajuste)ajuste.observe(destino);}
   });
 }
+const pintar=(el,tex,display)=>katex.render(tex,el,{displayMode:display,throwOnError:false,output:'htmlAndMathml'});
+/* Fórmula en bloque que no cabe (celular): 1) letra hasta un 15 % menor; 2) se parte en los \quad del primer nivel y,
+   si hace falta, después de un signo de relación u operación; 3) letra hasta un 30 % menor. Una matriz que aún no quepa se desliza. */
+const partes=tex=>{let n=0,izq=0,sal='';const R=/\\begin\b|\\end\b|\\left\b|\\right\b|\\q?quad\b|\\[^a-zA-Z]|\\[a-zA-Z]+|[{}]|[^\\{}]+/g;
+  for(const [s] of tex.matchAll(R)){
+    if(s==='{'||s==='\\begin')n++;else if(s==='}'||s==='\\end')n--;else if(s==='\\left')izq++;else if(s==='\\right')izq--;
+    sal+=(s==='\\quad'||s==='\\qquad')&&!n&&!izq?'\\\\ ':s==='\\ '&&!n&&!izq?'\\ \\allowbreak ':s;}
+  return sal.replace(/(\\\\\s*){2,}/g,'\\\\ ').replace(/^\s*\\\\\s*|\s*\\\\\s*$/g,'');};
+/* Un bloque alineado (aligned) completo pasa a líneas sueltas: cada fila, y cada par de columnas, en su línea */
+const filas=tex=>{const m=tex.match(/^\s*\\begin\{(aligned|gathered|split)\}([\s\S]*)\\end\{\1\}\s*([.,;]?)\s*$/);if(!m||/\\(begin|end)\{\1\}/.test(m[2]))return null;
+  let n=0,col=0,sal='';
+  for(const [s] of m[2].matchAll(/\\begin\b|\\end\b|\\\\(?:\[[^\]]*\])?|\\[^a-zA-Z]|\\[a-zA-Z]+|[{}&]|[^\\{}&]+/g)){
+    if(s==='{'||s==='\\begin')n++;else if(s==='}'||s==='\\end')n--;
+    if(!n&&s.startsWith('\\\\')){sal+='\\\\ ';col=0;}
+    else if(!n&&s==='&'){col++;sal+=col%2?' ':'\\\\ ';}
+    else sal+=s;}
+  return partes(sal.replace(/\\\\\s*(?=\\\\)/g,'')+m[3]);};
+const cabe=el=>el.scrollWidth<=el.clientWidth+1;
+const encoger=(el,min)=>{const k=Math.floor(100*(el.clientWidth-3)/el.scrollWidth)/100;if(k<min&&min>.7)return false;el.style.fontSize=Math.max(k,min)+'em';return k>=min;};
+function ajustar(el){
+  const w=el.clientWidth;if(!w||el._ancho===w)return;el._ancho=w;
+  el.style.fontSize='';
+  if(el.classList.contains('partida')){el.classList.remove('partida');pintar(el,el._tex,true);}
+  const f=filas(el._tex);
+  if(cabe(el)||encoger(el,f?.7:.85)&&cabe(el))return;
+  el.style.fontSize='';el.classList.add('partida');
+  const t=f||partes(el._tex);if(t!==el._tex)pintar(el,t,true);
+  if(!cabe(el))encoger(el,.7);
+}
+const ajuste=window.ResizeObserver?new ResizeObserver(es=>requestAnimationFrame(()=>es.forEach(e=>ajustar(e.target)))):null;
+/* Las fuentes de KaTeX llegan después y cambian los anchos: se mide otra vez */
+if(ajuste&&document.fonts){let t;document.fonts.addEventListener('loadingdone',()=>{clearTimeout(t);t=setTimeout(()=>document.querySelectorAll('.math-display[data-tex]').forEach(d=>{const el=d.querySelector(':scope>.formula')||d;el._ancho=0;if(el._tex)ajustar(el);}),60);});}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',()=>renderMath());else renderMath();
 
 window.Lab={$,tok,fmt,short,num,canvasWidget,frame,curve,seg,ring,dot,arrow,label,hexRgb,lerp,bindOut,wide,renderMath};

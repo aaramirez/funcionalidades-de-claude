@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar** es desarrollador de backend de la empresa de servicios ficticia, la que vende un servicio por suscripción a hogares y pequeños comercios. Después de usar Claude Code y la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude) directa (capítulos 20 a 27), le llega una pregunta de compras y de seguridad: «¿Podemos contratar Claude dentro de la nube donde ya tenemos factura, usuarios y permisos, en lugar de abrir otra cuenta con otro proveedor?». La respuesta corta es que sí, por varias puertas. La respuesta útil es una tabla de qué funcionalidades llegan por cada una, y de eso trata este capítulo. Es un capítulo para quien desarrolla: hay nombres de bibliotecas, un par de fragmentos de código y comandos de terminal, todos explicados.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
 
 ## Comprar en la tienda de la marca o en el supermercado: por qué existen las nubes
 
@@ -36,12 +36,12 @@ Una regla de oro para todo el capítulo: **quien opera decide qué funciones hay
 AWS tiene tres formas de dar Claude, y los nombres se parecen tanto que conviene separarlas desde el principio.
 
 - **Claude in Amazon Bedrock**, o `bedrock-mantle` por el nombre de su punto de acceso (*endpoint*). Es la versión nueva: la opera AWS en su infraestructura y, según la documentación, el personal de Anthropic no tiene acceso a esa infraestructura de inferencia. Usa la **Messages API** (la misma forma de pedido de la API directa) en la ruta `/anthropic/v1/messages`. Se abrió a todos los clientes el 16 de abril de 2026. Te identificas con permisos de AWS: un rol de servicio de Bedrock, un rol asumido con **IAM** (*Identity and Access Management*, gestión de identidades y accesos) o una clave de Bedrock como último recurso.
-- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2 y Claude Mythos 5.2 se sirven solo aquí.
+- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2, Claude Mythos 5.2 y, al 21 de diciembre de 2026, Claude Opus 5.6 y Claude Sonnet 5.6 se sirven en Bedrock solo aquí, con identificadores como `global.anthropic.claude-opus-5-6`.
 - **Claude Platform on AWS**, lanzada el 11 de mayo de 2026. Aquí **Anthropic opera la plataforma completa dentro de AWS**: te identificas con AWS o con una clave, y se factura por AWS Marketplace. Es la puerta de «quiero lo de la tienda de la marca, pero pagando por mi cuenta de AWS».
 
 La diferencia entre la primera y la tercera es la pregunta que más se repite. La nueva de Bedrock es la que da más aislamiento (AWS opera, nadie de Anthropic entra), y a cambio pierde funciones. Claude Platform on AWS trae casi todo, porque la opera Anthropic, y a cambio la operación es de Anthropic, aunque la factura sea de AWS.
 
-*Diagrama: **Tres formas de usar Claude en AWS.** Tres columnas: Claude in Amazon Bedrock (la opera AWS, ruta `/anthropic/v1/messages`, identidad de AWS, factura de AWS, le faltan archivos, herramientas del servidor, Skills, conector MCP y lotes), Amazon Bedrock heredada (`InvokeModel` y `Converse`, la única con Fable 5.2 y Mythos 5.2) y Claude Platform on AWS (la opera Anthropic, factura por AWS Marketplace, plataforma completa salvo el modo rápido y los límites por espacio de trabajo).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-diagrama-2))
+*Diagrama: **Tres formas de usar Claude en AWS.** Tres columnas: Claude in Amazon Bedrock (la opera AWS, ruta `/anthropic/v1/messages`, identidad de AWS, factura de AWS, le faltan archivos, herramientas del servidor, Skills, conector MCP y lotes), Amazon Bedrock heredada (`InvokeModel` y `Converse`, la única de Bedrock con Fable 5.2, Mythos 5.2, Opus 5.6 y Sonnet 5.6) y Claude Platform on AWS (la opera Anthropic, factura por AWS Marketplace, plataforma completa salvo el modo rápido, los túneles MCP y partes de la API de administración).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-diagrama-2))
 
 Las dos ofertas de Bedrock traen una ventaja de calendario que se nota en una empresa lenta para migrar: según las notas de retiro, algunos modelos que ya salieron de la API directa siguen en Bedrock heredada (por ejemplo, Claude Sonnet 4.5, retirado de la API directa el 30 de noviembre de 2026). Eso ayuda a una migración con calma, pero no es una razón para elegir la nube.
 
@@ -65,20 +65,23 @@ Esa idea, que cada nube deja fuera algo distinto, es lo central. La tabla siguie
 | Funcionalidad | API directa | Bedrock (nueva) | Platform on AWS | Google (Anthropic) | Google (Google) | Foundry |
 |---|---|---|---|---|---|---|
 | Messages API (mensajes de texto) | Sí | Sí | Sí | Sí | Sí | Sí |
-| Caché de *prompts* y pensamiento | Sí | Sí | Sí | Sí | Consultar | Sí |
-| API de archivos | Sí | No | Sí | Sí | Consultar | No (en Azure) |
-| Lotes (Batch API) | Sí | No | Sí | Sí | Consultar | No |
-| Herramientas del servidor | Sí | No | Sí | Sí | Consultar | Parcial |
-| Agent Skills | Sí | No | Sí | Sí | Consultar | No (en Azure) |
-| Conector MCP | Sí (beta) | No | Sí | Sí | Consultar | Consultar |
-| Managed Agents (beta) | Sí | Sí (beta) | Sí | Sí | Consultar | No |
+| Caché de *prompts* y pensamiento | Sí | Sí | Sí | Sí | Sí | Sí |
+| API de archivos | Sí | No | Sí | Sí | No | No (en Azure) |
+| Lotes (Batch API) | Sí | No | Sí | Sí | No | No |
+| Herramientas del servidor | Sí | No | Sí | Sí | Parcial (solo búsqueda web) | Parcial |
+| Agent Skills | Sí | No | Sí | Sí | No | No (en Azure) |
+| Conector MCP | Sí (beta) | No | Sí | Sí | No | Consultar |
+| Managed Agents (beta) | Sí | Sí (beta) | Sí | Sí | No | No |
 | Claude Fable 5.2 | Sí | No | Consultar | Sí | Sí | Consultar |
+| Claude Opus 5.6 y Sonnet 5.6 | Sí | No (solo en la heredada) | Sí | Sí | Sí | Sí |
+
+Dos avisos sobre los modelos 5.6 en las nubes. Opus 5.6 pide guardar los datos 30 días, salvo que la organización califique para retención cero: en Bedrock y en Google «operada por Google» hay que activarlo antes de usarlo, o la petición se rechaza (capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html)); y en Foundry, Opus 5.6 existe solo alojado en Anthropic.
 
 El laboratorio de este capítulo parte de esta misma tabla. Escribe lo que tu proyecto necesita y mira qué puertas lo cubren.
 
 > **Laboratorio interactivo: ¿Qué nube?**
 >
-> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 16-12-2026.
+> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 21-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-lab-1
 
@@ -95,7 +98,7 @@ Un **SDK** (*Software Development Kit*, kit de desarrollo de software) es una bi
 | Java | `com.anthropic:anthropic-java` | 3.24.0 |
 | PHP | `anthropic-ai/sdk` | 1.22.0 |
 | Ruby | `anthropic` (RubyGems) | 2.22.0 |
-| Rust | crate `anthropic` | beta pública desde el 16-12-2026 |
+| Rust | crate `anthropic` (crates.io) | [beta pública](https://platform.claude.com/docs/en/cli-sdks-libraries/sdks/rust) desde el 16-12-2026 |
 
 Cada SDK trae el cliente para las nubes: en Python, `pip install "anthropic[bedrock]"` agrega lo necesario para Bedrock, y para TypeScript hay **un paquete por nube** (`@anthropic-ai/bedrock-sdk`, `@anthropic-ai/vertex-sdk`, `@anthropic-ai/foundry-sdk`, entre otros), de modo que, al cambiar de nube, se instala el paquete de la nube nueva. Esto es lo que hace razonable cambiar de puerta: si tu programa usa el cliente de la biblioteca, cambiar de nube suele ser cambiar el nombre del cliente y de la identidad, no reescribir el programa. Como un fragmento ejemplo, esta es la diferencia entre la API directa y Bedrock (nueva) en Python, adaptada de la [página oficial de Claude in Amazon Bedrock](https://platform.claude.com/docs/en/build-with-claude/claude-in-amazon-bedrock):
 
@@ -106,7 +109,7 @@ directo = Anthropic()                                  # lee ANTHROPIC_API_KEY
 en_aws = AnthropicBedrockMantle(aws_region="us-east-1")  # usa tus credenciales de AWS
 
 # el pedido es igual; cambia el cliente y el identificador del modelo
-# (en Bedrock lleva el prefijo «anthropic.»: anthropic.claude-opus-5-5)
+# (en Bedrock nueva lleva «anthropic.»: anthropic.claude-opus-5-5; Opus 5.6 va en la heredada)
 ```
 
 Alrededor de los SDKs hay más piezas oficiales:
@@ -201,14 +204,14 @@ curl -s -o /dev/null -w "%{http_code}" -L https://modelcontextprotocol.io/specif
 
 ## Comparación: la API directa frente a cada nube
 
-Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial del 16 de diciembre de 2026 sobre quién opera, cómo se factura y qué se pierde.
+Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial, al 21 de diciembre de 2026, sobre quién opera, cómo se factura y qué se pierde.
 
 | Puerta | Quién la opera | Cómo te identificas | Cómo se factura | Qué cambia o falta |
 |---|---|---|---|---|
 | **API directa** | Anthropic | Clave de API, federación de identidad de cargas de trabajo (*WIF*, *Workload Identity Federation*: un programa que corre en una nube se identifica con la identidad que ya tiene allí, sin guardar una clave de API) o inicio de sesión de la CLI `ant` | Anthropic, por consumo | Nada: es el catálogo completo y estrena primero |
-| **Claude in Amazon Bedrock** (`bedrock-mantle`) | AWS | Credenciales y roles de IAM | AWS | Sin archivos, herramientas del servidor, Skills, conector MCP ni lotes; sin Fable 5.2; cuota por defecto de 2 millones de *tokens* de entrada por minuto |
-| **Amazon Bedrock heredada** (`bedrock-runtime`) | AWS | IAM | AWS | Forma antigua de pedir; Fable 5.2 y Mythos 5.2 solo aquí |
-| **Claude Platform on AWS** | Anthropic, dentro de AWS | AWS o clave de API | AWS Marketplace, en CCU (*Claude Consumption Unit*, US$0,01 cada una) | Sin modo rápido ni límites por espacio de trabajo |
+| **Claude in Amazon Bedrock** (`bedrock-mantle`) | AWS | Credenciales y roles de IAM | AWS | Sin archivos, herramientas del servidor, Skills, conector MCP ni lotes; sin Fable 5.2, Opus 5.6 ni Sonnet 5.6; cuota por defecto de 2 millones de *tokens* de entrada por minuto |
+| **Amazon Bedrock heredada** (`bedrock-runtime`) | AWS | IAM | AWS | Forma antigua de pedir; Fable 5.2, Mythos 5.2, Opus 5.6 y Sonnet 5.6 solo aquí |
+| **Claude Platform on AWS** | Anthropic, dentro de AWS | AWS o clave de API | AWS Marketplace, en CCU (*Claude Consumption Unit*, US$0,01 cada una) | Sin modo rápido, túneles MCP ni partes de la API de administración |
 | **Google Cloud (operada por Anthropic)** | Anthropic | Credenciales de Google Cloud | Google Cloud Marketplace, en CCU | API completa; se crea una organización de Anthropic |
 | **Google Cloud (operada por Google)** | Google | Credenciales y roles de Google | Google Cloud | Otro formato de pedido; el regional cuesta 10 % más |
 | **Microsoft Foundry** | Anthropic, alojado en Azure o en Anthropic | Clave o Microsoft Entra ID | Azure Marketplace, en CCU | Sin administración, cumplimiento, lotes ni agentes gestionados; alojado en Azure, tampoco archivos ni Skills |
@@ -234,11 +237,11 @@ La idea clave: **La misma familia de modelos llega por varias nubes, pero no tod
 ### Pruébate
 
 - **¿Qué diferencia hay entre Claude in Amazon Bedrock y Claude Platform on AWS?**
-  Respuesta: La primera la opera AWS (sin acceso del personal de Anthropic) y le faltan funciones como archivos, lotes, Skills y conector MCP. La segunda la opera Anthropic dentro de AWS, se factura por AWS Marketplace y trae la plataforma completa salvo el modo rápido y los límites por espacio de trabajo.
+  Respuesta: La primera la opera AWS (sin acceso del personal de Anthropic) y le faltan funciones como archivos, lotes, Skills y conector MCP. La segunda la opera Anthropic dentro de AWS, se factura por AWS Marketplace y trae la plataforma completa salvo el modo rápido, los túneles MCP y partes de la API de administración.
 - **Un programa tiene el cliente `AnthropicVertex`. ¿Qué oferta usa?**
   Respuesta: La de Google Cloud «operada por Google» (antes Vertex AI). La operada por Anthropic usa el cliente `AnthropicGoogleCloud`.
 - **Adrián necesita la API de lotes para ahorrar la mitad del costo. ¿Qué puertas descarta la tabla de este capítulo?**
-  Respuesta: Claude in Amazon Bedrock (`bedrock-mantle`) y Microsoft Foundry, que no tienen lotes. La de Google operada por Google queda por confirmar en su página.
+  Respuesta: Claude in Amazon Bedrock (`bedrock-mantle`), la de Google operada por Google y Microsoft Foundry, que no tienen la Batch API.
 - **¿Cuáles son los tres participantes de MCP y qué hace cada uno?**
   Respuesta: El anfitrión (la aplicación de IA), el cliente (la pieza que mantiene una conexión con un servidor; hay uno por servidor) y el servidor (el programa que ofrece herramientas, recursos e indicaciones).
 - **¿Qué dos cosas de la especificación MCP `2026-07-28` conviene saber?**

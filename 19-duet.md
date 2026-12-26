@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Germán Toledo** coordina a los técnicos en la calle de la empresa ficticia (datos inventados): 120 técnicos, unas 9.000 visitas al mes. Su día empieza antes de llegar a la oficina, con el correo de los proveedores y los mensajes de Slack de los jefes de zona. La empresa entró a la **beta privada de Duet para Enterprise** con un piloto de **10 personas**, y Germán es una de ellas. Duet es distinto de lo que viste hasta ahora: no es una conversación a la que tú le pides cosas, sino un asistente que te escribe primero.
 
-Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
 
 ## El asistente que llega antes que tú y te dice qué necesita tu atención
 
@@ -50,6 +50,8 @@ La app se organiza en cuatro piezas:
 
 Duet trabaja en **su propia computadora en la nube**, con su navegador, de modo parecido al navegador en la nube del [capítulo 18](https://aaramirez.github.io/funcionalidades-de-claude/18-navegador-y-computadora.html): puedes **tomar el control** cuando hace falta, por ejemplo para iniciar sesión. No ve los archivos de tu computadora, salvo los que le adjuntes, y en la app de Mac, las carpetas y aplicaciones que le permitas (en Team y Enterprise, un propietario debe habilitarlo antes).
 
+Cuando un sitio pide contraseña, la escribes en un formulario aparte que la envía al navegador sin pasar por el chat. Desde el 18 de diciembre de 2026 puedes además [guardar ese inicio de sesión](https://claude.com/changelog/saved-logins-for-browser-tasks) (*saved logins*) para que Claude lo use la próxima vez. Está en beta, se despliega poco a poco en los planes Pro, Max y Ultra de Estados Unidos, así que no llega a la empresa ficticia. Por defecto la contraseña queda protegida con tu **llave de acceso** (*passkey*, la huella, el rostro o el bloqueo de tu equipo) y apruebas cada entrada. Con «Always allow», Claude puede entrar sin preguntarte casi siempre, y en ese caso Anthropic guarda la clave que permite abrir la contraseña. Algunos inicios de sesión no se pueden guardar, entre ellos los de muchos bancos. La [ayuda sobre inicios de sesión guardados](https://support.claude.com/en/articles/19073289) añade que en la app de Duet para Android todavía no funcionan.
+
 Las **reglas permanentes** (*standing rules*) le dicen qué pasos puede dar sin preguntarte. Se cambian hablándole o en «Settings > Rules» (Ajustes > Reglas). Importante: las reglas **no quitan** las aprobaciones de las acciones de mayor riesgo. Según la página oficial:
 
 | Acción | Qué hace Duet |
@@ -74,7 +76,7 @@ El laboratorio recorre una semana de Germán: cada día trae el resumen y tres s
 
 ### Práctica (en el navegador): Haz la lista de lo que Duet pregunta y de lo que nunca hace
 
-No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (en inglés) y busca las secciones «Rules» y «What it asks before».
+No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) (en inglés) y busca las secciones «Choose when Claude Duet asks first», «Work with projects, Claude Code, and Cowork» y «Limitations».
 
 1. Copia las dos cosas que Duet hace sin preguntar y las que siempre pregunta (enviar correo, pagar y escribir a tus sesiones, tareas o proyectos).
 2. Anota las tres cosas que no hará ni con aprobación.
@@ -82,21 +84,21 @@ No necesitas cuenta de Claude. Abre la página oficial [Primeros pasos con Claud
 
 **Qué observar:** que las reglas amplían lo que Duet hace solo, pero no quitan las aprobaciones de las acciones de mayor riesgo; y que la página no dice nada específico sobre borrar. Anota la fecha de la página: manda sobre este capítulo.
 
-## Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (Estados Unidos)
+## Duet en iOS, Android, la web y la app de Mac; pagos con tarjeta de un solo uso (en algunos países)
 
 Duet se usa en **iPhone, Android, la app de Mac y la web** en `claude.ai/duet`. La **app de Duet para Mac** (*Claude Duet for Mac*) es para Mac con chip Apple y macOS 26.5 o posterior. Tiene su propia ventana, llamadas de voz (con el atajo Control + Comando + T), acceso a Calendario y a Recordatorios (en Estados Unidos), acceso a las carpetas que permitas, el uso de la computadora en beta y apagado por defecto, y control de tu Mac desde el móvil.
 
-Los **pagos** merecen su propia línea. Duet puede pagar con **Link** (la cartera digital de Stripe, una empresa de pagos) o con **Shop Pay** (la cartera de Shopify, una plataforma de tiendas en línea): ambas generan una tarjeta de un solo uso limitada al monto que aprobaste. Hoy ambos medios son **solo de Estados Unidos**, para los planes Pro, Max y Ultra de ese país. En una empresa fuera de ese país, o en Enterprise, el pago lo sigue haciendo una persona.
+Los **pagos** merecen su propia línea. Duet puede pagar con **Link** (la cartera digital de Stripe, una empresa de pagos) o con **Shop Pay** (la cartera de Shopify, una plataforma de tiendas en línea): ambas generan una tarjeta de un solo uso limitada al monto que aprobaste. Son para los planes Pro, Max y Ultra, y **solo en algunos países**: según la [ayuda oficial](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet) leída el 26 de diciembre de 2026, Shop Pay está en Estados Unidos, y Link, en Estados Unidos, Brasil, Canadá, Japón, México y Singapur. En los demás países, o en una cuenta de empresa, el pago lo sigue haciendo una persona.
 
 *Diagrama: **Dónde está Duet.** Dos grupos de cajas. Superficies: iPhone, Android, la web `claude.ai/duet` y la app de Mac (con chip Apple y macOS 26.5 o posterior). Planes: Pro, Max, Ultra y Team incluyen Duet sin costo extra; Free no; Enterprise, beta privada por ventas. Debajo, la disponibilidad por país: 153 países según dónde se factura el plan, y no en Reino Unido, Suiza ni el Espacio Económico Europeo, donde hay lista de espera.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/19-duet.html#19-diagrama-4))
 
 ## Disponibilidad: planes, países y Enterprise en beta privada; lo que todavía no hace
 
-**Planes.** Pro, Max, Ultra y Team **incluyen Duet sin costo adicional**; usa los límites de tu plan. Free no es elegible. En **Team**, la organización debe activarlo: un propietario puede encenderlo ahora o dejarlo apagado, y si no decide nada, se enciende solo el **17 de diciembre de 2026** en los países compatibles (algunas organizaciones, por ejemplo las que tienen apagada la salida a la red, no se encienden automáticamente). En **Enterprise** es una **beta privada** que se solicita al equipo de cuentas o a ventas (así lo dice la página oficial). La página oficial de Duet no describe controles de administración propios para Enterprise: lo que decide la empresa ficticia sobre el piloto es una decisión de Irene Castaño, y el [capítulo 29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra la consola.
+**Planes.** Pro, Max, Ultra y Team **incluyen Duet sin costo adicional**; usa los límites de tu plan. Free no es elegible. En **Team**, Duet tiene que estar activado para la organización: en la mayoría de los países compatibles viene encendido y un propietario puede apagarlo (algunas organizaciones, por ejemplo las que tienen apagada la salida a la red, no se encienden automáticamente). En **Enterprise** es una **beta privada** que se solicita al equipo de cuentas o a ventas (así lo dice la página oficial). La página oficial de Duet no describe controles de administración propios para Enterprise: lo que decide la empresa ficticia sobre el piloto es una decisión de Irene Castaño, y el [capítulo 29](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html) muestra la consola.
 
 **Países.** 153, según **dónde se factura tu plan de pago**; no están los planes facturados en el Reino Unido, Suiza ni el Espacio Económico Europeo, donde hay lista de espera. (Un sitio de terceros que aún diga «solo Estados Unidos y con lista de espera» está desactualizado: de ahí la regla del curso de confiar en la fecha de la página oficial.)
 
-**Modelo.** Los planes Pro y los asientos Team Standard no eligen modelo: Duet usa Claude Opus 5.5 y decide el esfuerzo. Max, Ultra y casi todos los asientos Team Premium pueden pasar a Claude Fable 5.2 o elegir el esfuerzo en los ajustes; lo grande, Fable y el esfuerzo alto gastan los límites más rápido (el [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html) explica los modelos).
+**Modelo y esfuerzo.** Desde el 21 de diciembre de 2026, en Pro, Max y Ultra eliges el modelo y el esfuerzo en los ajustes (*Settings*) de Duet, y en Team si los ajustes de tu organización lo permiten ([anuncio](https://claude.com/changelog/choose-claude-duet-model-on-more-plans)); la ayuda de Duet dice que en Enterprise ocurre lo mismo que en Team. La elección vale para el chat y las tareas que tú inicias: el resumen de la mañana, las revisiones y las tareas programadas usan los valores por defecto de Duet. Los modelos que ves dependen de tu plan y de tu organización, y Claude Fable está en Max, Ultra y casi todos los asientos Team Premium. Los trabajos grandes, Fable y el esfuerzo alto gastan los límites más rápido (el [capítulo 3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html) explica los modelos).
 
 **Lo que todavía no hace**, según la página oficial:
 
@@ -138,7 +140,8 @@ Para elegir entre todos los caminos del curso, el [capítulo 32](https://aaramir
 
 ## Documentación oficial: Claude Duet y Duet para Mac
 
-- [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet): qué es, el resumen de la mañana, reglas, aprobaciones, planes, países, modelo, límites y lo que no hace.
+- [Primeros pasos con Claude Duet](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet): qué es, el resumen de la mañana, reglas, aprobaciones, planes, países, modelo y esfuerzo, límites y lo que no hace.
+- [Guardar inicios de sesión para que Claude entre por ti](https://support.claude.com/en/articles/19073289): dónde funciona, los dos modos de permiso y qué se guarda.
 - [Instalar y usar Claude Duet para Mac](https://support.claude.com/en/articles/18942477-install-and-use-claude-duet-for-mac): requisitos, ventana propia, voz, carpetas y uso de la computadora.
 - [Página de producto de Claude Duet](https://claude.com/product/claude-duet): presentación y enlaces para empezar.
 - [Duet sale de la vista previa de investigación](https://claude.com/changelog/claude-duet-out-of-research-preview): la entrada del registro de cambios.
@@ -160,6 +163,8 @@ La idea clave: **Un agente proactivo se configura con reglas claras de qué pued
   Respuesta: Porque en Enterprise Duet es una beta privada que se pide a ventas, y la página oficial no describe controles de administración para Enterprise. La decisión del piloto es de Irene; Germán es una de las 10 personas.
 - **¿Cuál es la diferencia entre Duet y una tarea programada de Cowork?**
   Respuesta: En la tarea programada el reloj da el primer paso y repite una instrucción fija. En Duet el agente decide qué mirar y cuándo avisarte, con reglas y aprobaciones. Es una inferencia del curso, no una afirmación oficial.
+- **¿Quién puede elegir el modelo y el esfuerzo de Duet, y a qué se aplica la elección?**
+  Respuesta: Pro, Max y Ultra, y Team y Enterprise si la organización lo permite. Se aplica al chat y a las tareas que tú inicias; el resumen, las revisiones y las tareas programadas usan los valores por defecto.
 - **¿Qué pasa con los límites de uso cuando Duet trabaja en segundo plano?**
   Respuesta: Ese trabajo (el resumen y las revisiones) cuenta para el límite semanal del plan, aunque no para el de 5 horas; los trabajos grandes, Fable y el esfuerzo alto gastan más.
 

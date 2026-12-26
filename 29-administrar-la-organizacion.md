@@ -9,13 +9,13 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 # Administrar Claude en una organización
 
-*Irene Castaño, de seguridad y gobierno, es quien decide qué se enciende y qué no cuando 800 personas reciben Claude. Este capítulo recorre su consola de administración: los roles, el inicio de sesión único y los grupos, las políticas que activan o apagan cada funcionalidad, el despliegue de las aplicaciones, Claude Code administrado y las analíticas de gasto. Harás un laboratorio en el que enciendes y apagas funcionalidades por grupo y ves qué le aparece a cada empleado, y dos prácticas de lectura en la documentación oficial.*
+*Irene Castaño, de seguridad y gobierno, es quien decide qué se enciende y qué no cuando 800 personas reciben Claude. Este capítulo recorre su consola de administración: los roles, el inicio de sesión único y los grupos, las políticas que activan o apagan cada funcionalidad, el despliegue de las aplicaciones, Claude Code administrado y las analíticas de gasto. Harás dos laboratorios, uno en el que enciendes y apagas funcionalidades por grupo y otro en el que ves qué tope de gasto se aplica, y dos prácticas de lectura en la documentación oficial.*
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html.
 
 **Irene Castaño** trabaja en seguridad y gobierno de la empresa de servicios ficticia. El 1 de diciembre de 2026 la empresa pasó de un piloto de tres meses con el plan **Team** (40 personas, con asientos Standard y cinco Premium para el equipo de desarrollo) al plan **Enterprise** con **800 asientos**, contratado con ventas, a US$20 por asiento al mes con contrato anual más el uso a tarifas de la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude). Ahora Irene tiene una consola con decenas de interruptores y una pregunta de la directora de operaciones: «¿qué le damos a quién?». Este capítulo es el recorrido por esa consola. Está escrito para quien administra, pero también para quien quiere entender por qué en su organización «eso no está activado»: casi siempre fue una decisión, no un error.
 
-Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026. Claude cambia cada semana, y la consola de administración más que nada (cada mes aparecen interruptores nuevos). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de administración como «Admin controls». Los datos del ejemplo (800 personas, grupos y límites de gasto) son sintéticos.
+**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la consola de administración más que nada (cada mes aparecen interruptores nuevos). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de administración como «Admin controls». Los datos del ejemplo (800 personas, grupos y límites de gasto) son sintéticos.
 
 ## El tablero de interruptores de un edificio: la consola de administración
 
@@ -64,9 +64,10 @@ Aquí está el centro de la consola. Casi toda funcionalidad que el curso explic
 - **Claude Tag**: quién puede usarlo (en Team, los miembros de la organización; en Enterprise, los roles con acceso), el permiso «Claude Tag Admin», el límite de gasto de la organización y por canal, con alertas al 75 % y al 90 %.
 - **Claude Meetings** (beta): se apaga solo si la organización usa retención cero de datos, HIPAA (la ley estadounidense de privacidad de datos de salud) o claves propias de cifrado.
 - **Claude en Chrome**, el **navegador integrado** de Cowork y el **uso de la computadora** (beta): cada uno con su propia configuración para Team y Enterprise.
-- **Modelos**: en Enterprise se puede activar o apagar cada modelo y el tope de esfuerzo, por organización y por rol, y elegir el modelo por defecto. Haiku siempre está disponible.
+- **Modelos**: en Enterprise se puede activar o apagar cada modelo y el tope de esfuerzo, por organización y por rol, y elegir el modelo por defecto. Haiku siempre está disponible. Un ejemplo reciente: **Opus 5.6 y Sonnet 5.6**, lanzados el 21 de diciembre de 2026, llegaron apagados a Enterprise, y un propietario los enciende en «Organization settings > Models». El 5 de enero de 2027 el acceso y los valores por defecto se actualizan según la configuración de cada organización, salvo que un propietario lo rechace antes ([anuncio](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6)).
+- **Novedades de la semana del 16 al 21 de diciembre de 2026** que piden una decisión de Irene: la [transferencia de archivos con conectores](https://claude.com/changelog/files-now-work-with-connectors) (estable) está apagada en Team y Enterprise hasta que un propietario la encienda; las [skills que entregan los servidores MCP](https://claude.com/changelog/skills-from-mcp-servers-are-generally-available) (estables) también están apagadas, pero se encenderán por defecto el 21 de enero de 2027 en las organizaciones elegibles; y Claude Sheets, Whiteboards y Motion se encienden por defecto el 6 de enero de 2027 en las organizaciones Enterprise elegibles que no hayan elegido otra cosa. No decidir también es decidir.
 
-Dos advertencias de honestidad sobre lo que la documentación oficial **no** confirma. **Duet** no tiene un artículo oficial de administración: la documentación pública no describe controles de organización, y en Enterprise solo existe como beta privada, por solicitud a ventas. Y el «**acceso completo**» de las aplicaciones de escritorio instaladas desde artefactos (uno de los cinco permisos del capítulo 9) no figura con ese nombre exacto en las páginas de administración que se leyeron: en tu consola puede llamarse distinto, estar dentro de la política de artefactos o no estar. En el ejemplo, Irene lo deja bloqueado, y tú lo confirmas en tu propia consola.
+Dos advertencias de honestidad sobre lo que la documentación oficial **no** confirma. **Duet** tiene controles documentados solo para Team: un propietario lo enciende o apaga en «Organization settings > Products > Claude Duet» y decide a qué puede acceder ([ayuda oficial](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)). En Enterprise existe solo como beta privada, por solicitud a ventas, y la documentación pública no describe sus controles. Y el «**acceso completo**» de las aplicaciones de escritorio instaladas desde artefactos (uno de los cinco permisos del capítulo 9) no figura con ese nombre exacto en las páginas de administración que se leyeron: en tu consola puede llamarse distinto, estar dentro de la política de artefactos o no estar. En el ejemplo, Irene lo deja bloqueado, y tú lo confirmas en tu propia consola.
 
 Estas son las decisiones de Irene, con las que trabaja el laboratorio:
 
@@ -105,17 +106,49 @@ El **centro de seguridad** (*security center*) es la página más útil para qui
 
 - **Configuración administrada** (*managed settings*): un archivo de políticas (`managed-settings.json`) que el equipo de TI coloca en cada computadora, o **configuración administrada desde el servidor** (*server-managed settings*), que se define en la consola y llega sola (para Team y Enterprise). Fija, por ejemplo, el modo de permisos permitido y cuáles comandos se bloquean; el capítulo [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html) explica cómo gana la configuración administrada sobre las de usuario y proyecto.
 - **Listas de permitidos y de denegados** para los servidores MCP, los plugins y los **mods** (plugins con código que cambian la interfaz de Claude Code, capítulo 22), y un **sandbox** obligatorio (la caja aislada donde corren los comandos).
-- **Pasarelas** (*gateways*): para que todas las llamadas al modelo pasen por un punto de control de la empresa (por ejemplo, un servidor LiteLLM) o por la pasarela de aplicaciones de Claude que se autoaloja, con inicio de sesión único, modelos por grupo y límites de gasto.
+- **Pasarelas** (*gateways*): para que todas las llamadas al modelo pasen por un punto de control de la empresa (por ejemplo, un servidor LiteLLM). Anthropic tiene la suya, **Claude apps gateway**, que se explica en la sección siguiente.
 - **Proveedores de nube**: Claude Code puede usar los modelos por Amazon Bedrock, Claude Platform on AWS, Google Cloud o Microsoft Foundry (capítulo 28), con asistentes de configuración.
 - **Analíticas y costos**: un panel (Team y Enterprise) y una API de analíticas (Enterprise), el comando `/usage`, los límites de gasto y la telemetría **OpenTelemetry** (un estándar abierto con el que los programas envían registros y métricas a las herramientas de monitoreo de la empresa).
 
 *Diagrama: **Quién controla Claude Code.** Arriba, la consola de administración con su configuración administrada desde el servidor, las listas de permitidos y denegados (MCP, plugins, mods) y el sandbox obligatorio. En el medio, el Claude Code de cada desarrollador, donde la configuración administrada tiene más peso que la de usuario, de proyecto y local. Abajo, el camino hacia el modelo: directo con la cuenta de la empresa, a través de una pasarela con límites de gasto, o por una nube (Bedrock, Platform on AWS, Google Cloud o Foundry).* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-diagrama-3))
 
+## Claude apps gateway: la pasarela propia de Anthropic para Claude Code
+
+El nombre confunde: *Claude apps* suele querer decir «las apps de Claude» (web, escritorio y móvil), pero **Claude apps gateway** (pasarela de aplicaciones de Claude) no es una app ni sirve para crear apps. Es un **servicio que la empresa instala en su propia red**, entre el Claude Code de cada desarrollador y el proveedor del modelo.
+
+> **Imagínalo así.** La recepción de un edificio de oficinas. Los visitantes no tienen llave: muestran su identificación, reciben un pase que vence pronto y suben solo a los pisos permitidos. La llave maestra nunca sale de la recepción, y en el libro queda anotado quién subió y cuánto tiempo estuvo.
+
+**¿Para quién es?** Para organizaciones que deben o prefieren usar los modelos a través de su propio proveedor de nube (Amazon Bedrock, Claude Platform on AWS, Google Cloud o Microsoft Foundry), por ejemplo por exigencias sobre dónde residen los datos. Si no es tu caso, la propia documentación dice que **Claude Enterprise** puede convenir más. La pasarela resuelve cuatro cosas:
+
+- **Credenciales**: la clave de la nube vive solo en la pasarela. Cada desarrollador entra con la cuenta de la empresa por OpenID Connect (SAML y LDAP, otros dos sistemas de inicio de sesión, no sirven aquí) y recibe un pase temporal.
+- **Modelos y reglas por grupo**: los grupos del directorio deciden qué modelos se pueden usar y qué configuración administrada recibe cada equipo.
+- **Límites de gasto**: topes por día, semana o mes para una persona, un grupo o toda la organización. Quien pasa su tope recibe un error (el código 429) hasta que el período se reinicia o alguien lo sube.
+- **Medición y rutas**: envía el consumo a las herramientas de monitoreo de la empresa con OpenTelemetry y, si un proveedor falla, puede pasar a otro sin que nadie cambie nada en su computadora.
+
+*Diagrama: **El camino de un pedido por Claude apps gateway.** De arriba hacia abajo: ① Adrián, que ya entró con la cuenta de la empresa, hace un pedido desde Claude Code; ② la pasarela, dentro de la red de la empresa, revisa su pase temporal, que dice quién es y a qué grupo pertenece (esos datos se leen del directorio al iniciar sesión y cada vez que el pase se renueva); ③ revisa si el modelo está permitido y si queda presupuesto; ④ reenvía el pedido a la nube con la clave que solo ella guarda; ⑤ anota el consumo en el monitoreo de la empresa.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-diagrama-6))
+
+También tiene costos. Alguien debe instalarla y mantenerla: corre en un servidor **Linux**, necesita una base de datos **PostgreSQL** y una dirección privada con HTTPS. Viene dentro del mismo programa `claude`, y se arranca con `claude gateway --config gateway.yaml`. Además, en las sesiones que pasan por ella no funcionan la búsqueda web de Claude Code ni el control remoto, y no llega la configuración que se define en la consola de claude.ai: esa se entrega desde la pasarela. Los [requisitos y las limitaciones](https://code.claude.com/docs/en/claude-apps-gateway) están en la página oficial.
+
+| Pregunta | Claude Enterprise | Claude apps gateway | Otra pasarela (por ejemplo, LiteLLM) |
+|---|---|---|---|
+| ¿Quién la opera? | Anthropic | Tu empresa | Tu empresa |
+| ¿Por dónde va el modelo? | La cuenta de Claude | Tu nube, o la API de Anthropic | Lo que la pasarela soporte |
+| ¿Qué cubre? | Las apps de Claude y Claude Code | Claude Code y, si se habilita, Claude Desktop | Lo que se conecte a ella |
+| ¿Cuándo conviene? | Quieres todo Claude con poca infraestructura | Debes pasar por tu nube y quieres control por grupo | Ya tienes una y cumple |
+
+La empresa de Irene tiene Enterprise y no la necesita. En el laboratorio, Irene hace un ejercicio: ¿qué tope tendría Adrián si Desarrollo pasara por la pasarela?
+
+> **Laboratorio interactivo: ¿Qué tope de gasto se aplica?**
+>
+> Antes de mover nada, apuesta: si Adrián está en dos grupos con topes distintos, ¿vale el más alto o el más bajo? Después cambia los topes de la persona, de sus grupos y de la organización, y mueve lo que ya gastó. Mira cuál tope manda y si el siguiente pedido pasa. Los montos son sintéticos.
+>
+> Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/29-administrar-la-organizacion.html#29-lab-2
+
 ## Analíticas, límites de gasto, centros de costo y OpenTelemetry
 
 Administrar también es mirar. Las **analíticas de uso** (*usage analytics*) de Team y Enterprise muestran la adopción, el costo por modelo y vistas separadas de Chat, Claude Code, Design, Cowork y encuestas. Se exportan a CSV (*Comma-Separated Values*, un archivo de texto que abre Excel) por usuario y modelo, con un día de retraso. En Team solo las ven los propietarios; en Enterprise, los propietarios y los administradores (sin la parte de gasto). Los datos también salen por una **API de analíticas** (solo Enterprise) con claves de lectura que crea únicamente el propietario principal. El **OpenTelemetry** de Cowork envía los eventos de actividad a las herramientas de seguridad y observabilidad de la empresa.
 
-La documentación oficial también lista **informes inteligentes** (*smart reports*), **etiquetas de proyecto** y **centros de costo** (para repartir el gasto por código), y un chat de analíticas para preguntarle a Claude por el uso. El curso no verificó el detalle de estas funciones: están en el índice oficial, y su plan y estado se confirman en la consola.
+Para repartir el gasto y entender el uso hay tres piezas más, todas de Enterprise y para organizaciones elegibles. Las **etiquetas de proyecto** (*project tags*), estables desde el 18 de diciembre de 2026, marcan proyectos, chats y sesiones con un código que la empresa ya usa, como un centro de costo, y muestran la mayor parte del gasto por etiqueta ([guía](https://support.claude.com/en/articles/18251257-track-spend-by-cost-code-with-project-tags)). **Smart Reports MCP** (informes inteligentes, beta y apagado por defecto) deja que quien administra le pregunte a Claude, en un chat, cómo usa Claude la organización ([anuncio](https://claude.com/changelog/smart-reports-mcp)). Y la **API de administración** (*Admin API*) entrega desde el 21 de diciembre las inscripciones y los cursos terminados de Claude Academy ([documentación](https://platform.claude.com/docs/en/manage-claude/academy-enrollments)).
 
 Lo que sí está verificado es la **guía de consumo de Enterprise** (*consumption guide*): los límites de gasto se fijan por organización, por grupo y por persona, hay presupuestos agrupados por grupo, las **alertas** saltan al 75 % y al 90 %, el consumo **se reinicia el día 1 de cada mes a las 00:00 UTC** (hora universal coordinada, la misma en todo el mundo) y, si hay un límite individual, **prevalece sobre el del grupo**. Los límites del ejemplo (ilustrativos, del curso) son estos:
 
@@ -156,7 +189,7 @@ Abre la [guía de consumo de Enterprise](https://support.claude.com/en/articles/
 | Analíticas | Los propietarios | Propietarios y administradores, más la API de analíticas |
 | Escaneo de seguridad de skills, asignación por grupos | No | Sí |
 | Cowork en la nube | Activo por defecto | Apagado por defecto |
-| Duet | Incluido (sin controles de organización documentados) | Beta privada, por solicitud a ventas |
+| Duet | Incluido; un propietario lo enciende o apaga y decide a qué accede | Beta privada, por solicitud a ventas |
 
 Los precios de Team difieren entre la página de precios y los artículos de ayuda, y cambian: la página de precios en `claude.com/pricing` manda, y el capítulo [2](https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html) es el dueño de los planes y los límites.
 
@@ -176,12 +209,15 @@ Los precios de Team difieren entre la página de precios y los artículos de ayu
 - [Centro de seguridad](https://support.claude.com/en/articles/18246629-review-your-organization-s-security-posture-with-the-security-center): cómo se compara tu configuración con la recomendada.
 - [Claude para Intune](https://support.claude.com/en/articles/17203415-set-up-claude-for-intune): la app de iOS gestionada.
 - [Claude Code con Team o Enterprise](https://support.claude.com/en/articles/11845131-use-claude-code-with-your-team-or-enterprise-plan): qué incluye cada plan y cómo se administra.
+- [Claude apps gateway](https://code.claude.com/docs/en/claude-apps-gateway), su [configuración](https://code.claude.com/docs/en/claude-apps-gateway-config), sus [límites de gasto](https://code.claude.com/docs/en/claude-apps-gateway-spend-limits) y su [despliegue](https://code.claude.com/docs/en/claude-apps-gateway-deploy): la pasarela propia.
 - [Guía del administrador de Enterprise (despliegue, configuración y adopción)](https://claude.com/resources/tutorials/claude-enterprise-administrator-guide): el manual oficial de despliegue.
 
 La idea clave: **Se activa por grupos y con propósito: cada interruptor encendido es una capacidad y también un riesgo.**
 
 ### Pruébate
 
+- **¿Claude apps gateway sirve para crear o instalar apps?**
+  Respuesta: No. Es un servicio que la empresa instala en su red para que Claude Code llegue al modelo por su propia nube, con inicio de sesión de la empresa, modelos por grupo y límites de gasto.
 - **¿Cuál es el único rol que puede pedir la exportación de los datos de la organización?**
   Respuesta: El propietario principal (*Primary Owner*): hay uno por organización.
 - **Irene verifica el dominio de la empresa. ¿Esto obliga ya a todos a usar el inicio de sesión único?**
@@ -191,7 +227,7 @@ La idea clave: **Se activa por grupos y con propósito: cada interruptor encendi
 - **¿Cuál es el techo mensual del grupo Desarrollo y qué significa?**
   Respuesta: US$5.000 (25 personas por US$200). Es lo máximo que podría gastar en uso a tarifa de API si todas llegaran a su límite, no lo que se espera que gasten.
 - **¿Qué dos cosas no pudo confirmar el curso sobre la administración de Duet y del acceso completo de las apps de escritorio?**
-  Respuesta: Que Duet no tiene un artículo oficial de administración (en Enterprise es beta privada), y que no se encontró una política con el nombre exacto «acceso completo»; se confirma en la propia consola.
+  Respuesta: Qué controles tiene Duet en Enterprise, donde es beta privada (los de Team sí están documentados), y que no se encontró una política con el nombre exacto «acceso completo»; se confirma en la propia consola.
 
 ### Para investigar
 
