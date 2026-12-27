@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Irene Castaño**, de seguridad y gobierno en la empresa de servicios ficticia (800 empleados, 150.000 clientes, datos todos sintéticos), administra Claude en la organización. Esta semana le llegaron dos solicitudes sobre el mismo tipo de objeto: **Celia Bastidas**, supervisora del centro de atención, quiere compartir con otras cuatro supervisoras un panel que armó con Claude, y **Germán Toledo**, jefe de técnicos, pidió instalar como app de escritorio una herramienta que le avise cuando llegue una orden de trabajo. Los dos hablan de **artefactos** (*artifacts*), y Irene tiene que decidir qué se les permite.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, tal como aparecen en la interfaz, con su traducción la primera vez.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, tal como aparecen en la interfaz, con su traducción la primera vez.
 
 ## La conversación y lo que queda servido en la mesa
 
@@ -29,7 +29,7 @@ Según la ayuda de Anthropic, un artefacto es contenido que Claude hace y que t�
 
 *Diagrama: **De la conversación a la biblioteca.** A la izquierda, la conversación con Claude. En el centro, el artefacto abierto al lado, con las siete plantillas debajo (Docs, Slides y Design, estables según la ayuda y activadas por defecto, aunque la etiqueta varía entre fuentes; Data, para tableros con datos de la empresa, en los planes de pago; Sheets y Whiteboards, estables en todos los planes; Motion, estable solo en Team y Enterprise) y, aparte, 3D Builds, en beta en Pro, Max y Ultra. A la derecha, la biblioteca «Artifacts» donde queda guardado todo. Una nota recuerda que un artefacto empieza privado. Es un esquema, no la interfaz real.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/09-artefactos.html#09-diagrama-1))
 
-Las plantillas y su estado, al 21-12-2026 (los capítulos [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) las explican una por una):
+Las plantillas y su estado, al 26-12-2026 (los capítulos [10](https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html) y [11](https://aaramirez.github.io/funcionalidades-de-claude/11-design-motion-y-data.html) las explican una por una):
 
 | Plantilla | Planes | Estado |
 |---|---|---|

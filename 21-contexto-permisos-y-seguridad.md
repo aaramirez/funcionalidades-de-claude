@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, ya vio en el capítulo [20](https://aaramirez.github.io/funcionalidades-de-claude/20-claude-code-y-sus-superficies.html) que Claude Code lee, edita y ejecuta. Hoy quiere dejar el proyecto `portal-clientes` listo para trabajar con él con tranquilidad: que Claude sepa cómo se prueba el proyecto, que no toque `src/legado/` y que no ejecute nada peligroso sin preguntar.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del proyecto y de la empresa son ejemplos sintéticos, y las cifras de gasto son ilustrativas.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del proyecto y de la empresa son ejemplos sintéticos, y las cifras de gasto son ilustrativas.
 
 ## El manual del proyecto: CLAUDE.md, las reglas por carpeta y la memoria automática
 

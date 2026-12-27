@@ -31,7 +31,7 @@ La diferencia entre el modelo, las apps de Claude (Claude apps), Claude Code y l
 **Laboratorios**
 
 - El mapa interactivo: haz clic en una superficie (web, escritorio, móvil, Excel, Slack, terminal, API) y mira qué funcionalidades tiene y cuáles no
-- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 21 de diciembre de 2026
+- Clasificador de etiquetas: arrastra funcionalidades a estable, beta o vista previa y compara con la documentación del 26 de diciembre de 2026
 
 **La idea clave:** Claude es un modelo; lo que cambia de una puerta a otra es lo que el producto le deja hacer.
 

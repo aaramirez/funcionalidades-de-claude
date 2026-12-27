@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Irene Castaño** es la persona de seguridad y gobierno de la empresa de servicios ficticia, la que administra Claude en la organización: 800 asientos del plan Enterprise, con datos sintéticos como en todo este curso. El comité le pidió una lista corta: de las aplicaciones de la empresa, ¿cuáles puede leer Claude y en cuáles puede escribir? Su respuesta de partida es conservadora: los conectores de **Microsoft 365** (correo, calendario y archivos) y de **Slack** (el chat interno) quedan aprobados para todos, y el resto no se enciende sin una razón. Para decidirlo bien necesita entender qué es un conector, qué permisos hereda Claude y quién puede cambiarlos.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva enlace es explicación de este curso.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva enlace es explicación de este curso.
 
 ## Un enchufe universal: qué es MCP sin tecnicismos
 

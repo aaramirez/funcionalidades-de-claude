@@ -13,9 +13,9 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 > Versión en Markdown de la página, para leerla con un asistente de IA. Los laboratorios y diagramas interactivos están en https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html.
 
-Quien llega al final de este curso tiene un problema agradable: hay más de sesenta funcionalidades y casi todas parecen servir para casi todo. Este capítulo no explica nada nuevo; las ordena. Cada funcionalidad ya tuvo su capítulo, y aquí se compara con las demás por lo que más importa al elegir: qué hace, en qué plan está, en qué estado está y dónde se lee su documentación. Los datos salen de la documentación oficial de Anthropic y reflejan el estado al 21 de diciembre de 2026.
+Quien llega al final de este curso tiene un problema agradable: hay más de sesenta funcionalidades y casi todas parecen servir para casi todo. Este capítulo no explica nada nuevo; las ordena. Cada funcionalidad ya tuvo su capítulo, y aquí se compara con las demás por lo que más importa al elegir: qué hace, en qué plan está, en qué estado está y dónde se lee su documentación. Los datos salen de la documentación oficial de Anthropic y reflejan el estado al 26 de diciembre de 2026.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Las reglas del árbol de decisión y los casos son una explicación del curso, no una recomendación oficial de Anthropic.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Las reglas del árbol de decisión y los casos son una explicación del curso, no una recomendación oficial de Anthropic.
 
 ## El mapa completo: cada funcionalidad del curso en una sola tabla con su plan, su estado y su documentación
 
@@ -192,13 +192,13 @@ La decisión de fondo es si necesitas **una persona usando Claude** (las apps y 
 
 > **Laboratorio interactivo: El árbol de decisión**
 >
-> Responde cuatro preguntas: qué quieres lograr, dónde están los datos (incluida la opción «en Slack»), para quién es y qué plan tienes. Con «que se adelante y me avise» sale Duet, y Claude Tag solo si la pregunta viene de un canal de Slack. El laboratorio busca la primera regla que coincide y muestra la funcionalidad recomendada, la alternativa, el estado de cada una, el enlace al capítulo y a la documentación oficial. Si la recomendada no está en tu plan, el resultado pasa a la alternativa y te avisa. Las reglas son una explicación del curso y los planes y estados son del 21-12-2026.
+> Responde cuatro preguntas: qué quieres lograr, dónde están los datos (incluida la opción «en Slack»), para quién es y qué plan tienes. Con «que se adelante y me avise» sale Duet, y Claude Tag solo si la pregunta viene de un canal de Slack. El laboratorio busca la primera regla que coincide y muestra la funcionalidad recomendada, la alternativa, el estado de cada una, el enlace al capítulo y a la documentación oficial. Si la recomendada no está en tu plan, el resultado pasa a la alternativa y te avisa. Las reglas son una explicación del curso y los planes y estados son del 26-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-lab-1
 
 > **Laboratorio interactivo: La tabla completa filtrable**
 >
-> Filtra las funcionalidades por plan, superficie, estado, tipo o grupo de la empresa ficticia, y mira cuántas quedan. Con el filtro de grupo solo aparece lo que Irene decidió: lo que no se menciona en el ejemplo figura como «no definido», no como prohibido. Prueba, por ejemplo, el grupo «Técnicos» y compara con «Desarrollo»: la lectura te recuerda que Germán está en el piloto de Duet y en Técnicos, y que por eso tiene Duet aunque Técnicos no tenga Cowork. Los datos son del 21-12-2026.
+> Filtra las funcionalidades por plan, superficie, estado, tipo o grupo de la empresa ficticia, y mira cuántas quedan. Con el filtro de grupo solo aparece lo que Irene decidió: lo que no se menciona en el ejemplo figura como «no definido», no como prohibido. Prueba, por ejemplo, el grupo «Técnicos» y compara con «Desarrollo»: la lectura te recuerda que Germán está en el piloto de Duet y en Técnicos, y que por eso tiene Duet aunque Técnicos no tenga Cowork. Los datos son del 26-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/32-que-uso-para-que.html#32-lab-2
 

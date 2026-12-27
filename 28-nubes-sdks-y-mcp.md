@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar** es desarrollador de backend de la empresa de servicios ficticia, la que vende un servicio por suscripción a hogares y pequeños comercios. Después de usar Claude Code y la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude) directa (capítulos 20 a 27), le llega una pregunta de compras y de seguridad: «¿Podemos contratar Claude dentro de la nube donde ya tenemos factura, usuarios y permisos, en lugar de abrir otra cuenta con otro proveedor?». La respuesta corta es que sí, por varias puertas. La respuesta útil es una tabla de qué funcionalidades llegan por cada una, y de eso trata este capítulo. Es un capítulo para quien desarrolla: hay nombres de bibliotecas, un par de fragmentos de código y comandos de terminal, todos explicados.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, y las nubes todavía más, porque cada una tiene su propio calendario. Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces.
 
 ## Comprar en la tienda de la marca o en el supermercado: por qué existen las nubes
 
@@ -36,7 +36,7 @@ Una regla de oro para todo el capítulo: **quien opera decide qué funciones hay
 AWS tiene tres formas de dar Claude, y los nombres se parecen tanto que conviene separarlas desde el principio.
 
 - **Claude in Amazon Bedrock**, o `bedrock-mantle` por el nombre de su punto de acceso (*endpoint*). Es la versión nueva: la opera AWS en su infraestructura y, según la documentación, el personal de Anthropic no tiene acceso a esa infraestructura de inferencia. Usa la **Messages API** (la misma forma de pedido de la API directa) en la ruta `/anthropic/v1/messages`. Se abrió a todos los clientes el 16 de abril de 2026. Te identificas con permisos de AWS: un rol de servicio de Bedrock, un rol asumido con **IAM** (*Identity and Access Management*, gestión de identidades y accesos) o una clave de Bedrock como último recurso.
-- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2, Claude Mythos 5.2 y, al 21 de diciembre de 2026, Claude Opus 5.6 y Claude Sonnet 5.6 se sirven en Bedrock solo aquí, con identificadores como `global.anthropic.claude-opus-5-6`.
+- **Amazon Bedrock heredada**, o `bedrock-runtime`. Es la forma antigua de pedir (las operaciones `InvokeModel` y `Converse`). Sigue disponible y tiene algo que la nueva no tiene: Claude Fable 5.2, Claude Mythos 5.2 y, al 26 de diciembre de 2026, Claude Opus 5.6 y Claude Sonnet 5.6 se sirven en Bedrock solo aquí, con identificadores como `global.anthropic.claude-opus-5-6`.
 - **Claude Platform on AWS**, lanzada el 11 de mayo de 2026. Aquí **Anthropic opera la plataforma completa dentro de AWS**: te identificas con AWS o con una clave, y se factura por AWS Marketplace. Es la puerta de «quiero lo de la tienda de la marca, pero pagando por mi cuenta de AWS».
 
 La diferencia entre la primera y la tercera es la pregunta que más se repite. La nueva de Bedrock es la que da más aislamiento (AWS opera, nadie de Anthropic entra), y a cambio pierde funciones. Claude Platform on AWS trae casi todo, porque la opera Anthropic, y a cambio la operación es de Anthropic, aunque la factura sea de AWS.
@@ -81,7 +81,7 @@ El laboratorio de este capítulo parte de esta misma tabla. Escribe lo que tu pr
 
 > **Laboratorio interactivo: ¿Qué nube?**
 >
-> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 21-12-2026.
+> Elige dónde tiene su cuenta principal la empresa (AWS, Google Cloud, Microsoft Azure o ninguna en particular) y marca las funcionalidades que necesitas. La tabla cruza cada necesidad con las seis puertas: verde si la oferta la tiene, rojo si no, gris si hay que consultar la documentación. La lectura dice qué puertas cubren todo lo marcado, cuáles quedan descartadas y por qué, y si alguna necesita confirmación. Los datos son los de la documentación oficial del 26-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/28-nubes-sdks-y-mcp.html#28-lab-1
 
@@ -204,7 +204,7 @@ curl -s -o /dev/null -w "%{http_code}" -L https://modelcontextprotocol.io/specif
 
 ## Comparación: la API directa frente a cada nube
 
-Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial, al 21 de diciembre de 2026, sobre quién opera, cómo se factura y qué se pierde.
+Esta es la tabla para llevar a la reunión de compras y de seguridad. Resume lo que dice la documentación oficial, al 26 de diciembre de 2026, sobre quién opera, cómo se factura y qué se pierde.
 
 | Puerta | Quién la opera | Cómo te identificas | Cómo se factura | Qué cambia o falta |
 |---|---|---|---|---|

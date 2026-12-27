@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, debe migrar 30 módulos de `portal-clientes` que usan `clienteHttpViejo` para que usen `fetch`, la función estándar del lenguaje. Cada módulo es un cambio pequeño y parecido. Hacerlo en una sola sesión tarda; repartirlo en varias parece obvio. Este capítulo muestra qué opciones hay, qué cuestan y cómo no perder el control.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Varias funciones de este capítulo están en vista previa o son experimentales: se dice en cada una. Los datos del proyecto son ejemplos sintéticos.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Varias funciones de este capítulo están en vista previa o son experimentales: se dice en cada una. Los datos del proyecto son ejemplos sintéticos.
 
 ## De un programador a un equipo: cuándo conviene repartir el trabajo
 

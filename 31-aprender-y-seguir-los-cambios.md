@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 El primer lunes de cada mes, **Irene Castaño** reúne durante quince minutos a quienes en la empresa de servicios ficticia más usan Claude. **Celia Bastidas** trae lo que leyó en el centro de ayuda; **Óscar Lizarazo**, lo que vio en el registro de cambios sobre Claude para Excel; **Germán Toledo**, la página de estado, porque una mañana la aplicación no respondía en plena visita; y **Adrián Cuéllar**, las notas de versión de la **API** (*Application Programming Interface*, la puerta por la que los programas usan Claude). La regla es una sola: lo que alguien dice que «Claude hace» se anota con la fuente y la fecha, y se descarta si la fuente no es oficial. Este capítulo es la lista de esas fuentes y el método para usarlas.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia que en este capítulo es el tema: todo lo que dice el curso sobre el producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y cuando leas esto algo ya habrá cambiado. La [documentación vigente y el registro de cambios](https://claude.com/changelog) mandan sobre cualquier texto, incluido este.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia que en este capítulo es el tema: todo lo que dice el curso sobre el producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, y cuando leas esto algo ya habrá cambiado. La [documentación vigente y el registro de cambios](https://claude.com/changelog) mandan sobre cualquier texto, incluido este.
 
 ## Un producto que cambia cada semana: cómo no quedarse con información vieja
 
@@ -112,7 +112,7 @@ Cada capítulo de este curso trae al final una lista de **documentación oficial
 
 1. **Identifica la afirmación** («Duet está en vista previa», «Pro cuesta US$20 al mes»).
 2. **Elige la fuente que corresponde** a lo que afirmas: el precio, en la página de precios; el estado de una función, en el registro de cambios o en su artículo; un modelo, en la documentación de la plataforma; que el servicio funcione, en la página de estado.
-3. **Lee la fecha de la fuente** y compárala con la del curso (21 de diciembre de 2026).
+3. **Lee la fecha de la fuente** y compárala con la del curso (26 de diciembre de 2026).
 4. **Busca el nombre de la función en el registro de cambios**: si hubo una entrada después de esa fecha, esa entrada manda.
 5. **Si sigue la duda, pruébalo** en tu propia cuenta con datos de ejemplo, y anota el plan que tienes: una función puede existir y no estar en tu plan.
 
@@ -120,7 +120,7 @@ Cada capítulo de este curso trae al final una lista de **documentación oficial
 
 > **Laboratorio interactivo: Detective de novedades**
 >
-> Hay seis afirmaciones sobre Claude, algunas ya no vigentes. Para cada una, elige en qué fuente oficial la comprobarías y si sigue vigente, y pulsa «Comprobar». El laboratorio dice si elegiste la fuente adecuada, qué decía la fuente el 21-12-2026 y por qué las demás fuentes no responden esa pregunta. Al final cuenta tus aciertos.
+> Hay seis afirmaciones sobre Claude, algunas ya no vigentes. Para cada una, elige en qué fuente oficial la comprobarías y si sigue vigente, y pulsa «Comprobar». El laboratorio dice si elegiste la fuente adecuada, qué decía la fuente el 26-12-2026 y por qué las demás fuentes no responden esa pregunta. Al final cuenta tus aciertos.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/31-aprender-y-seguir-los-cambios.html#31-lab-1
 

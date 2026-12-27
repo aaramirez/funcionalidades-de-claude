@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Óscar Lizarazo** es analista de finanzas en la empresa de servicios ficticia. Tiene abierto el presupuesto 2027, una hoja con cuatro supuestos: **150.000 clientes** al inicio, **2.500 altas** al mes, **1,5 % de bajas** mensuales y una tarifa de **US$30** con un alza del 5 % en abril. La directora de operaciones le pidió ver qué pasa si las bajas suben a 2,0 %. Hasta hoy, Óscar cambiaba la celda, revisaba a mano que todo se recalculara y armaba el resumen en otra aplicación. Con Claude dentro de Excel puede pedirlo en la barra lateral, sin copiar nada. Este capítulo trata de esa idea: en vez de llevarle los papeles al asistente, llevar al asistente al escritorio.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de Óscar son sintéticos, como todos los del curso.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de Óscar son sintéticos, como todos los del curso.
 
 ## Llevar al asistente a tu escritorio en vez de llevarle los papeles
 

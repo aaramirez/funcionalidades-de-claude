@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar** es desarrollador de backend de la empresa de servicios ficticia (800 empleados, 150.000 clientes). Trabaja en `portal-clientes`, un proyecto de TypeScript sobre Node.js. Esta mañana falló una prueba: la función `proximaFechaDeCobro`, en `src/facturacion/fechas.ts`, devuelve el 31 de febrero para un cliente que paga el día 31. Hasta ahora usaba Claude como asistente de conversación; hoy quiere que *trabaje dentro del proyecto*. Para eso existe **Claude Code**.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva fuente es una explicación propia del curso. Los datos de Adrián, del portal y de la empresa son ejemplos sintéticos.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Lo que no lleva fuente es una explicación propia del curso. Los datos de Adrián, del portal y de la empresa son ejemplos sintéticos.
 
 ## Un programador que lee el proyecto, propone, ejecuta y corrige: el bucle del agente
 

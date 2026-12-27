@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Óscar Lizarazo** es analista de finanzas en la empresa de servicios ficticia. Esta semana prepara el cierre de cobros de noviembre: 150.000 clientes, una tarifa promedio de US$30, US$4,50 millones facturados. Lleva una conversación larguísima con Claude, con tres hojas de cálculo adjuntas, el modelo más potente y el **esfuerzo** (*effort*, cuánta atención le pone Claude a cada respuesta) en su nivel más alto, «Max» (que no es el plan Max: es un ajuste de la conversación). De pronto aparece un aviso de que se acerca al límite. Óscar se pregunta si hizo algo mal. No: pidió mucho, y Claude gasta según lo que se le pide. Hasta el 30 de noviembre la empresa estaba en un piloto con el plan **Team**, para 40 personas. El 1 de diciembre migró al plan **Enterprise**, con 800 asientos. Este capítulo explica qué cambió, con los planes y los límites de Claude, para que Óscar (y tú) sepan qué mirar.
 
-**Actualizado al 21 de diciembre de 2026.** Lo que se dice aquí del producto se verificó en la documentación oficial el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Los precios son de Estados Unidos, en dólares, leídos el 16 de diciembre de 2026 en [`claude.com/pricing`](https://claude.com/pricing). Planes, cifras y nombres cambian; la página oficial vigente manda.
+**Actualizado al 26 de diciembre de 2026.** Lo que se dice aquí del producto se verificó en la documentación oficial el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Los precios son de Estados Unidos, en dólares, leídos el 16 de diciembre de 2026 en [`claude.com/pricing`](https://claude.com/pricing). Planes, cifras y nombres cambian; la página oficial vigente manda.
 
 ## Un plan de celular con minutos: por qué Claude mide el uso y no los mensajes
 
@@ -91,7 +91,7 @@ Para sentir cómo los modelos y el esfuerzo mueven el consumo, usa el simulador.
 
 > **Laboratorio interactivo: Simulador de consumo**
 >
-> Elige el modelo, el esfuerzo, cuántos mensajes tiene la conversación y cuántos PDF adjuntas, y mira cuánto gasta la tarea. La lectura te dice los tokens, el costo a tarifa de API del 21-12-2026, cuánto de la sesión de 5 horas y de la semana consume en el plan que elijas, y cuántas tareas como esa le caben al mes a una persona del grupo de Enterprise que elijas. El tamaño de las sesiones y las semanas es una escala inventada del curso: Anthropic no publica cuánto es un límite, solo cuántas veces el de Pro.
+> Elige el modelo, el esfuerzo, cuántos mensajes tiene la conversación y cuántos PDF adjuntas, y mira cuánto gasta la tarea. La lectura te dice los tokens, el costo a tarifa de API del 26-12-2026, cuánto de la sesión de 5 horas y de la semana consume en el plan que elijas, y cuántas tareas como esa le caben al mes a una persona del grupo de Enterprise que elijas. El tamaño de las sesiones y las semanas es una escala inventada del curso: Anthropic no publica cuánto es un límite, solo cuántas veces el de Pro.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/02-planes-y-limites.html#02-lab-1
 

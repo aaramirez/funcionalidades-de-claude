@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Irene Castaño**, de seguridad y gobierno en la empresa de servicios ficticia, prepara una página de una hoja que se va a enviar a las 800 personas con Claude: «Antes de pegar un dato, pregúntate en qué cuenta estás». Detrás de esa frase hay decisiones de contrato, de configuración y de política que este capítulo desarma. No necesitas saber de seguridad informática para seguirlo; si quieres la teoría de fondo, está en los cursos hermanos «Protección de datos» y «Seguridad informática».
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto y de las políticas se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana y las políticas se actualizan (por ejemplo, la política de uso cambió el 8 de diciembre de 2026). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de seguridad y cumplimiento. Este capítulo explica, no da asesoría legal: las decisiones de cumplimiento se toman con quien corresponda en tu empresa.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto y de las políticas se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana y las políticas se actualizan (por ejemplo, la política de uso cambió el 8 de diciembre de 2026). Manda la documentación vigente sobre este texto, y el [registro de cambios](https://claude.com/changelog) etiqueta las novedades de seguridad y cumplimiento. Este capítulo explica, no da asesoría legal: las decisiones de cumplimiento se toman con quien corresponda en tu empresa.
 
 ## Términos de consumidor y términos comerciales: por qué tu cuenta personal y la de la empresa no son lo mismo
 
@@ -125,7 +125,7 @@ También existe la colección de **Salvaguardas** (*Safeguards*) del centro de a
 
 > **Laboratorio interactivo: ¿Adónde va lo que escribo?**
 >
-> Elige el plan, el tipo de conversación y, donde corresponda, el ajuste o el acuerdo de retención, y mira cuatro respuestas: si se guarda y por cuánto tiempo, quién puede verla, si puede usarse para entrenar y cuál es la regla de la empresa ficticia para pegar un dato de un cliente. Solo se muestran las opciones que existen en el plan elegido. Los datos son los de la documentación oficial del 21-12-2026 y no incluyen cifras de retención del consumidor, que no se pudieron confirmar.
+> Elige el plan, el tipo de conversación y, donde corresponda, el ajuste o el acuerdo de retención, y mira cuatro respuestas: si se guarda y por cuánto tiempo, quién puede verla, si puede usarse para entrenar y cuál es la regla de la empresa ficticia para pegar un dato de un cliente. Solo se muestran las opciones que existen en el plan elegido. Los datos son los de la documentación oficial del 26-12-2026 y no incluyen cifras de retención del consumidor, que no se pudieron confirmar.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html#30-lab-1
 

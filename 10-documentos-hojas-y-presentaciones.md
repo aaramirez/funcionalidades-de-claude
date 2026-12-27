@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Celia Bastidas**, supervisora del centro de atención de la empresa de servicios ficticia (90 agentes, unos 40.000 contactos al mes, datos todos sintéticos), tiene esta semana cuatro entregables distintos. Una guía para responder reclamos que revisarán otras supervisoras, un seguimiento con cifras, una presentación corta para la directora de operaciones y un esquema del recorrido de un reclamo. Antes los habría hecho en cuatro programas distintos y los habría mandado por correo. Hoy puede hacerlos en la misma conversación con Claude.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia que vale para todo el capítulo: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que manda la documentación vigente y el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Los nombres de botones y menús van en inglés, como aparecen en la interfaz, con su traducción la primera vez.
 
 ## Escribir a cuatro manos con un colega que nunca se cansa: las plantillas de artefacto
 
@@ -35,7 +35,7 @@ El laboratorio siguiente reproduce esa decisión con los entregables de Celia.
 
 > **Laboratorio interactivo: ¿Qué plantilla uso?**
 >
-> Elige qué necesitas entregar, a quién y cómo se va a editar, y mira la plantilla recomendada, la alternativa, su estado al 21-12-2026 y qué advertencia conviene tener presente (por ejemplo, que 3D Builds es beta o que un enlace abierto solo deja ver).
+> Elige qué necesitas entregar, a quién y cómo se va a editar, y mira la plantilla recomendada, la alternativa, su estado al 26-12-2026 y qué advertencia conviene tener presente (por ejemplo, que 3D Builds es beta o que un enlace abierto solo deja ver).
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/10-documentos-hojas-y-presentaciones.html#10-lab-1
 

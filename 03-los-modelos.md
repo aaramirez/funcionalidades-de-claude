@@ -17,7 +17,7 @@ Es la semana del 14 de diciembre de 2026 en la empresa de servicios ficticia. **
 
 Los modelos y su ventana de contexto son tema de este capítulo. Cómo funciona por dentro un modelo de lenguaje (los **tokens**, que son los trozos de texto en que divide lo que lee y escribe; el entrenamiento; las alucinaciones) lo trata el curso [«IA generativa»](https://aaramirez.github.io/ia-generativa/) (la IA es la inteligencia artificial). Los precios de la **API** (*Application Programming Interface*, la puerta por la que los programas le hacen pedidos a Claude) se leen aquí en la tabla de comparación, y el capítulo [25](https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html) los desarrolla.
 
-**Actualizado al 21 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, y los nombres de los modelos cambian rápido (los cuatro modelos vigentes se lanzaron entre octubre y diciembre de 2026). Si algo difiere, manda el [registro de cambios](https://claude.com/changelog) y la página oficial de cada modelo.
+**Actualizado al 26 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026, y los nombres de los modelos cambian rápido (los cuatro modelos vigentes se lanzaron entre octubre y diciembre de 2026). Si algo difiere, manda el [registro de cambios](https://claude.com/changelog) y la página oficial de cada modelo.
 
 ## Cuatro cocineros con distinta experiencia y distinta velocidad
 
@@ -25,7 +25,7 @@ En una cocina trabajan cuatro cocineros. Hay un **chef de alta cocina**, el más
 
 > **Imagínalo así.** Los cuatro cocineros. **Fable 5.2** es el chef de alta cocina; **Opus 5.6**, el jefe de cocina; **Sonnet 5.6**, el cocinero de línea; **Haiku 5.5**, el ayudante veloz. Es una analogía de este curso, no una clasificación de Anthropic. Se elige por el plato (la tarea), no por el prestigio.
 
-Esto es lo que dice la documentación oficial de los cuatro modelos vigentes al 21 de diciembre de 2026. Los cuatro leen texto e imágenes, escriben texto, tienen una **ventana de contexto** (*context window*, lo que caben leyendo a la vez) de un millón de tokens y pueden escribir hasta 128.000 tokens de una vez. Su conocimiento fiable llega hasta junio de 2026 en Fable 5.2 y Haiku 5.5, y hasta octubre de 2026 en Opus 5.6 y Sonnet 5.6:
+Esto es lo que dice la documentación oficial de los cuatro modelos vigentes al 26 de diciembre de 2026. Los cuatro leen texto e imágenes, escriben texto, tienen una **ventana de contexto** (*context window*, lo que caben leyendo a la vez) de un millón de tokens y pueden escribir hasta 128.000 tokens de una vez. Su conocimiento fiable llega hasta junio de 2026 en Fable 5.2 y Haiku 5.5, y hasta octubre de 2026 en Opus 5.6 y Sonnet 5.6:
 
 - **Claude Fable 5.2**: el más capaz abierto a todos. Lanzado el 9 de noviembre de 2026. Piensa siempre: su pensamiento no se puede apagar (se explica más abajo; en la API se llama *adaptive thinking*, pensamiento adaptativo). Pide retención de datos de 30 días: no es compatible con la retención cero clásica (*ZDR*, *Zero Data Retention*, un acuerdo por contrato para que no se guarden los datos) (el capítulo [30](https://aaramirez.github.io/funcionalidades-de-claude/30-datos-privacidad-y-seguridad.html) lo explica).
 - **Claude Opus 5.6**: la recomendación general de la documentación para «la mayoría de las cargas», pensado para trabajos largos de programación y de oficina. [Lanzado el 21 de diciembre de 2026](https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6). También pide retención de 30 días, salvo en las organizaciones que califican para usarlo con retención cero; para los planes Free, Pro, Max y Ultra [no cambia nada](https://claude.com/changelog/claude-opus-5-6-data-retention).
@@ -42,7 +42,7 @@ Una pregunta frecuente es qué significan los números. «5.6» es el número de
 
 Los modelos viejos no desaparecen de un día para otro. La documentación de la plataforma (la de la API) mantiene una tabla de estado con tres situaciones:
 
-- **Activos**. Siguen respondiendo, con una fecha mínima de retiro (*retirement*). Al 21 de diciembre de 2026 están, entre otros, Fable 5.1 y Fable 5, Opus 5.5, Opus 5, Opus 4.8, 4.7 y 4.6, Sonnet 5.5, Sonnet 5 y Sonnet 4.6, y Haiku 4.5.
+- **Activos**. Siguen respondiendo, con una fecha mínima de retiro (*retirement*). Al 26 de diciembre de 2026 están, entre otros, Fable 5.1 y Fable 5, Opus 5.5, Opus 5, Opus 4.8, 4.7 y 4.6, Sonnet 5.5, Sonnet 5 y Sonnet 4.6, y Haiku 4.5.
 - **Deprecados** (*deprecated*): ya se anunció que se van, pero todavía responden. Opus 4.5 se declaró deprecado el 23 de noviembre de 2026 y se retira el 22 de enero de 2027.
 - **Retirados** (*retired*): ya no responden; las solicitudes devuelven un error 404. Sonnet 4.5 se retiró el 30 de noviembre de 2026, Opus 4.1 el 5 de agosto y Opus 4 y Sonnet 4 el 15 de junio.
 
@@ -50,7 +50,7 @@ Así se anuncia un retiro: primero aparece en la página de [deprecaciones de mo
 
 Hay además una familia de acceso restringido: **Claude Mythos** (la versión 5.2 está disponible para organizaciones verificadas, por ejemplo las del Programa de Verificación en Ciberseguridad). No está en los planes de las apps ni se contrata como los otros: es una excepción para casos específicos.
 
-*Diagrama: **La vida de un modelo.** Una línea de tiempo con cuatro estados: lanzado, activo, deprecado (con una flecha «se anuncia en la página de deprecaciones y en el registro de cambios») y retirado (las solicitudes dan error 404). Debajo, ejemplos del 21 de diciembre de 2026: Sonnet 5.6 está activo; Opus 4.5 se declaró deprecado el 23 de noviembre y se retira el 22 de enero de 2027; Sonnet 4.5 se retiró el 30 de noviembre. Al lado, una caja aparte para Mythos: acceso limitado a organizaciones verificadas.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-2))
+*Diagrama: **La vida de un modelo.** Una línea de tiempo con cuatro estados: lanzado, activo, deprecado (con una flecha «se anuncia en la página de deprecaciones y en el registro de cambios») y retirado (las solicitudes dan error 404). Debajo, ejemplos del 26 de diciembre de 2026: Sonnet 5.6 está activo; Opus 4.5 se declaró deprecado el 23 de noviembre y se retira el 22 de enero de 2027; Sonnet 4.5 se retiró el 30 de noviembre. Al lado, una caja aparte para Mythos: acceso limitado a organizaciones verificadas.* ([ver el diagrama](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-diagrama-2))
 
 ## El selector de modelos y el cambio automático de modelo en una conversación
 
@@ -119,7 +119,7 @@ Dos notas. La velocidad es una clasificación cualitativa de este curso a partir
 
 > **Laboratorio interactivo: Elige el modelo**
 >
-> Elige una de diez tareas del trabajo de la empresa ficticia, y después un modelo y un esfuerzo. El laboratorio estima la calidad (si el modelo alcanza para esa tarea), el tiempo y el costo a tarifa de API del 21-12-2026, y te dice cuál es la combinación más barata que da una calidad buena. Las dificultades y las velocidades son estimaciones del curso, no mediciones: sirven para ver la idea de que más modelo y más esfuerzo no siempre es mejor.
+> Elige una de diez tareas del trabajo de la empresa ficticia, y después un modelo y un esfuerzo. El laboratorio estima la calidad (si el modelo alcanza para esa tarea), el tiempo y el costo a tarifa de API del 26-12-2026, y te dice cuál es la combinación más barata que da una calidad buena. Las dificultades y las velocidades son estimaciones del curso, no mediciones: sirven para ver la idea de que más modelo y más esfuerzo no siempre es mejor.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html#03-lab-1
 

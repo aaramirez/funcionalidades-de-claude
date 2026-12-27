@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Germán Toledo** coordina a los técnicos en la calle de la empresa ficticia (datos inventados): 120 técnicos, unas 9.000 visitas al mes. Su día empieza antes de llegar a la oficina, con el correo de los proveedores y los mensajes de Slack de los jefes de zona. La empresa entró a la **beta privada de Duet para Enterprise** con un piloto de **10 personas**, y Germán es una de ellas. Duet es distinto de lo que viste hasta ahora: no es una conversación a la que tú le pides cosas, sino un asistente que te escribe primero.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia, una sola vez: lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026, Claude cambia cada semana y la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué se movió desde entonces. Lo marcado como «explicación del curso» o «inferencia» no es una afirmación de Anthropic.
 
 ## El asistente que llega antes que tú y te dice qué necesita tu atención
 

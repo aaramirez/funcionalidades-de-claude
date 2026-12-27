@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Celia Bastidas** supervisa el centro de atención de la empresa de servicios ficticia: 90 agentes, unos 40.000 contactos al mes por teléfono, chat y correo. Hoy tiene tres reclamos para resolver. **R1**: un cobro duplicado de noviembre (dos cargos de US$30). **R2**: una visita técnica que no se hizo (el cliente esperó toda la mañana del 9 de diciembre). **R3**: un cambio de plan sin aviso del nuevo precio (de US$30 a US$36). Abre Claude, copia el primer reclamo y escribe: «Respóndele al cliente». Recibe una carta educada, correcta y vacía: «Lamentamos los inconvenientes, revisaremos su caso». Podría ser la respuesta a cualquier reclamo de cualquier empresa. Lo que le falta no es un mejor modelo: es un mejor pedido. Los datos son inventados, como todos los de la empresa.
 
-**Actualizado al 21 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué cambió.
+**Actualizado al 26 de diciembre de 2026.** Lo que se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana: la documentación vigente manda sobre este texto, y el [registro de cambios](https://claude.com/changelog) dice qué cambió.
 
 ## Pedirle a Claude como a un colega nuevo: contexto, tarea, formato y ejemplos
 

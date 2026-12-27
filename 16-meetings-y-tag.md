@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 Hasta ahora, Claude era una conversación entre una persona y el asistente. En este capítulo, Claude entra a lugares donde hay más gente. **Celia Bastidas**, supervisora del centro de atención de la empresa de servicios ficticia (90 agentes, unos 40.000 contactos al mes), escribe en el canal de Atención de Slack: «@Claude, resume los reclamos de cobro duplicado de esta semana». La respuesta aparece en el hilo, y la ve el equipo de Atención (95 personas en el grupo). Y **Óscar Lizarazo**, de finanzas, invita a Claude a la reunión de seguimiento del presupuesto 2027, en Google Meet, para que tome notas y deje las tareas por escrito.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de la empresa son ficticios.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos de la empresa son ficticios.
 
 ## Un integrante más del equipo, visible para todos
 

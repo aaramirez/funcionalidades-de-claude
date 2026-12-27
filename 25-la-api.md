@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar**, desarrollador de backend de la empresa de servicios ficticia, tiene una propuesta para la directora de operaciones: un programa que cada mes lea los **40.000 contactos** del centro de atención (teléfono, chat y correo) y deje un resumen de cada uno para el tablero de la supervisión. Cada contacto, ya transcrito, pesa unos 2.500 *tokens* de entrada, y el resumen unos 500 *tokens* de salida. En el chat de Claude eso no se puede hacer: haría falta que una persona pegara 40.000 textos. Para eso existe la **Claude API**, la puerta por la que un programa le habla a Claude. Este capítulo sigue el camino de Adrián hasta una pregunta que debe responder antes de empezar: ¿cuánto cuesta? El que sigue, [el 26](https://aaramirez.github.io/funcionalidades-de-claude/26-herramientas-mcp-y-skills-en-la-api.html), agrega las herramientas, y el [27](https://aaramirez.github.io/funcionalidades-de-claude/27-agentes-sdk-y-managed-agents.html), los agentes.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto, incluidos los precios (de Estados Unidos, en dólares, vigentes al 21 de diciembre de 2026), se verificó en la documentación oficial de Anthropic ese día y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) y las [notas de versión de la API](https://platform.claude.com/docs/en/release-notes/overview) dicen qué es nuevo.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia, una sola vez. Lo que aquí se dice del producto, incluidos los precios (de Estados Unidos, en dólares, vigentes al 26 de diciembre de 2026), se verificó en la documentación oficial de Anthropic ese día y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, y la documentación vigente manda sobre este texto: el [registro de cambios](https://claude.com/changelog) y las [notas de versión de la API](https://platform.claude.com/docs/en/release-notes/overview) dicen qué es nuevo.
 
 ## La ventanilla: qué es una API
 
@@ -145,6 +145,7 @@ Alrededor de ese núcleo hay funciones que se agregan al pedido, casi todas esta
 - **Pensamiento adaptativo** (*adaptive thinking*): Claude decide si piensa y cuánto antes de responder. En Fable 5 y posteriores, en Opus 5.5 y 5.6 y en Sonnet 5.6 está siempre activo: los pedidos que intentan apagarlo o fijar un presupuesto manual de *tokens* devuelven error 400 (en Sonnet 5.6 también el ajuste `between_tools`, que en Sonnet 5.5 quitaba el pensamiento inicial). El pensamiento se ve resumido solo si lo pides (`thinking.display`), y en Opus 5.6 y Sonnet 5.6 cada resumen llega de una sola vez, al terminar de razonar, mientras la respuesta sigue llegando por partes. Para mostrar avance, existen en beta los [títulos de pensamiento](https://platform.claude.com/docs/en/build-with-claude/thinking/titles) (`display: "titles"`), frases cortas sobre lo que Claude está haciendo.
 - **Esfuerzo** (*effort*): `output_config.effort`, de `low` a `max`, controla cuántos *tokens* gasta Claude. Por defecto es `medium` en Opus 5.6, Sonnet 5.6 y Haiku 5.5, y `high` en Fable 5.2. Es la misma perilla del selector del chat, capítulo [3](https://aaramirez.github.io/funcionalidades-de-claude/03-los-modelos.html).
 - **Salidas estructuradas** (*structured outputs*): la respuesta sale como un JSON que sigue un esquema que defines, estables desde enero de 2026. En Opus 5.6 y Sonnet 5.6 la API **ya no garantiza** que cumpla el esquema: en casos raros la respuesta termina con `stop_reason: "schema_enforcement_failed"` (en Amazon Bedrock llega, por ahora, un error 400), y el programa debe descartarla y manejar ese caso ([qué hacer](https://platform.claude.com/docs/en/build-with-claude/structured-outputs/troubleshooting)). Para el tablero de Adrián, un esquema con `motivo`, `resuelto` y `pendiente` evita tener que «leer» un párrafo.
+- **Mensajes reanudables** (*Resumable Messages*, **beta** desde el 22 de diciembre de 2026): si una respuesta larga se corta porque llegó a `max_tokens` o al tiempo máximo del servidor, la API puede devolver una **ficha de reanudación** (*resumption token*). Tu programa la manda de vuelta y Claude sigue desde donde quedó, en vez de empezar otra vez. Es un separador de libro: marca la página para retomar la lectura. Se activa con la cabecera `resumption-2026-10-08`, los SDK pueden reanudar solos y cada pedido se cobra. Una respuesta corta puede no traer la ficha ([guía](https://platform.claude.com/docs/en/build-with-claude/resumption)).
 - **Citas** (*citations*): Claude señala los pasajes exactos del documento en que se apoya.
 - **Conteo de *tokens***: un servicio gratuito (`/v1/messages/count_tokens`) calcula cuántos *tokens* tendrá un pedido antes de enviarlo.
 
@@ -164,7 +165,7 @@ Para los 40.000 contactos de Adrián nada de esto hace falta: cada pedido es ind
 
 ## Costos: precio por millón de *tokens*, caché, lotes, Files API, modo rápido y residencia
 
-Se paga por **millón de *tokens*** (MTok), con un precio para los de entrada y otro, más alto, para los de salida. Estos son los precios de los cuatro modelos vigentes, vigentes el 21-12-2026 según la [página de precios](https://platform.claude.com/docs/en/about-claude/pricing):
+Se paga por **millón de *tokens*** (MTok), con un precio para los de entrada y otro, más alto, para los de salida. Estos son los precios de los cuatro modelos vigentes, vigentes el 26-12-2026 según la [página de precios](https://platform.claude.com/docs/en/about-claude/pricing):
 
 | Modelo | Entrada | Salida | Costo de los 40.000 contactos al mes |
 |---|---|---|---|
@@ -194,7 +195,7 @@ Con estos recursos, la calculadora muestra qué pasa con la cuenta de Adrián.
 
 > **Laboratorio interactivo: Calculadora de costo de la API**
 >
-> Elige el modelo, el número de pedidos, los *tokens* de entrada y de salida por pedido, y activa el caché, los lotes, el modo rápido o la residencia en Estados Unidos. La calculadora muestra el costo, lo que cuesta cada pedido, una comparación de los cuatro modelos con tus mismos datos y si el total cabe en el tope mensual de cada nivel de uso. Los valores de partida son los de Adrián: 40.000 pedidos de 2.500 *tokens* de entrada y 500 de salida. Precios del 21-12-2026.
+> Elige el modelo, el número de pedidos, los *tokens* de entrada y de salida por pedido, y activa el caché, los lotes, el modo rápido o la residencia en Estados Unidos. La calculadora muestra el costo, lo que cuesta cada pedido, una comparación de los cuatro modelos con tus mismos datos y si el total cabe en el tope mensual de cada nivel de uso. Los valores de partida son los de Adrián: 40.000 pedidos de 2.500 *tokens* de entrada y 500 de salida. Precios del 26-12-2026.
 >
 > Se usa en la página: https://aaramirez.github.io/funcionalidades-de-claude/25-la-api.html#25-lab-1
 
@@ -209,7 +210,7 @@ No necesitas cuenta. Abre la [página de precios de la plataforma](https://platf
 3. En la calculadora, selecciona Sonnet 5.6 y luego Haiku 5.5 (con los valores de partida: 40.000 pedidos, 2.500 *tokens* de entrada y 500 de salida) y compara con lo que leíste: deben dar US$400 y US$20 al mes.
 4. Sube los *tokens* de entrada a 150.000 por pedido con Haiku 5.5 y anota qué pasa con el costo.
 
-**Qué observar:** que el costo sale de multiplicar *tokens* por precio, sin trucos, y que Haiku 5.5 cambia de tarifa cuando el pedido supera los 100.000 *tokens*. Observa también la fecha de la página: si el precio cambió desde el 21 de diciembre de 2026, manda la página.
+**Qué observar:** que el costo sale de multiplicar *tokens* por precio, sin trucos, y que Haiku 5.5 cambia de tarifa cuando el pedido supera los 100.000 *tokens*. Observa también la fecha de la página: si el precio cambió desde el 26 de diciembre de 2026, manda la página.
 
 ## Límites de tasa, niveles de uso, límites de gasto, rechazos y respaldo, y la versión de la API
 

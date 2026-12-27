@@ -15,7 +15,7 @@ licencia: "CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es)
 
 **Adrián Cuéllar**, desarrollador de la empresa de servicios ficticia, ya tiene su `portal-clientes` con un `CLAUDE.md` y reglas de permisos (capítulo [21](https://aaramirez.github.io/funcionalidades-de-claude/21-contexto-permisos-y-seguridad.html)). Ahora su equipo quiere más: dar formato a cada archivo que Claude edite, consultar el sistema de tickets, publicar versiones con un procedimiento fijo y compartir todo eso entre cinco repositorios. Hay una pieza para cada necesidad; la dificultad es no confundirlas.
 
-**Actualizado al 21 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 21 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del equipo son ejemplos sintéticos.
+**Actualizado al 26 de diciembre de 2026.** Una advertencia: lo que aquí se dice del producto se verificó en la documentación oficial de Anthropic el 16 de diciembre de 2026 y se actualizó con las novedades publicadas hasta el 26 de diciembre de 2026. Claude cambia cada semana, así que la documentación vigente manda sobre este texto; el [registro de cambios](https://claude.com/changelog) dice qué cambió. Los datos del equipo son ejemplos sintéticos.
 
 ## Una caja de herramientas con piezas de distinto tamaño: el mapa de extensiones
 
